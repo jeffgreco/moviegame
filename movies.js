@@ -1,7 +1,7 @@
 // Movie data - English-language films only
 // 1968-1983: Top 10 per year | 1984-2026: Top 25 per year
 // Fetched from TMDB (https://www.themoviedb.org/)
-// Generated: 2026-10-01T03:18:35.924Z
+// Generated: 2026-11-01T03:29:52.383Z
 // Total movies: 1233
 
 const MOVIES_DATA = [
@@ -48,10 +48,10 @@ const MOVIES_DATA = [
     "release_date": "1968-10-17"
   },
   {
-    "id": 14136,
-    "title": "The Love Bug",
-    "poster_url": "https://image.tmdb.org/t/p/w500/9Lc1efdYZUZia2zsRWcUkiD1KdN.jpg",
-    "release_date": "1968-12-23"
+    "id": 11708,
+    "title": "Chitty Chitty Bang Bang",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wJ62FzGeCAs6PjCIK1as6xzdIY5.jpg",
+    "release_date": "1968-12-18"
   },
   {
     "id": 11046,
@@ -104,7 +104,7 @@ const MOVIES_DATA = [
   {
     "id": 668,
     "title": "On Her Majesty's Secret Service",
-    "poster_url": "https://image.tmdb.org/t/p/w500/m3KfbxvqaiAvRJ6MpguA3GuLdDQ.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/yVzJLLhBwuWJBR9BYEMurShu2WT.jpg",
     "release_date": "1969-12-18"
   },
   {
@@ -168,10 +168,28 @@ const MOVIES_DATA = [
     "release_date": "1970-12-24"
   },
   {
-    "id": 1687,
-    "title": "Escape from the Planet of the Apes",
-    "poster_url": "https://image.tmdb.org/t/p/w500/vqD7qjBRizY7sPVIHbFRUZwgEXL.jpg",
-    "release_date": "1971-05-20"
+    "id": 636,
+    "title": "THX 1138",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pPyEXW7h2SJRjTsHZqrIlXxOgW9.jpg",
+    "release_date": "1971-03-11"
+  },
+  {
+    "id": 11951,
+    "title": "Vanishing Point",
+    "poster_url": "https://image.tmdb.org/t/p/w500/1ThnpFx2G2HPhecvODGFEQxfOpO.jpg",
+    "release_date": "1971-03-13"
+  },
+  {
+    "id": 31906,
+    "title": "The Beguiled",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zfYYQxt0rjrgEVTbpBQ2oVWlVfV.jpg",
+    "release_date": "1971-03-31"
+  },
+  {
+    "id": 466,
+    "title": "Klute",
+    "poster_url": "https://image.tmdb.org/t/p/w500/tVyINAsNGSgD1OIstqwCcs7wyGH.jpg",
+    "release_date": "1971-06-25"
   },
   {
     "id": 252,
@@ -186,18 +204,6 @@ const MOVIES_DATA = [
     "release_date": "1971-10-09"
   },
   {
-    "id": 25188,
-    "title": "The Last Picture Show",
-    "poster_url": "https://image.tmdb.org/t/p/w500/7NYePZc0lZrRomtmQsjOJMePTEb.jpg",
-    "release_date": "1971-10-22"
-  },
-  {
-    "id": 14811,
-    "title": "Fiddler on the Roof",
-    "poster_url": "https://image.tmdb.org/t/p/w500/v65PHx7Q6Jx0anyNeUOX07SJic9.jpg",
-    "release_date": "1971-11-03"
-  },
-  {
     "id": 681,
     "title": "Diamonds Are Forever",
     "poster_url": "https://image.tmdb.org/t/p/w500/ooDT0eKrWCxJCsn9JehPkD0QYNj.jpg",
@@ -208,12 +214,6 @@ const MOVIES_DATA = [
     "title": "Dirty Harry",
     "poster_url": "https://image.tmdb.org/t/p/w500/scl2JDHzYoIEs5xyYy5ITCfyY0G.jpg",
     "release_date": "1971-12-23"
-  },
-  {
-    "id": 994,
-    "title": "Straw Dogs",
-    "poster_url": "https://image.tmdb.org/t/p/w500/yigkfHE1OhkxPPrjrV78Y9ibGEk.jpg",
-    "release_date": "1971-12-29"
   },
   {
     "id": 185,
@@ -228,16 +228,22 @@ const MOVIES_DATA = [
     "release_date": "1972-02-13"
   },
   {
+    "id": 811,
+    "title": "Silent Running",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ahasZ5HILZHtlrl6cbXgpfk0y8H.jpg",
+    "release_date": "1972-03-10"
+  },
+  {
+    "id": 573,
+    "title": "Frenzy",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4SFvqrlSigAt9tnhXFSMyKeJWQk.jpg",
+    "release_date": "1972-06-21"
+  },
+  {
     "id": 1688,
     "title": "Conquest of the Planet of the Apes",
     "poster_url": "https://image.tmdb.org/t/p/w500/tzKZRY2opw5MruSkevffgT5ocun.jpg",
     "release_date": "1972-06-29"
-  },
-  {
-    "id": 11624,
-    "title": "Everything You Always Wanted to Know About Sex *But Were Afraid to Ask",
-    "poster_url": "https://image.tmdb.org/t/p/w500/A1ZNhNd8FV8kCW39OeDelokT0tv.jpg",
-    "release_date": "1972-08-06"
   },
   {
     "id": 10669,
@@ -252,22 +258,16 @@ const MOVIES_DATA = [
     "release_date": "1972-08-30"
   },
   {
+    "id": 993,
+    "title": "Sleuth",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jAREYLUnYGwPjbQr0vs1s38QLkH.jpg",
+    "release_date": "1972-12-10"
+  },
+  {
     "id": 551,
     "title": "The Poseidon Adventure",
     "poster_url": "https://image.tmdb.org/t/p/w500/rKLuf43xJyLZ0eg57yKKXomMEr1.jpg",
     "release_date": "1972-12-13"
-  },
-  {
-    "id": 5916,
-    "title": "The Getaway",
-    "poster_url": "https://image.tmdb.org/t/p/w500/8SvnGUJsr16zUJ2CN7ONX1ZWtZ8.jpg",
-    "release_date": "1972-12-13"
-  },
-  {
-    "id": 11943,
-    "title": "Jeremiah Johnson",
-    "poster_url": "https://image.tmdb.org/t/p/w500/fANj1S3UmBB51wnKxYRKtw8LMBn.jpg",
-    "release_date": "1972-12-21"
   },
   {
     "id": 12101,
@@ -276,16 +276,22 @@ const MOVIES_DATA = [
     "release_date": "1973-05-09"
   },
   {
-    "id": 4909,
-    "title": "The Day of the Jackal",
-    "poster_url": "https://image.tmdb.org/t/p/w500/vThgcb3JOj99yETg8WChuci4LV2.jpg",
-    "release_date": "1973-05-16"
-  },
-  {
     "id": 253,
     "title": "Live and Let Die",
     "poster_url": "https://image.tmdb.org/t/p/w500/39qkrjqMZs6utwNmihVImC3ghas.jpg",
     "release_date": "1973-06-27"
+  },
+  {
+    "id": 2362,
+    "title": "Westworld",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qNt29HzxwZ4jGTgSRxdA34ino9Q.jpg",
+    "release_date": "1973-08-15"
+  },
+  {
+    "id": 9461,
+    "title": "Enter the Dragon",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fyrh2ULEcmLpGTVLPQqFW45hqr5.jpg",
+    "release_date": "1973-08-19"
   },
   {
     "id": 11886,
@@ -306,9 +312,9 @@ const MOVIES_DATA = [
     "release_date": "1973-12-25"
   },
   {
-    "id": 931,
-    "title": "Don't Look Now",
-    "poster_url": "https://image.tmdb.org/t/p/w500/ivWsU3QtcstImCTOjItsH0SAbNn.jpg",
+    "id": 10648,
+    "title": "Magnum Force",
+    "poster_url": "https://image.tmdb.org/t/p/w500/1uX1uzn09seCftG3rTGLPyFXxV6.jpg",
     "release_date": "1973-12-25"
   },
   {
@@ -336,12 +342,6 @@ const MOVIES_DATA = [
     "release_date": "1974-06-20"
   },
   {
-    "id": 13939,
-    "title": "Death Wish",
-    "poster_url": "https://image.tmdb.org/t/p/w500/rNksI6UiuTgLtBy69WvKT1PrG0R.jpg",
-    "release_date": "1974-07-24"
-  },
-  {
     "id": 16307,
     "title": "The Wicker Man",
     "poster_url": "https://image.tmdb.org/t/p/w500/wwtrXRL8SiOWxhwLEvw7iBgYh0g.jpg",
@@ -352,6 +352,12 @@ const MOVIES_DATA = [
     "title": "The Texas Chain Saw Massacre",
     "poster_url": "https://image.tmdb.org/t/p/w500/mpgkRPH1GNkMCgdPk2OMyHzAks7.jpg",
     "release_date": "1974-10-11"
+  },
+  {
+    "id": 27327,
+    "title": "Phantom of the Paradise",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qDOtGWeSQNwB3dG7Amt1K0JW0az.jpg",
+    "release_date": "1974-10-31"
   },
   {
     "id": 4176,
@@ -434,7 +440,7 @@ const MOVIES_DATA = [
   {
     "id": 3175,
     "title": "Barry Lyndon",
-    "poster_url": "https://image.tmdb.org/t/p/w500/znfLskGQnXYB2xcOGM9eInRHPAV.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/A0byHUHMwZ7dtBQtfZ44QIgDbjo.jpg",
     "release_date": "1975-12-18"
   },
   {
@@ -456,21 +462,15 @@ const MOVIES_DATA = [
     "release_date": "1976-04-09"
   },
   {
-    "id": 11482,
-    "title": "The Tenant",
-    "poster_url": "https://image.tmdb.org/t/p/w500/4Qhzb1ICFMqE3isWoln497qSH7n.jpg",
-    "release_date": "1976-06-11"
-  },
-  {
-    "id": 10803,
-    "title": "Logan's Run",
-    "poster_url": "https://image.tmdb.org/t/p/w500/v3ILN8ROPcrNRJ8S7GH24JyihH8.jpg",
-    "release_date": "1976-06-23"
+    "id": 991,
+    "title": "The Man Who Fell to Earth",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gwmPVphE5DMFFGXGMhfEFyxOOYj.jpg",
+    "release_date": "1976-05-28"
   },
   {
     "id": 794,
     "title": "The Omen",
-    "poster_url": "https://image.tmdb.org/t/p/w500/xCBBIv4RXO2D3mRj9Cd83K97Gln.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kMBBlvqdfxnXkfEGugmMwvlBHnU.jpg",
     "release_date": "1976-06-25"
   },
   {
@@ -482,7 +482,7 @@ const MOVIES_DATA = [
   {
     "id": 7340,
     "title": "Carrie",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bJJ3xK4pMnfao0wfzySfC47dp8G.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8tT1rqlsTguyfUBMrbHR9cv1rxM.jpg",
     "release_date": "1976-11-16"
   },
   {
@@ -494,7 +494,7 @@ const MOVIES_DATA = [
   {
     "id": 1366,
     "title": "Rocky",
-    "poster_url": "https://image.tmdb.org/t/p/w500/xSI0dbKLDETwhiVUy6hGE8KXUln.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/raayaQ9WTUGolsYHPWc2bGonu58.jpg",
     "release_date": "1976-12-03"
   },
   {
@@ -502,6 +502,12 @@ const MOVIES_DATA = [
     "title": "King Kong",
     "poster_url": "https://image.tmdb.org/t/p/w500/paYKhEwUaxKA05vmOfU7FlleTln.jpg",
     "release_date": "1976-12-17"
+  },
+  {
+    "id": 10649,
+    "title": "The Enforcer",
+    "poster_url": "https://image.tmdb.org/t/p/w500/l0W85fpnsfnpLSSF3D6bKKlH1dD.jpg",
+    "release_date": "1976-12-22"
   },
   {
     "id": 250480,
@@ -540,16 +546,16 @@ const MOVIES_DATA = [
     "release_date": "1977-08-03"
   },
   {
-    "id": 11114,
-    "title": "Pete's Dragon",
-    "poster_url": "https://image.tmdb.org/t/p/w500/noShGNQKAgMqNanJL5EiZlf6LCp.jpg",
-    "release_date": "1977-11-03"
-  },
-  {
     "id": 840,
     "title": "Close Encounters of the Third Kind",
     "poster_url": "https://image.tmdb.org/t/p/w500/dTWvLWur0XM7YezSTSoZxZ7gDfM.jpg",
     "release_date": "1977-12-14"
+  },
+  {
+    "id": 11009,
+    "title": "Saturday Night Fever",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ylA7E5Md21aqgzxbwa2dFxX8LKV.jpg",
+    "release_date": "1977-12-16"
   },
   {
     "id": 985,
@@ -558,16 +564,22 @@ const MOVIES_DATA = [
     "release_date": "1978-02-03"
   },
   {
+    "id": 10766,
+    "title": "Damien - Omen II",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nZBPvfAgy0GBTEw9YxAuWhoPj96.jpg",
+    "release_date": "1978-06-09"
+  },
+  {
     "id": 621,
     "title": "Grease",
     "poster_url": "https://image.tmdb.org/t/p/w500/2rM7fQKpb7cs1Iq7IBqub9LFDzJ.jpg",
     "release_date": "1978-06-16"
   },
   {
-    "id": 8469,
-    "title": "Animal House",
-    "poster_url": "https://image.tmdb.org/t/p/w500/fWooBbipMRIKeSRhEzmeaDV0T8H.jpg",
-    "release_date": "1978-07-28"
+    "id": 579,
+    "title": "Jaws 2",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cN3ijEwsn4kBaRuHfcJpAQJbeWe.jpg",
+    "release_date": "1978-06-16"
   },
   {
     "id": 4192,
@@ -579,12 +591,6 @@ const MOVIES_DATA = [
     "id": 948,
     "title": "Halloween",
     "poster_url": "https://image.tmdb.org/t/p/w500/wijlZ3HaYMvlDTPqJoTCWKFkCPU.jpg",
-    "release_date": "1978-10-27"
-  },
-  {
-    "id": 11327,
-    "title": "Midnight Express",
-    "poster_url": "https://image.tmdb.org/t/p/w500/6GXioArQEdxcYqOcEfMdpyJPlwx.jpg",
     "release_date": "1978-10-27"
   },
   {
@@ -604,12 +610,6 @@ const MOVIES_DATA = [
     "title": "Invasion of the Body Snatchers",
     "poster_url": "https://image.tmdb.org/t/p/w500/skS02wdeH2C0nrbCQP3qKwJdZtZ.jpg",
     "release_date": "1978-12-22"
-  },
-  {
-    "id": 9461,
-    "title": "Enter the Dragon",
-    "poster_url": "https://image.tmdb.org/t/p/w500/fyrh2ULEcmLpGTVLPQqFW45hqr5.jpg",
-    "release_date": "1979-01-01"
   },
   {
     "id": 11474,
@@ -672,6 +672,12 @@ const MOVIES_DATA = [
     "release_date": "1979-12-19"
   },
   {
+    "id": 790,
+    "title": "The Fog",
+    "poster_url": "https://image.tmdb.org/t/p/w500/12EeSboRofP3CI4SPmMFNNXCbtY.jpg",
+    "release_date": "1980-02-01"
+  },
+  {
     "id": 9659,
     "title": "Mad Max",
     "poster_url": "https://image.tmdb.org/t/p/w500/5LrI4GiCSrChgkdskVZiwv643Kg.jpg",
@@ -708,28 +714,22 @@ const MOVIES_DATA = [
     "release_date": "1980-06-27"
   },
   {
-    "id": 5689,
-    "title": "The Blue Lagoon",
-    "poster_url": "https://image.tmdb.org/t/p/w500/hg57Zr63A96mpIQKHxOjHYqCVhI.jpg",
-    "release_date": "1980-07-05"
-  },
-  {
-    "id": 16619,
-    "title": "Ordinary People",
-    "poster_url": "https://image.tmdb.org/t/p/w500/5gQLGRmBV8XoqWgkxuRFwe3jZV7.jpg",
-    "release_date": "1980-09-19"
-  },
-  {
-    "id": 1955,
-    "title": "The Elephant Man",
-    "poster_url": "https://image.tmdb.org/t/p/w500/u0wpPYjuSt8DIe1Y3Vapnh8jcKE.jpg",
-    "release_date": "1980-10-10"
+    "id": 11033,
+    "title": "Dressed to Kill",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oy1m5dd44foNrxV8U9l6Walx82V.jpg",
+    "release_date": "1980-07-25"
   },
   {
     "id": 1578,
     "title": "Raging Bull",
     "poster_url": "https://image.tmdb.org/t/p/w500/1WV7WlTS8LI1L5NkCgjWT9GSW3O.jpg",
     "release_date": "1980-11-14"
+  },
+  {
+    "id": 11527,
+    "title": "Excalibur",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cTWF6zkr5mUOnheowKODIijWYcN.jpg",
+    "release_date": "1981-04-10"
   },
   {
     "id": 9725,
@@ -750,12 +750,6 @@ const MOVIES_DATA = [
     "release_date": "1981-06-17"
   },
   {
-    "id": 11286,
-    "title": "The Cannonball Run",
-    "poster_url": "https://image.tmdb.org/t/p/w500/yDO1xRq4LOAv720xqJHHEVz5Sr9.jpg",
-    "release_date": "1981-06-19"
-  },
-  {
     "id": 699,
     "title": "For Your Eyes Only",
     "poster_url": "https://image.tmdb.org/t/p/w500/xV4Nnr6DjjERlqNikqDQX8LUgua.jpg",
@@ -768,10 +762,10 @@ const MOVIES_DATA = [
     "release_date": "1981-07-10"
   },
   {
-    "id": 10948,
-    "title": "The Fox and the Hound",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bbPEYD1z1DN13UJMr9sjhMh8DJx.jpg",
-    "release_date": "1981-07-10"
+    "id": 11644,
+    "title": "Blow Out",
+    "poster_url": "https://image.tmdb.org/t/p/w500/uFzMscVLDrTaYd6KXOXlr6dly7w.jpg",
+    "release_date": "1981-07-24"
   },
   {
     "id": 814,
@@ -798,10 +792,10 @@ const MOVIES_DATA = [
     "release_date": "1982-05-21"
   },
   {
-    "id": 1371,
-    "title": "Rocky III",
-    "poster_url": "https://image.tmdb.org/t/p/w500/uqw16i2kmwVqkJHzjzbDU4xZ0Pl.jpg",
-    "release_date": "1982-05-28"
+    "id": 154,
+    "title": "Star Trek II: The Wrath of Khan",
+    "poster_url": "https://image.tmdb.org/t/p/w500/uPyLsKl8Z0LOoxeaFXsY5MxhR5s.jpg",
+    "release_date": "1982-06-04"
   },
   {
     "id": 601,
@@ -810,27 +804,21 @@ const MOVIES_DATA = [
     "release_date": "1982-06-11"
   },
   {
-    "id": 78,
-    "title": "Blade Runner",
-    "poster_url": "https://image.tmdb.org/t/p/w500/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
-    "release_date": "1982-06-25"
-  },
-  {
     "id": 1091,
     "title": "The Thing",
     "poster_url": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
     "release_date": "1982-06-25"
   },
   {
-    "id": 11704,
-    "title": "The Secret of NIMH",
-    "poster_url": "https://image.tmdb.org/t/p/w500/prNrnOKlkV9wl5Sl3zwHu1f3t2z.jpg",
-    "release_date": "1982-07-16"
+    "id": 78,
+    "title": "Blade Runner",
+    "poster_url": "https://image.tmdb.org/t/p/w500/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+    "release_date": "1982-06-25"
   },
   {
-    "id": 13342,
-    "title": "Fast Times at Ridgemont High",
-    "poster_url": "https://image.tmdb.org/t/p/w500/e15rmfjf0m6EGLe4MnNhwD3Dd1W.jpg",
+    "id": 9728,
+    "title": "Friday the 13th Part III",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9kukTSlgFgXnQGdpcHvHcpTDiUc.jpg",
     "release_date": "1982-08-13"
   },
   {
@@ -840,28 +828,28 @@ const MOVIES_DATA = [
     "release_date": "1982-10-22"
   },
   {
+    "id": 10676,
+    "title": "Halloween III: Season of the Witch",
+    "poster_url": "https://image.tmdb.org/t/p/w500/WABfdeaThFYXCySGIOvRNv2sSW.jpg",
+    "release_date": "1982-10-22"
+  },
+  {
     "id": 609,
     "title": "Poltergeist",
     "poster_url": "https://image.tmdb.org/t/p/w500/4eMN3GANH5GG4kXdHkrTZEUuQ9M.jpg",
     "release_date": "1982-10-29"
   },
   {
-    "id": 262,
-    "title": "The King of Comedy",
-    "poster_url": "https://image.tmdb.org/t/p/w500/m24EbHxT9NGYEkOlu29YcLOgjgK.jpg",
-    "release_date": "1983-02-18"
+    "id": 150,
+    "title": "48 Hrs.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rvvjXHzEDBIvIVDBHNOwHS7hVPu.jpg",
+    "release_date": "1982-12-07"
   },
   {
     "id": 227,
     "title": "The Outsiders",
-    "poster_url": "https://image.tmdb.org/t/p/w500/l9os0HcXY8BOkvUWAx4rvby3j6L.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fWoauna09D6J1HsFwSlj32L2pOd.jpg",
     "release_date": "1983-03-25"
-  },
-  {
-    "id": 535,
-    "title": "Flashdance",
-    "poster_url": "https://image.tmdb.org/t/p/w500/ziiy6ORt8BlxWFXskBChBMInvDA.jpg",
-    "release_date": "1983-04-14"
   },
   {
     "id": 764,
@@ -888,16 +876,16 @@ const MOVIES_DATA = [
     "release_date": "1983-06-07"
   },
   {
+    "id": 700,
+    "title": "Octopussy",
+    "poster_url": "https://image.tmdb.org/t/p/w500/yoosZitM9igSk3Sd0sBXIhKlAh1.jpg",
+    "release_date": "1983-06-10"
+  },
+  {
     "id": 11153,
     "title": "National Lampoon's Vacation",
     "poster_url": "https://image.tmdb.org/t/p/w500/q3DvoqY06yZnRp9faH6uge7n7VP.jpg",
     "release_date": "1983-07-29"
-  },
-  {
-    "id": 9346,
-    "title": "Risky Business",
-    "poster_url": "https://image.tmdb.org/t/p/w500/82KOHShH9raGhkcAN3TztVjqjj3.jpg",
-    "release_date": "1983-08-05"
   },
   {
     "id": 36670,
@@ -918,6 +906,12 @@ const MOVIES_DATA = [
     "release_date": "1983-12-09"
   },
   {
+    "id": 14813,
+    "title": "Mickey's Christmas Carol",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hOuEgnB9jfVneEsulMcqEJE4kSL.jpg",
+    "release_date": "1983-12-16"
+  },
+  {
     "id": 1788,
     "title": "Footloose",
     "poster_url": "https://image.tmdb.org/t/p/w500/9JEDjBCXCx3eKTSkXwispf0UN3O.jpg",
@@ -933,6 +927,12 @@ const MOVIES_DATA = [
     "id": 10823,
     "title": "Children of the Corn",
     "poster_url": "https://image.tmdb.org/t/p/w500/jJTrFHu3rjAgP1lryKGEsC9hqyM.jpg",
+    "release_date": "1984-03-09"
+  },
+  {
+    "id": 2619,
+    "title": "Splash",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7FutTsMWBwVhjk1Ujf1wtndUVZh.jpg",
     "release_date": "1984-03-09"
   },
   {
@@ -954,12 +954,6 @@ const MOVIES_DATA = [
     "release_date": "1984-04-13"
   },
   {
-    "id": 15144,
-    "title": "Sixteen Candles",
-    "poster_url": "https://image.tmdb.org/t/p/w500/A3WGCAgJF33kZdlxUdyXHYdbYax.jpg",
-    "release_date": "1984-05-04"
-  },
-  {
     "id": 87,
     "title": "Indiana Jones and the Temple of Doom",
     "poster_url": "https://image.tmdb.org/t/p/w500/gpdVNUaa4LhRMLfJOPj1AZdhAZ3.jpg",
@@ -972,15 +966,15 @@ const MOVIES_DATA = [
     "release_date": "1984-06-01"
   },
   {
-    "id": 620,
-    "title": "Ghostbusters",
-    "poster_url": "https://image.tmdb.org/t/p/w500/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg",
-    "release_date": "1984-06-08"
-  },
-  {
     "id": 927,
     "title": "Gremlins",
     "poster_url": "https://image.tmdb.org/t/p/w500/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
+    "release_date": "1984-06-08"
+  },
+  {
+    "id": 620,
+    "title": "Ghostbusters",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg",
     "release_date": "1984-06-08"
   },
   {
@@ -996,16 +990,16 @@ const MOVIES_DATA = [
     "release_date": "1984-06-29"
   },
   {
+    "id": 8393,
+    "title": "The Gods Must Be Crazy",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wntGWN2mpeS3QaUm1PTKAcTM9K7.jpg",
+    "release_date": "1984-07-13"
+  },
+  {
     "id": 1880,
     "title": "Red Dawn",
     "poster_url": "https://image.tmdb.org/t/p/w500/a2GkHcioc2QEFJbQk1NTB85u3vD.jpg",
     "release_date": "1984-08-10"
-  },
-  {
-    "id": 11379,
-    "title": "The Adventures of Buckaroo Banzai Across the 8th Dimension",
-    "poster_url": "https://image.tmdb.org/t/p/w500/jWZh2ChereoxKgTl3AmSAKNpnmO.jpg",
-    "release_date": "1984-08-15"
   },
   {
     "id": 279,
@@ -1034,7 +1028,7 @@ const MOVIES_DATA = [
   {
     "id": 377,
     "title": "A Nightmare on Elm Street",
-    "poster_url": "https://image.tmdb.org/t/p/w500/tI0RQFYevX97NSdDSYmn0Z19i3r.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wGTpGGRMZmyFCcrY2YoxVTIBlli.jpg",
     "release_date": "1984-11-16"
   },
   {
@@ -1068,6 +1062,12 @@ const MOVIES_DATA = [
     "release_date": "1984-12-14"
   },
   {
+    "id": 9663,
+    "title": "Starman",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cgDeFWkYi6e9FT5RiQPCbQ9HlXZ.jpg",
+    "release_date": "1984-12-14"
+  },
+  {
     "id": 11368,
     "title": "Blood Simple",
     "poster_url": "https://image.tmdb.org/t/p/w500/n8D1gVXUgmW4kkDzUzzoezAmUUa.jpg",
@@ -1080,9 +1080,15 @@ const MOVIES_DATA = [
     "release_date": "1985-02-15"
   },
   {
+    "id": 9731,
+    "title": "Friday the 13th: A New Beginning",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ewnIs4aCuWnKQ13Eaj8f3ybrQc8.jpg",
+    "release_date": "1985-03-22"
+  },
+  {
     "id": 10157,
     "title": "Police Academy 2: Their First Assignment",
-    "poster_url": "https://image.tmdb.org/t/p/w500/9E6tigDzRptEtkZl07bCIKzuOXL.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/xyljfyGSJOdghPsycreHMsnhpU9.jpg",
     "release_date": "1985-03-28"
   },
   {
@@ -1104,9 +1110,9 @@ const MOVIES_DATA = [
     "release_date": "1985-06-07"
   },
   {
-    "id": 13155,
-    "title": "Return to Oz",
-    "poster_url": "https://image.tmdb.org/t/p/w500/dyMwaXA9nVhPiA5wYHsvfUAnbaB.jpg",
+    "id": 11954,
+    "title": "Lifeforce",
+    "poster_url": "https://image.tmdb.org/t/p/w500/AeLmyhJNQd2BMFGER36ctAeDhIp.jpg",
     "release_date": "1985-06-21"
   },
   {
@@ -1122,12 +1128,6 @@ const MOVIES_DATA = [
     "release_date": "1985-07-08"
   },
   {
-    "id": 11509,
-    "title": "Silverado",
-    "poster_url": "https://image.tmdb.org/t/p/w500/k6zurzegRKsNGMICXZ57VJDUzXO.jpg",
-    "release_date": "1985-07-10"
-  },
-  {
     "id": 8408,
     "title": "Day of the Dead",
     "poster_url": "https://image.tmdb.org/t/p/w500/bi7SO5F4VyyGQTlxQirbH1dwKzW.jpg",
@@ -1140,28 +1140,28 @@ const MOVIES_DATA = [
     "release_date": "1985-07-24"
   },
   {
-    "id": 11797,
-    "title": "Fright Night",
-    "poster_url": "https://image.tmdb.org/t/p/w500/euIh75MwNDrYkTEVSkw7VXWGXoE.jpg",
-    "release_date": "1985-08-02"
-  },
-  {
     "id": 11814,
     "title": "Weird Science",
     "poster_url": "https://image.tmdb.org/t/p/w500/AsFxOHwUlK7mTOkC5p6SySsdEjz.jpg",
     "release_date": "1985-08-02"
   },
   {
+    "id": 11797,
+    "title": "Fright Night",
+    "poster_url": "https://image.tmdb.org/t/p/w500/euIh75MwNDrYkTEVSkw7VXWGXoE.jpg",
+    "release_date": "1985-08-02"
+  },
+  {
+    "id": 5683,
+    "title": "Pee-wee's Big Adventure",
+    "poster_url": "https://image.tmdb.org/t/p/w500/414IUXc54mrhX88ZUQiRDLXn01i.jpg",
+    "release_date": "1985-08-09"
+  },
+  {
     "id": 10925,
     "title": "The Return of the Living Dead",
     "poster_url": "https://image.tmdb.org/t/p/w500/oNsV9BychAe4Sk6xFKp558Rlpyz.jpg",
     "release_date": "1985-08-16"
-  },
-  {
-    "id": 11824,
-    "title": "Teen Wolf",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bv9rY9eoue2Hat6tcvrKVQ0ow8v.jpg",
-    "release_date": "1985-08-23"
   },
   {
     "id": 10999,
@@ -1224,10 +1224,16 @@ const MOVIES_DATA = [
     "release_date": "1986-03-07"
   },
   {
-    "id": 10466,
-    "title": "The Money Pit",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bohhidIi1WWU5NNYF9l5wLQu3Ii.jpg",
-    "release_date": "1986-03-26"
+    "id": 5143,
+    "title": "Hannah and Her Sisters",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gARgIRb2QFRFVrsziwWE389u1pK.jpg",
+    "release_date": "1986-03-14"
+  },
+  {
+    "id": 12118,
+    "title": "Police Academy 3: Back in Training",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pBxGgWSR0CMaCVMA2kQS5MWU1z3.jpg",
+    "release_date": "1986-03-20"
   },
   {
     "id": 11976,
@@ -1322,26 +1328,20 @@ const MOVIES_DATA = [
   {
     "id": 192,
     "title": "The Name of the Rose",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2BuVu0j6v2kNY2gGxtO3sDGyob2.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fY8MAv403bTIfFPP4ePdHGHUKrp.jpg",
     "release_date": "1986-09-24"
-  },
-  {
-    "id": 9671,
-    "title": "Crocodile Dundee",
-    "poster_url": "https://image.tmdb.org/t/p/w500/pduPduL1ub5kok3lPYT15ryC9L6.jpg",
-    "release_date": "1986-09-26"
-  },
-  {
-    "id": 11873,
-    "title": "The Color of Money",
-    "poster_url": "https://image.tmdb.org/t/p/w500/dVdnHmdQu3JtLAAksjTmTEF76gD.jpg",
-    "release_date": "1986-10-17"
   },
   {
     "id": 11416,
     "title": "The Mission",
     "poster_url": "https://image.tmdb.org/t/p/w500/6K9cG6LOOtySZF4D4xBu1MApC1N.jpg",
     "release_date": "1986-10-31"
+  },
+  {
+    "id": 4978,
+    "title": "An American Tail",
+    "poster_url": "https://image.tmdb.org/t/p/w500/51pLurrIQDhXZab4cv8lHP32UiR.jpg",
+    "release_date": "1986-11-21"
   },
   {
     "id": 168,
@@ -1368,12 +1368,6 @@ const MOVIES_DATA = [
     "release_date": "1987-02-06"
   },
   {
-    "id": 1825,
-    "title": "Over the Top",
-    "poster_url": "https://image.tmdb.org/t/p/w500/a926UPf4EYbHfjdzf012M5YHiQ5.jpg",
-    "release_date": "1987-02-13"
-  },
-  {
     "id": 941,
     "title": "Lethal Weapon",
     "poster_url": "https://image.tmdb.org/t/p/w500/6gt44oqb4nE8vflPElffeGwsHVl.jpg",
@@ -1384,6 +1378,18 @@ const MOVIES_DATA = [
     "title": "Evil Dead II",
     "poster_url": "https://image.tmdb.org/t/p/w500/4zqCKJVHUolGs6C5AZwAZqLWixW.jpg",
     "release_date": "1987-03-13"
+  },
+  {
+    "id": 918,
+    "title": "Blind Date",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cLb3akSpZhU5qkmCO46IHfJtcs0.jpg",
+    "release_date": "1987-03-27"
+  },
+  {
+    "id": 10587,
+    "title": "Police Academy 4: Citizens on Patrol",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vvk5aWBJE3EqDX2ln6M4J4UiUXr.jpg",
+    "release_date": "1987-04-02"
   },
   {
     "id": 96,
@@ -1406,8 +1412,14 @@ const MOVIES_DATA = [
   {
     "id": 6069,
     "title": "The Witches of Eastwick",
-    "poster_url": "https://image.tmdb.org/t/p/w500/p5OivnZuXfy5E3BKKFIeSidmwys.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mKX8o7BVFrpyXoN8iKIUDLSj6xX.jpg",
     "release_date": "1987-06-12"
+  },
+  {
+    "id": 13446,
+    "title": "Withnail & I",
+    "poster_url": "https://image.tmdb.org/t/p/w500/i18cIp8A10A2JgByrfA9oIC9299.jpg",
+    "release_date": "1987-06-19"
   },
   {
     "id": 957,
@@ -1420,6 +1432,12 @@ const MOVIES_DATA = [
     "title": "The Living Daylights",
     "poster_url": "https://image.tmdb.org/t/p/w500/1oRlmWX9hewpn2B44wawBjHd7dx.jpg",
     "release_date": "1987-06-29"
+  },
+  {
+    "id": 2614,
+    "title": "Innerspace",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nuK4HEeIByWg1BSJrXAAQ4pIAJW.jpg",
+    "release_date": "1987-07-01"
   },
   {
     "id": 600,
@@ -1446,15 +1464,15 @@ const MOVIES_DATA = [
     "release_date": "1987-08-07"
   },
   {
-    "id": 12919,
-    "title": "Can't Buy Me Love",
-    "poster_url": "https://image.tmdb.org/t/p/w500/qK3yiqo84U3twOOKOx81c407Hpr.jpg",
+    "id": 13509,
+    "title": "The Monster Squad",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8EVuqCcqFzQvc7X8E3fx3w4B5Td.jpg",
     "release_date": "1987-08-14"
   },
   {
-    "id": 10083,
-    "title": "No Way Out",
-    "poster_url": "https://image.tmdb.org/t/p/w500/93CzsBvRhg035yvQosRtSsTL19v.jpg",
+    "id": 12919,
+    "title": "Can't Buy Me Love",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qK3yiqo84U3twOOKOx81c407Hpr.jpg",
     "release_date": "1987-08-14"
   },
   {
@@ -1494,28 +1512,22 @@ const MOVIES_DATA = [
     "release_date": "1987-11-26"
   },
   {
-    "id": 10673,
-    "title": "Wall Street",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2tQYq9ntzn2dEwDIGLBSipYPenv.jpg",
-    "release_date": "1987-12-10"
-  },
-  {
-    "id": 10110,
-    "title": "Empire of the Sun",
-    "poster_url": "https://image.tmdb.org/t/p/w500/gEaCzjwHoPgyQFcwHql7o5YLHAU.jpg",
-    "release_date": "1987-12-25"
-  },
-  {
-    "id": 2039,
-    "title": "Moonstruck",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2mnVWpvsHEHHnfvLn1NXYVvBGl5.jpg",
-    "release_date": "1988-01-15"
-  },
-  {
     "id": 11690,
     "title": "Bloodsport",
     "poster_url": "https://image.tmdb.org/t/p/w500/kndxR9TRK0kJ5hxzDprRSS80F2W.jpg",
     "release_date": "1988-02-26"
+  },
+  {
+    "id": 10675,
+    "title": "Frantic",
+    "poster_url": "https://image.tmdb.org/t/p/w500/QExlx41lQEizHpPq7FxYw6zpak.jpg",
+    "release_date": "1988-02-26"
+  },
+  {
+    "id": 29154,
+    "title": "Stand and Deliver",
+    "poster_url": "https://image.tmdb.org/t/p/w500/A9pfzwk02iNl6i9wyk8lNcBkvc.jpg",
+    "release_date": "1988-03-11"
   },
   {
     "id": 4011,
@@ -1530,10 +1542,16 @@ const MOVIES_DATA = [
     "release_date": "1988-04-15"
   },
   {
-    "id": 9396,
-    "title": "Crocodile Dundee II",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2Nf0xeDuToLHysdkWj3aT5r42rC.jpg",
-    "release_date": "1988-05-19"
+    "id": 9395,
+    "title": "Above the Law",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pS6j4cIrv1LWSIk5NxYvpQwNTsT.jpg",
+    "release_date": "1988-04-22"
+  },
+  {
+    "id": 10281,
+    "title": "Friday the 13th Part VII - The New Blood",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rUzk9Qnyz2FZGxHMBrq6DYIQZkO.jpg",
+    "release_date": "1988-05-13"
   },
   {
     "id": 847,
@@ -1554,12 +1572,6 @@ const MOVIES_DATA = [
     "release_date": "1988-06-03"
   },
   {
-    "id": 9604,
-    "title": "Red Heat",
-    "poster_url": "https://image.tmdb.org/t/p/w500/AoJTHXmO01EZgT0p1YTsGBEQxLj.jpg",
-    "release_date": "1988-06-17"
-  },
-  {
     "id": 856,
     "title": "Who Framed Roger Rabbit",
     "poster_url": "https://image.tmdb.org/t/p/w500/lYfRc57Kx9VgLZ48iulu0HKnM15.jpg",
@@ -1572,16 +1584,10 @@ const MOVIES_DATA = [
     "release_date": "1988-06-29"
   },
   {
-    "id": 623,
-    "title": "A Fish Called Wanda",
-    "poster_url": "https://image.tmdb.org/t/p/w500/hkSGFNVfEEUXFCxRZDITFHVhUlu.jpg",
-    "release_date": "1988-07-15"
-  },
-  {
-    "id": 9013,
-    "title": "Midnight Run",
-    "poster_url": "https://image.tmdb.org/t/p/w500/yx0touyDQ9enWDsFgS4MbBwCSNd.jpg",
-    "release_date": "1988-07-20"
+    "id": 10651,
+    "title": "The Dead Pool",
+    "poster_url": "https://image.tmdb.org/t/p/w500/krxLLDnFuDtjagN7KrCjuH6QrcW.jpg",
+    "release_date": "1988-07-13"
   },
   {
     "id": 562,
@@ -1590,16 +1596,22 @@ const MOVIES_DATA = [
     "release_date": "1988-07-22"
   },
   {
-    "id": 11967,
-    "title": "Young Guns",
-    "poster_url": "https://image.tmdb.org/t/p/w500/3AgCq7xY1rHRAAn0iVcnNr2OWL.jpg",
-    "release_date": "1988-08-12"
+    "id": 7520,
+    "title": "Cocktail",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jFRhEPhtsln9tDwzMdZN3OlhUob.jpg",
+    "release_date": "1988-07-29"
   },
   {
-    "id": 10868,
-    "title": "The Accused",
-    "poster_url": "https://image.tmdb.org/t/p/w500/5DlWHYb5Q65GaHYHDo6PqGOuoF1.jpg",
-    "release_date": "1988-10-14"
+    "id": 9599,
+    "title": "The Blob",
+    "poster_url": "https://image.tmdb.org/t/p/w500/n6nT4SMY6fLozm7AuGySpXUmjry.jpg",
+    "release_date": "1988-08-05"
+  },
+  {
+    "id": 10131,
+    "title": "A Nightmare on Elm Street 4: The Dream Master",
+    "poster_url": "https://image.tmdb.org/t/p/w500/boStYG7jKdoIZTduiOOsUVknD13.jpg",
+    "release_date": "1988-08-19"
   },
   {
     "id": 11357,
@@ -1620,15 +1632,15 @@ const MOVIES_DATA = [
     "release_date": "1988-11-09"
   },
   {
-    "id": 12233,
-    "title": "Oliver & Company",
-    "poster_url": "https://image.tmdb.org/t/p/w500/x8XqdiZ0Oxu5iXF9SiFub9Lae8J.jpg",
-    "release_date": "1988-11-18"
-  },
-  {
     "id": 12144,
     "title": "The Land Before Time",
     "poster_url": "https://image.tmdb.org/t/p/w500/7phV1ETZnQrLsEeuk4hNeceEl25.jpg",
+    "release_date": "1988-11-18"
+  },
+  {
+    "id": 12233,
+    "title": "Oliver & Company",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dgaSqUHjm4CLOdiiJJJstVdreEe.jpg",
     "release_date": "1988-11-18"
   },
   {
@@ -1650,40 +1662,16 @@ const MOVIES_DATA = [
     "release_date": "1988-12-16"
   },
   {
-    "id": 3525,
-    "title": "Working Girl",
-    "poster_url": "https://image.tmdb.org/t/p/w500/q2jfFzZvAzjTaArQR0tjilIZ5aJ.jpg",
-    "release_date": "1988-12-20"
-  },
-  {
     "id": 1632,
     "title": "Mississippi Burning",
     "poster_url": "https://image.tmdb.org/t/p/w500/hTv8Bkq3W1vwKi1IWCLWQW9PNU4.jpg",
     "release_date": "1989-01-27"
   },
   {
-    "id": 10344,
-    "title": "The Fly II",
-    "poster_url": "https://image.tmdb.org/t/p/w500/gORksEPahEgO409HYJOZlNVyEpe.jpg",
-    "release_date": "1989-02-10"
-  },
-  {
-    "id": 11974,
-    "title": "The 'Burbs",
-    "poster_url": "https://image.tmdb.org/t/p/w500/jwYKzJS0C3A711hmg1G4ptI0InF.jpg",
-    "release_date": "1989-02-17"
-  },
-  {
-    "id": 14506,
-    "title": "The Adventures of Baron Munchausen",
-    "poster_url": "https://image.tmdb.org/t/p/w500/oiOwGRqwrKpg1EMUlPgRjVC49bn.jpg",
-    "release_date": "1989-03-10"
-  },
-  {
-    "id": 2028,
-    "title": "Say Anything...",
-    "poster_url": "https://image.tmdb.org/t/p/w500/nkucKciFGSRalw6dJtsglWqOXMC.jpg",
-    "release_date": "1989-04-14"
+    "id": 10134,
+    "title": "Cyborg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nOspcG8HP6KPdMvzezavRbzYCEw.jpg",
+    "release_date": "1989-04-07"
   },
   {
     "id": 8913,
@@ -1692,10 +1680,10 @@ const MOVIES_DATA = [
     "release_date": "1989-04-21"
   },
   {
-    "id": 2323,
-    "title": "Field of Dreams",
-    "poster_url": "https://image.tmdb.org/t/p/w500/oeM7nAw6FVFICwUaXKCRkDsKjqO.jpg",
-    "release_date": "1989-05-05"
+    "id": 11185,
+    "title": "See No Evil, Hear No Evil",
+    "poster_url": "https://image.tmdb.org/t/p/w500/e9JrnUotqhKTUQEgg2UzDQ7nME2.jpg",
+    "release_date": "1989-05-12"
   },
   {
     "id": 89,
@@ -1706,7 +1694,7 @@ const MOVIES_DATA = [
   {
     "id": 207,
     "title": "Dead Poets Society",
-    "poster_url": "https://image.tmdb.org/t/p/w500/tNvKkSnnn4Z6RCBThyK1gfCSSvv.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/erzbMlcNHOdx24AXOcn2ZKA7R1q.jpg",
     "release_date": "1989-06-09"
   },
   {
@@ -1752,10 +1740,10 @@ const MOVIES_DATA = [
     "release_date": "1989-07-21"
   },
   {
-    "id": 925,
-    "title": "Do the Right Thing",
-    "poster_url": "https://image.tmdb.org/t/p/w500/63rmSDPahrH7C1gEFYzRuIBAN9W.jpg",
-    "release_date": "1989-07-21"
+    "id": 10283,
+    "title": "Friday the 13th Part VIII: Jason Takes Manhattan",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6ezOsZ9UzqGnbDokaatxdOWP6e9.jpg",
+    "release_date": "1989-07-28"
   },
   {
     "id": 1412,
@@ -1770,9 +1758,15 @@ const MOVIES_DATA = [
     "release_date": "1989-08-09"
   },
   {
-    "id": 9494,
-    "title": "Look Who's Talking",
-    "poster_url": "https://image.tmdb.org/t/p/w500/uVM0D7Q6U9H6xMSZmMdfwECih5h.jpg",
+    "id": 10160,
+    "title": "A Nightmare on Elm Street: The Dream Child",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kizvpgXQfrAgN8FhOd87LbKk6kO.jpg",
+    "release_date": "1989-08-11"
+  },
+  {
+    "id": 11361,
+    "title": "Halloween 5: The Revenge of Michael Myers",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rYvP6yMXCIVHnkVtwGaAXFmpzkB.jpg",
     "release_date": "1989-10-13"
   },
   {
@@ -1794,16 +1788,22 @@ const MOVIES_DATA = [
     "release_date": "1989-11-22"
   },
   {
-    "id": 10860,
-    "title": "Steel Magnolias",
-    "poster_url": "https://image.tmdb.org/t/p/w500/7ExUSN9s9gX9bhVM17zDLEizano.jpg",
-    "release_date": "1989-11-22"
-  },
-  {
     "id": 5825,
     "title": "National Lampoon's Christmas Vacation",
     "poster_url": "https://image.tmdb.org/t/p/w500/oat42hUw8XzKYUmfy0YLAxYd484.jpg",
     "release_date": "1989-12-01"
+  },
+  {
+    "id": 249,
+    "title": "The War of the Roses",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9VWwYsuXhRImUtrJGvN6bYJB2He.jpg",
+    "release_date": "1989-12-08"
+  },
+  {
+    "id": 9618,
+    "title": "Tango & Cash",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jxxxjTu87OSmQYkMFF7MgOEDXRn.jpg",
+    "release_date": "1989-12-22"
   },
   {
     "id": 2604,
@@ -1821,6 +1821,12 @@ const MOVIES_DATA = [
     "id": 9665,
     "title": "Glory",
     "poster_url": "https://image.tmdb.org/t/p/w500/pGDzBjZvzmSCIEduQBfESLMiwtp.jpg",
+    "release_date": "1990-02-16"
+  },
+  {
+    "id": 20481,
+    "title": "Nightbreed",
+    "poster_url": "https://image.tmdb.org/t/p/w500/1ChluYH0BEvJo3gtYoFHnMZI660.jpg",
     "release_date": "1990-02-16"
   },
   {
@@ -1842,12 +1848,6 @@ const MOVIES_DATA = [
     "release_date": "1990-03-30"
   },
   {
-    "id": 1727,
-    "title": "Bird on a Wire",
-    "poster_url": "https://image.tmdb.org/t/p/w500/m98qoFAJg09nZmWyI6gricLagX.jpg",
-    "release_date": "1990-05-18"
-  },
-  {
     "id": 196,
     "title": "Back to the Future Part III",
     "poster_url": "https://image.tmdb.org/t/p/w500/crzoVQnMzIrRfHtQw0tLBirNfVg.jpg",
@@ -1864,6 +1864,12 @@ const MOVIES_DATA = [
     "title": "Gremlins 2: The New Batch",
     "poster_url": "https://image.tmdb.org/t/p/w500/35F5yD7MljvBE2AC0NHAVCoPGEi.jpg",
     "release_date": "1990-06-15"
+  },
+  {
+    "id": 5549,
+    "title": "RoboCop 2",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nhqBxhOJXUJeFsyLxTFkctH9H5F.jpg",
+    "release_date": "1990-06-22"
   },
   {
     "id": 2119,
@@ -1884,22 +1890,16 @@ const MOVIES_DATA = [
     "release_date": "1990-07-13"
   },
   {
-    "id": 10837,
-    "title": "DuckTales: The Movie - Treasure of the Lost Lamp",
-    "poster_url": "https://image.tmdb.org/t/p/w500/tXya1Z9SC51kNOHsFxRqL1GIBua.jpg",
-    "release_date": "1990-08-03"
-  },
-  {
     "id": 483,
     "title": "Wild at Heart",
     "poster_url": "https://image.tmdb.org/t/p/w500/uLUFI5sJIfWrBUWB2Y1dEuyvvVy.jpg",
     "release_date": "1990-08-17"
   },
   {
-    "id": 11587,
-    "title": "The Exorcist III",
-    "poster_url": "https://image.tmdb.org/t/p/w500/275gw2JA5YCk10o6n84rZdZBycM.jpg",
-    "release_date": "1990-08-17"
+    "id": 10166,
+    "title": "The Witches",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mPYBjVkeHakkPGY7WaKyyNU4RWm.jpg",
+    "release_date": "1990-08-24"
   },
   {
     "id": 769,
@@ -1908,28 +1908,22 @@ const MOVIES_DATA = [
     "release_date": "1990-09-21"
   },
   {
-    "id": 9558,
-    "title": "King of New York",
-    "poster_url": "https://image.tmdb.org/t/p/w500/1MyH4MJAJZJbb6wDVeOc2bTECtK.jpg",
-    "release_date": "1990-09-28"
-  },
-  {
     "id": 379,
     "title": "Miller's Crossing",
     "poster_url": "https://image.tmdb.org/t/p/w500/mbFUr8hTOzrBCgAekAVRiXYgj2H.jpg",
     "release_date": "1990-10-05"
   },
   {
-    "id": 2291,
-    "title": "Jacob's Ladder",
-    "poster_url": "https://image.tmdb.org/t/p/w500/ufLcHIi1aXjjH8MediAMvnwDsVI.jpg",
-    "release_date": "1990-11-02"
-  },
-  {
     "id": 11186,
     "title": "Child's Play 2",
     "poster_url": "https://image.tmdb.org/t/p/w500/2tPQbPQeHEYAGoXFSW61IWNmoce.jpg",
     "release_date": "1990-11-09"
+  },
+  {
+    "id": 1375,
+    "title": "Rocky V",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qCARerjCFZOEeLiVdomhwRYlDSn.jpg",
+    "release_date": "1990-11-16"
   },
   {
     "id": 581,
@@ -1962,22 +1956,28 @@ const MOVIES_DATA = [
     "release_date": "1990-12-25"
   },
   {
+    "id": 9399,
+    "title": "Lionheart",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kf3qx5fzsYyLv7PEAORUGxwzQEk.jpg",
+    "release_date": "1991-01-11"
+  },
+  {
     "id": 11005,
     "title": "Awakenings",
     "poster_url": "https://image.tmdb.org/t/p/w500/9gztZXuHLG6AJ0fgqGd7Q43cWRI.jpg",
     "release_date": "1991-01-11"
   },
   {
+    "id": 7442,
+    "title": "Sleeping with the Enemy",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zaUkndJP8IClB1gMsbw13PoVeLS.jpg",
+    "release_date": "1991-02-08"
+  },
+  {
     "id": 274,
     "title": "The Silence of the Lambs",
     "poster_url": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
     "release_date": "1991-02-14"
-  },
-  {
-    "id": 10537,
-    "title": "The Doors",
-    "poster_url": "https://image.tmdb.org/t/p/w500/x1LM3dzGuG6xOz0aT2e71o11vhu.jpg",
-    "release_date": "1991-03-01"
   },
   {
     "id": 1497,
@@ -1994,7 +1994,7 @@ const MOVIES_DATA = [
   {
     "id": 1541,
     "title": "Thelma & Louise",
-    "poster_url": "https://image.tmdb.org/t/p/w500/7D2DqmIKpPlkCU0RLVdlKLKR7XZ.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vbRAGLzbC75QfiKD1lKjmnQGuph.jpg",
     "release_date": "1991-05-24"
   },
   {
@@ -2004,16 +2004,16 @@ const MOVIES_DATA = [
     "release_date": "1991-05-24"
   },
   {
+    "id": 1406,
+    "title": "City Slickers",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9DVZpm9pQNB3M17cRo752zqUYhL.jpg",
+    "release_date": "1991-06-07"
+  },
+  {
     "id": 8367,
     "title": "Robin Hood: Prince of Thieves",
     "poster_url": "https://image.tmdb.org/t/p/w500/hbRnWUNJkKKVN5mkcuC5ooqjE4e.jpg",
     "release_date": "1991-06-14"
-  },
-  {
-    "id": 10249,
-    "title": "The Rocketeer",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2tDFRESFwKww1LHRE8W1Exj9edH.jpg",
-    "release_date": "1991-06-21"
   },
   {
     "id": 37137,
@@ -2046,6 +2046,12 @@ const MOVIES_DATA = [
     "release_date": "1991-07-31"
   },
   {
+    "id": 13888,
+    "title": "Return to the Blue Lagoon",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jhUTLuPgc3Qcvr5xtji8oiWSfYy.jpg",
+    "release_date": "1991-08-02"
+  },
+  {
     "id": 9594,
     "title": "Double Impact",
     "poster_url": "https://image.tmdb.org/t/p/w500/tmzwvSqoMC37Tgqwj4mA2dHNSmw.jpg",
@@ -2062,12 +2068,6 @@ const MOVIES_DATA = [
     "title": "Freddy's Dead: The Final Nightmare",
     "poster_url": "https://image.tmdb.org/t/p/w500/e4qh58n2WaG4Gyh9VhjOUeN9Mhv.jpg",
     "release_date": "1991-09-13"
-  },
-  {
-    "id": 177,
-    "title": "The Fisher King",
-    "poster_url": "https://image.tmdb.org/t/p/w500/hwIYw22HmAUMobV4zsX69MgfVUz.jpg",
-    "release_date": "1991-09-20"
   },
   {
     "id": 1598,
@@ -2088,6 +2088,12 @@ const MOVIES_DATA = [
     "release_date": "1991-11-22"
   },
   {
+    "id": 4032,
+    "title": "My Girl",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qyJJNHteA7BUwQSey05t7qP4vRV.jpg",
+    "release_date": "1991-11-27"
+  },
+  {
     "id": 879,
     "title": "Hook",
     "poster_url": "https://image.tmdb.org/t/p/w500/a6rB1lGXoGms7gWxRfJneQmAjNV.jpg",
@@ -2104,18 +2110,6 @@ const MOVIES_DATA = [
     "title": "JFK",
     "poster_url": "https://image.tmdb.org/t/p/w500/r0VWVTYlqdRCK5ZoOdNnHdqM2gt.jpg",
     "release_date": "1991-12-20"
-  },
-  {
-    "id": 11846,
-    "title": "Father of the Bride",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bU7HzJbJpY5OiLdqWhKSqGPtYii.jpg",
-    "release_date": "1991-12-20"
-  },
-  {
-    "id": 11087,
-    "title": "The Hand That Rocks the Cradle",
-    "poster_url": "https://image.tmdb.org/t/p/w500/1fBnyO3SbNBplck45js6O4pQaLw.jpg",
-    "release_date": "1992-01-10"
   },
   {
     "id": 1633,
@@ -2136,15 +2130,15 @@ const MOVIES_DATA = [
     "release_date": "1992-05-15"
   },
   {
-    "id": 11259,
-    "title": "Far and Away",
-    "poster_url": "https://image.tmdb.org/t/p/w500/is80o8p0sCok3UqtnHEE2oyXyad.jpg",
-    "release_date": "1992-05-22"
-  },
-  {
     "id": 8077,
     "title": "Alien³",
     "poster_url": "https://image.tmdb.org/t/p/w500/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg",
+    "release_date": "1992-05-22"
+  },
+  {
+    "id": 11259,
+    "title": "Far and Away",
+    "poster_url": "https://image.tmdb.org/t/p/w500/is80o8p0sCok3UqtnHEE2oyXyad.jpg",
     "release_date": "1992-05-22"
   },
   {
@@ -2154,22 +2148,10 @@ const MOVIES_DATA = [
     "release_date": "1992-05-28"
   },
   {
-    "id": 9869,
-    "title": "Patriot Games",
-    "poster_url": "https://image.tmdb.org/t/p/w500/9IT7gnszrRthduYxCLqaIkM55Un.jpg",
-    "release_date": "1992-06-04"
-  },
-  {
     "id": 364,
     "title": "Batman Returns",
     "poster_url": "https://image.tmdb.org/t/p/w500/jKBjeXM7iBBV9UkUcOXx3m7FSHY.jpg",
     "release_date": "1992-06-19"
-  },
-  {
-    "id": 11287,
-    "title": "A League of Their Own",
-    "poster_url": "https://image.tmdb.org/t/p/w500/f9BtX6wYOwJUyfUr4vyeT3COz6m.jpg",
-    "release_date": "1992-07-01"
   },
   {
     "id": 9349,
@@ -2196,12 +2178,6 @@ const MOVIES_DATA = [
     "release_date": "1992-08-28"
   },
   {
-    "id": 2322,
-    "title": "Sneakers",
-    "poster_url": "https://image.tmdb.org/t/p/w500/l2pIGwCvpZEpBuMb55YBl6A04Jv.jpg",
-    "release_date": "1992-09-09"
-  },
-  {
     "id": 9361,
     "title": "The Last of the Mohicans",
     "poster_url": "https://image.tmdb.org/t/p/w500/qzJMPWRtZveBkxXOv3ucWhoJuyj.jpg",
@@ -2212,6 +2188,12 @@ const MOVIES_DATA = [
     "title": "Under Siege",
     "poster_url": "https://image.tmdb.org/t/p/w500/7tzVzgGKhLsQoiyDh2tiGcPeTpH.jpg",
     "release_date": "1992-10-09"
+  },
+  {
+    "id": 9529,
+    "title": "Candyman",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jQtgkgDZE7egMq532sOt83DnT83.jpg",
+    "release_date": "1992-10-16"
   },
   {
     "id": 500,
@@ -2228,7 +2210,7 @@ const MOVIES_DATA = [
   {
     "id": 6114,
     "title": "Bram Stoker's Dracula",
-    "poster_url": "https://image.tmdb.org/t/p/w500/jSxCIZXudp5q8wQO8VERGX8hRAl.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wpRrdm6g8zWtJnzVqME5QwSKkn7.jpg",
     "release_date": "1992-11-13"
   },
   {
@@ -2262,22 +2244,28 @@ const MOVIES_DATA = [
     "release_date": "1992-12-23"
   },
   {
+    "id": 10435,
+    "title": "Chaplin",
+    "poster_url": "https://image.tmdb.org/t/p/w500/Aeltt5tl02zrEj4GoMynHc94lWG.jpg",
+    "release_date": "1993-01-08"
+  },
+  {
     "id": 137,
     "title": "Groundhog Day",
     "poster_url": "https://image.tmdb.org/t/p/w500/gCgt1WARPZaXnq523ySQEUKinCs.jpg",
     "release_date": "1993-02-11"
   },
   {
+    "id": 763,
+    "title": "Braindead",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pa39D8TQs6aNw3hiUs4jLjHVUB0.jpg",
+    "release_date": "1993-02-12"
+  },
+  {
     "id": 766,
     "title": "Army of Darkness",
     "poster_url": "https://image.tmdb.org/t/p/w500/xsgTuAtR2zSH8Umg3jWZcZjlDpe.jpg",
     "release_date": "1993-02-19"
-  },
-  {
-    "id": 37094,
-    "title": "Falling Down",
-    "poster_url": "https://image.tmdb.org/t/p/w500/7ujqyF96Zg3rfrsh9M0cEF0Yzqj.jpg",
-    "release_date": "1993-02-26"
   },
   {
     "id": 4478,
@@ -2292,9 +2280,9 @@ const MOVIES_DATA = [
     "release_date": "1993-04-30"
   },
   {
-    "id": 9255,
-    "title": "Hot Shots! Part Deux",
-    "poster_url": "https://image.tmdb.org/t/p/w500/zh9EGK970GHo10ETclWBOjZVUOK.jpg",
+    "id": 867,
+    "title": "Sliver",
+    "poster_url": "https://image.tmdb.org/t/p/w500/g7PC2e2KqDkIfOoJx9iXJJez99d.jpg",
     "release_date": "1993-05-21"
   },
   {
@@ -2328,16 +2316,16 @@ const MOVIES_DATA = [
     "release_date": "1993-06-30"
   },
   {
-    "id": 9386,
-    "title": "In the Line of Fire",
-    "poster_url": "https://image.tmdb.org/t/p/w500/3NvOFpmyECI3DNExYMtFIRcGMsu.jpg",
-    "release_date": "1993-07-08"
-  },
-  {
     "id": 10439,
     "title": "Hocus Pocus",
     "poster_url": "https://image.tmdb.org/t/p/w500/by4D4Q9NlUjFSEUA1yrxq6ksXmk.jpg",
     "release_date": "1993-07-16"
+  },
+  {
+    "id": 8005,
+    "title": "Robin Hood: Men in Tights",
+    "poster_url": "https://image.tmdb.org/t/p/w500/woexOLEkUlYsPLLuZRK6LjZaF38.jpg",
+    "release_date": "1993-07-28"
   },
   {
     "id": 5503,
@@ -2346,10 +2334,22 @@ const MOVIES_DATA = [
     "release_date": "1993-08-06"
   },
   {
+    "id": 10285,
+    "title": "Jason Goes to Hell: The Final Friday",
+    "poster_url": "https://image.tmdb.org/t/p/w500/Aacq05foqiWdXqetFv02HBvMoJy.jpg",
+    "release_date": "1993-08-13"
+  },
+  {
     "id": 2019,
     "title": "Hard Target",
     "poster_url": "https://image.tmdb.org/t/p/w500/mXCM7pmUFUGp7QzSmare3RITe6n.jpg",
     "release_date": "1993-08-20"
+  },
+  {
+    "id": 12088,
+    "title": "Fortress",
+    "poster_url": "https://image.tmdb.org/t/p/w500/evjpqWPUY4VpOdyLpeRfkGU8DiR.jpg",
+    "release_date": "1993-09-03"
   },
   {
     "id": 319,
@@ -2376,10 +2376,10 @@ const MOVIES_DATA = [
     "release_date": "1993-10-29"
   },
   {
-    "id": 6075,
-    "title": "Carlito's Way",
-    "poster_url": "https://image.tmdb.org/t/p/w500/g6D7mjQtndu768cusGmoEQY9fTB.jpg",
-    "release_date": "1993-11-10"
+    "id": 713,
+    "title": "The Piano",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rx8RKXn8OtuS6lqloYsjyrGOUp4.jpg",
+    "release_date": "1993-11-12"
   },
   {
     "id": 2758,
@@ -2390,14 +2390,8 @@ const MOVIES_DATA = [
   {
     "id": 788,
     "title": "Mrs. Doubtfire",
-    "poster_url": "https://image.tmdb.org/t/p/w500/shHrSmXS5140o6sQzgzXxn3KqSm.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ualFkVe5zYDphGuJv37byW2Suim.jpg",
     "release_date": "1993-11-24"
-  },
-  {
-    "id": 6279,
-    "title": "Sister Act 2: Back in the Habit",
-    "poster_url": "https://image.tmdb.org/t/p/w500/dlkBp5S6Ei5f54031rAhyb4IwML.jpg",
-    "release_date": "1993-12-09"
   },
   {
     "id": 9944,
@@ -2424,10 +2418,10 @@ const MOVIES_DATA = [
     "release_date": "1994-02-04"
   },
   {
-    "id": 712,
-    "title": "Four Weddings and a Funeral",
-    "poster_url": "https://image.tmdb.org/t/p/w500/qa72G2VS0bpxms6yo0tI9vsHm2e.jpg",
-    "release_date": "1994-03-09"
+    "id": 1587,
+    "title": "What's Eating Gilbert Grape",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8FxWgsfDNosewo7H65oE4QkOb7g.jpg",
+    "release_date": "1994-03-04"
   },
   {
     "id": 36593,
@@ -2436,10 +2430,28 @@ const MOVIES_DATA = [
     "release_date": "1994-03-18"
   },
   {
+    "id": 28032,
+    "title": "Thumbelina",
+    "poster_url": "https://image.tmdb.org/t/p/w500/eBvSSfwAKgcjF4eyaeNSzTCpfaF.jpg",
+    "release_date": "1994-03-30"
+  },
+  {
     "id": 9495,
     "title": "The Crow",
     "poster_url": "https://image.tmdb.org/t/p/w500/rMMB3v6jYHjsvXRNJYESacoTD7j.jpg",
     "release_date": "1994-05-11"
+  },
+  {
+    "id": 15969,
+    "title": "The Return of Jafar",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7SC793qtORB6YL4mu0F5o3hfjDQ.jpg",
+    "release_date": "1994-05-20"
+  },
+  {
+    "id": 306,
+    "title": "Beverly Hills Cop III",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7vIpCkgGEfk5LZwm78nMxswLJRH.jpg",
+    "release_date": "1994-05-24"
   },
   {
     "id": 888,
@@ -2460,15 +2472,9 @@ const MOVIES_DATA = [
     "release_date": "1994-06-24"
   },
   {
-    "id": 11212,
-    "title": "Baby's Day Out",
-    "poster_url": "https://image.tmdb.org/t/p/w500/21U2jwl36hoTHsXB3fDuIQkcchu.jpg",
-    "release_date": "1994-07-01"
-  },
-  {
     "id": 13,
     "title": "Forrest Gump",
-    "poster_url": "https://image.tmdb.org/t/p/w500/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/saHP97rTPS5eLmrLQEcANmKrsFl.jpg",
     "release_date": "1994-07-06"
   },
   {
@@ -2476,12 +2482,6 @@ const MOVIES_DATA = [
     "title": "True Lies",
     "poster_url": "https://image.tmdb.org/t/p/w500/pqdvCBDThAOjlA0XBzbNm7GvwpU.jpg",
     "release_date": "1994-07-15"
-  },
-  {
-    "id": 10731,
-    "title": "The Client",
-    "poster_url": "https://image.tmdb.org/t/p/w500/oLdkJ4ZjxPtFSUChdjDQvHM9l75.jpg",
-    "release_date": "1994-07-20"
   },
   {
     "id": 854,
@@ -2506,6 +2506,12 @@ const MOVIES_DATA = [
     "title": "Natural Born Killers",
     "poster_url": "https://image.tmdb.org/t/p/w500/fEKZwT91gxvkAoyPgpNXo8W5fu0.jpg",
     "release_date": "1994-08-26"
+  },
+  {
+    "id": 2636,
+    "title": "The Specialist",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9CVAjtkSaFs9FyddGfThj11ZuQq.jpg",
+    "release_date": "1994-10-07"
   },
   {
     "id": 278,
@@ -2538,22 +2544,16 @@ const MOVIES_DATA = [
     "release_date": "1994-11-11"
   },
   {
-    "id": 11395,
-    "title": "The Santa Clause",
-    "poster_url": "https://image.tmdb.org/t/p/w500/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg",
-    "release_date": "1994-11-11"
+    "id": 8984,
+    "title": "Disclosure",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9e8cp3ho2aZrHMFgitysCoJxXwP.jpg",
+    "release_date": "1994-12-09"
   },
   {
     "id": 8467,
     "title": "Dumb and Dumber",
     "poster_url": "https://image.tmdb.org/t/p/w500/4LdpBXiCyGKkR8FGHgjKlphrfUc.jpg",
     "release_date": "1994-12-16"
-  },
-  {
-    "id": 9587,
-    "title": "Little Women",
-    "poster_url": "https://image.tmdb.org/t/p/w500/1ZzH1XMcKAe5NdrKL5MfcqZHHsZ.jpg",
-    "release_date": "1994-12-21"
   },
   {
     "id": 11667,
@@ -2574,6 +2574,12 @@ const MOVIES_DATA = [
     "release_date": "1995-01-27"
   },
   {
+    "id": 12106,
+    "title": "The Quick and the Dead",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jhEmrXJpP6F3cqwyLjvgBgxxxFA.jpg",
+    "release_date": "1995-02-09"
+  },
+  {
     "id": 9737,
     "title": "Bad Boys",
     "poster_url": "https://image.tmdb.org/t/p/w500/x1ygBecKHfXX4M2kRhmFKWfWbJc.jpg",
@@ -2584,12 +2590,6 @@ const MOVIES_DATA = [
     "title": "A Goofy Movie",
     "poster_url": "https://image.tmdb.org/t/p/w500/bycmMhO3iIoEDzP768sUjq2RV4T.jpg",
     "release_date": "1995-04-07"
-  },
-  {
-    "id": 8963,
-    "title": "Crimson Tide",
-    "poster_url": "https://image.tmdb.org/t/p/w500/21nqRJ6ofEgVvEl68J4O9V26Xzy.jpg",
-    "release_date": "1995-05-12"
   },
   {
     "id": 1572,
@@ -2622,16 +2622,22 @@ const MOVIES_DATA = [
     "release_date": "1995-06-23"
   },
   {
+    "id": 9482,
+    "title": "Judge Dredd",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cfSnKn8NDU3m8UxihjVcYprA0Aq.jpg",
+    "release_date": "1995-06-30"
+  },
+  {
     "id": 568,
     "title": "Apollo 13",
     "poster_url": "https://image.tmdb.org/t/p/w500/tVeKscCm2fY1xDXZk8PgnZ87h9S.jpg",
     "release_date": "1995-06-30"
   },
   {
-    "id": 9482,
-    "title": "Judge Dredd",
-    "poster_url": "https://image.tmdb.org/t/p/w500/cfSnKn8NDU3m8UxihjVcYprA0Aq.jpg",
-    "release_date": "1995-06-30"
+    "id": 6520,
+    "title": "First Knight",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dJH5bwtu3UxbwRsSlhlhmMrV8ZH.jpg",
+    "release_date": "1995-07-07"
   },
   {
     "id": 9603,
@@ -2644,18 +2650,6 @@ const MOVIES_DATA = [
     "title": "Waterworld",
     "poster_url": "https://image.tmdb.org/t/p/w500/X4UyUO5jgzs3c5YafnmYKLKKYw.jpg",
     "release_date": "1995-07-28"
-  },
-  {
-    "id": 9312,
-    "title": "Mortal Kombat",
-    "poster_url": "https://image.tmdb.org/t/p/w500/9YhpvhhvLrtL1wlwEfpVL16GI9d.jpg",
-    "release_date": "1995-08-18"
-  },
-  {
-    "id": 10428,
-    "title": "Hackers",
-    "poster_url": "https://image.tmdb.org/t/p/w500/qfx2EENW1sOpKNVKLzr7VOhlxkt.jpg",
-    "release_date": "1995-09-14"
   },
   {
     "id": 629,
@@ -2676,16 +2670,22 @@ const MOVIES_DATA = [
     "release_date": "1995-09-22"
   },
   {
-    "id": 9273,
-    "title": "Ace Ventura: When Nature Calls",
-    "poster_url": "https://image.tmdb.org/t/p/w500/wcinCf1ov2D6M3P7BBZkzQFOiIb.jpg",
-    "release_date": "1995-11-10"
+    "id": 1710,
+    "title": "Copycat",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oMgwJb016znNZcpDR20eXxZoW8A.jpg",
+    "release_date": "1995-10-27"
   },
   {
     "id": 710,
     "title": "GoldenEye",
     "poster_url": "https://image.tmdb.org/t/p/w500/z0ljRnNxIO7CRBhLEO0DvLgAFPR.jpg",
     "release_date": "1995-11-16"
+  },
+  {
+    "id": 11517,
+    "title": "Money Train",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jWBDz6Mf9aQVBiUS76JQsEhvoJl.jpg",
+    "release_date": "1995-11-21"
   },
   {
     "id": 862,
@@ -2702,7 +2702,7 @@ const MOVIES_DATA = [
   {
     "id": 4584,
     "title": "Sense and Sensibility",
-    "poster_url": "https://image.tmdb.org/t/p/w500/9YdQ73YmvInxpXZVNjEKePw9tRO.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cBK2yL3HqhFvIVd7lLtazWlRZPR.jpg",
     "release_date": "1995-12-13"
   },
   {
@@ -2734,12 +2734,6 @@ const MOVIES_DATA = [
     "title": "Broken Arrow",
     "poster_url": "https://image.tmdb.org/t/p/w500/iBPMwYYJFvdCBkXrwV75peo5Lz2.jpg",
     "release_date": "1996-02-09"
-  },
-  {
-    "id": 9614,
-    "title": "Happy Gilmore",
-    "poster_url": "https://image.tmdb.org/t/p/w500/4RnCeRzvI1xk5tuNWjpDKzSnJDk.jpg",
-    "release_date": "1996-02-16"
   },
   {
     "id": 1592,
@@ -2778,6 +2772,12 @@ const MOVIES_DATA = [
     "release_date": "1996-06-07"
   },
   {
+    "id": 9894,
+    "title": "The Cable Guy",
+    "poster_url": "https://image.tmdb.org/t/p/w500/YJt9l3RdrRohI95btQKPXwpdii.jpg",
+    "release_date": "1996-06-14"
+  },
+  {
     "id": 10545,
     "title": "The Hunchback of Notre Dame",
     "poster_url": "https://image.tmdb.org/t/p/w500/dmMBtXuFzZzLYgeQXkOkg98w2Ak.jpg",
@@ -2802,16 +2802,16 @@ const MOVIES_DATA = [
     "release_date": "1996-08-02"
   },
   {
-    "id": 12123,
-    "title": "Chain Reaction",
-    "poster_url": "https://image.tmdb.org/t/p/w500/4ahjVHwXXsq5zK57ds8FwWY73MS.jpg",
-    "release_date": "1996-08-02"
-  },
-  {
     "id": 627,
     "title": "Trainspotting",
     "poster_url": "https://image.tmdb.org/t/p/w500/1jUC02qsqS2NxBMFarbIhcQtazV.jpg",
     "release_date": "1996-08-09"
+  },
+  {
+    "id": 10861,
+    "title": "Maximum Risk",
+    "poster_url": "https://image.tmdb.org/t/p/w500/18HVWwyLihWJPzGpSVl3omRRMyL.jpg",
+    "release_date": "1996-09-13"
   },
   {
     "id": 819,
@@ -2826,10 +2826,10 @@ const MOVIES_DATA = [
     "release_date": "1996-11-01"
   },
   {
-    "id": 409,
-    "title": "The English Patient",
-    "poster_url": "https://image.tmdb.org/t/p/w500/8eHHqMg8qEYtVw8LQLygsHXSR2q.jpg",
-    "release_date": "1996-11-14"
+    "id": 3595,
+    "title": "Ransom",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4nmOA5ZOY2VlHzwSlKY03sF2JUz.jpg",
+    "release_date": "1996-11-08"
   },
   {
     "id": 2300,
@@ -2838,9 +2838,15 @@ const MOVIES_DATA = [
     "release_date": "1996-11-15"
   },
   {
+    "id": 199,
+    "title": "Star Trek: First Contact",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kYsoZC7BWVYOs2B7P1l6yck7hEG.jpg",
+    "release_date": "1996-11-22"
+  },
+  {
     "id": 9279,
     "title": "Jingle All the Way",
-    "poster_url": "https://image.tmdb.org/t/p/w500/lHLOUt0ZIQLC5asHdIQBoTUvaEp.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vhdLrQ3P2JxlxsTREUsr2nbtnjS.jpg",
     "release_date": "1996-11-22"
   },
   {
@@ -2848,18 +2854,6 @@ const MOVIES_DATA = [
     "title": "101 Dalmatians",
     "poster_url": "https://image.tmdb.org/t/p/w500/8o2ADoAyG796UwTjwBFjPyBz0yG.jpg",
     "release_date": "1996-11-27"
-  },
-  {
-    "id": 9390,
-    "title": "Jerry Maguire",
-    "poster_url": "https://image.tmdb.org/t/p/w500/lABvGN7fDk5ifnwZoxij6G96t2w.jpg",
-    "release_date": "1996-12-13"
-  },
-  {
-    "id": 75,
-    "title": "Mars Attacks!",
-    "poster_url": "https://image.tmdb.org/t/p/w500/hll4O5vSAfnZDb6JbnP06GPtz7b.jpg",
-    "release_date": "1996-12-13"
   },
   {
     "id": 4232,
@@ -2874,10 +2868,10 @@ const MOVIES_DATA = [
     "release_date": "1997-01-31"
   },
   {
-    "id": 638,
-    "title": "Lost Highway",
-    "poster_url": "https://image.tmdb.org/t/p/w500/5POhfNeFPIi4VUNwCTaK85sh98r.jpg",
-    "release_date": "1997-02-21"
+    "id": 884,
+    "title": "Crash",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gpai5oUFyFGLHOCsYTvVMqlbY7A.jpg",
+    "release_date": "1997-03-20"
   },
   {
     "id": 1624,
@@ -2928,9 +2922,21 @@ const MOVIES_DATA = [
     "release_date": "1997-07-11"
   },
   {
+    "id": 8834,
+    "title": "Conspiracy Theory",
+    "poster_url": "https://image.tmdb.org/t/p/w500/sTyTKZVikQU6g50HE8HR1tBSRxj.jpg",
+    "release_date": "1997-08-08"
+  },
+  {
     "id": 8413,
     "title": "Event Horizon",
     "poster_url": "https://image.tmdb.org/t/p/w500/qfluaDXv0cIdLwgQWzNB2piHL2q.jpg",
+    "release_date": "1997-08-15"
+  },
+  {
+    "id": 2142,
+    "title": "Cop Land",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qzR7m6kUhsbdid3xRK2jTXjyNmG.jpg",
     "release_date": "1997-08-15"
   },
   {
@@ -2952,21 +2958,21 @@ const MOVIES_DATA = [
     "release_date": "1997-10-03"
   },
   {
-    "id": 978,
-    "title": "Seven Years in Tibet",
-    "poster_url": "https://image.tmdb.org/t/p/w500/qm87HHUew8ICtUCM4asO3gFYvby.jpg",
-    "release_date": "1997-10-10"
-  },
-  {
     "id": 1813,
     "title": "The Devil's Advocate",
     "poster_url": "https://image.tmdb.org/t/p/w500/5ZzBGpxy55OQzHxKVY11IpY6a0o.jpg",
     "release_date": "1997-10-17"
   },
   {
+    "id": 782,
+    "title": "Gattaca",
+    "poster_url": "https://image.tmdb.org/t/p/w500/eSKr5Fl1MEC7zpAXaLWBWSBjgJq.jpg",
+    "release_date": "1997-10-24"
+  },
+  {
     "id": 4995,
     "title": "Boogie Nights",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2hVSN9yOfoI8EUTqcVW6zCIyQ1G.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wnE24UPCPQsQnbBOu4zVE2qaDNm.jpg",
     "release_date": "1997-10-31"
   },
   {
@@ -2988,34 +2994,34 @@ const MOVIES_DATA = [
     "release_date": "1997-11-26"
   },
   {
-    "id": 9714,
-    "title": "Home Alone 3",
-    "poster_url": "https://image.tmdb.org/t/p/w500/6uOadrCfle0n2LOOxHbgWEdnrm2.jpg",
-    "release_date": "1997-12-12"
-  },
-  {
     "id": 4233,
     "title": "Scream 2",
     "poster_url": "https://image.tmdb.org/t/p/w500/dORlVasiaDkJXTqt9bdH7nFNs6C.jpg",
     "release_date": "1997-12-12"
   },
   {
-    "id": 714,
-    "title": "Tomorrow Never Dies",
-    "poster_url": "https://image.tmdb.org/t/p/w500/gZm002w7q9yLOkltxT76TWGfdZX.jpg",
+    "id": 9714,
+    "title": "Home Alone 3",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6uOadrCfle0n2LOOxHbgWEdnrm2.jpg",
     "release_date": "1997-12-12"
   },
   {
-    "id": 184,
-    "title": "Jackie Brown",
-    "poster_url": "https://image.tmdb.org/t/p/w500/rOUx7qg4KmEh1juEDwqzbDSL1Nr.jpg",
-    "release_date": "1997-12-25"
+    "id": 2898,
+    "title": "As Good as It Gets",
+    "poster_url": "https://image.tmdb.org/t/p/w500/xXxuJPNUDZ0vjsAXca0O5p3leVB.jpg",
+    "release_date": "1997-12-19"
   },
   {
     "id": 489,
     "title": "Good Will Hunting",
     "poster_url": "https://image.tmdb.org/t/p/w500/z2FnLKpFi1HPO7BEJxdkv6hpJSU.jpg",
     "release_date": "1998-01-09"
+  },
+  {
+    "id": 14533,
+    "title": "Gia",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oFi5OIvBf59W1KFaN0cuiMEEbs1.jpg",
+    "release_date": "1998-01-31"
   },
   {
     "id": 115,
@@ -3036,6 +3042,12 @@ const MOVIES_DATA = [
     "release_date": "1998-05-20"
   },
   {
+    "id": 1878,
+    "title": "Fear and Loathing in Las Vegas",
+    "poster_url": "https://image.tmdb.org/t/p/w500/tisNLcMkxryU2zxhi0PiyDFqhm0.jpg",
+    "release_date": "1998-05-22"
+  },
+  {
     "id": 37165,
     "title": "The Truman Show",
     "poster_url": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
@@ -3048,34 +3060,16 @@ const MOVIES_DATA = [
     "release_date": "1998-06-19"
   },
   {
-    "id": 846,
-    "title": "The X-Files",
-    "poster_url": "https://image.tmdb.org/t/p/w500/yLIw6shz2WC3W3iI0jROsF4B2ha.jpg",
-    "release_date": "1998-06-19"
-  },
-  {
     "id": 95,
     "title": "Armageddon",
     "poster_url": "https://image.tmdb.org/t/p/w500/eTM3qtGhDU8cvjpoa6KEt5E2auU.jpg",
     "release_date": "1998-07-01"
   },
   {
-    "id": 944,
-    "title": "Lethal Weapon 4",
-    "poster_url": "https://image.tmdb.org/t/p/w500/pTLliHRoG0Qwp6qycmrMB4bD3mr.jpg",
-    "release_date": "1998-07-10"
-  },
-  {
     "id": 544,
     "title": "There's Something About Mary",
     "poster_url": "https://image.tmdb.org/t/p/w500/slJD1Dvnsf15LoeqhERsyzisAdn.jpg",
     "release_date": "1998-07-15"
-  },
-  {
-    "id": 9342,
-    "title": "The Mask of Zorro",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bdMufwGDDzqu4kTSQwrKc5WR4bu.jpg",
-    "release_date": "1998-07-16"
   },
   {
     "id": 857,
@@ -3090,10 +3084,10 @@ const MOVIES_DATA = [
     "release_date": "1998-07-29"
   },
   {
-    "id": 9631,
-    "title": "The Negotiator",
-    "poster_url": "https://image.tmdb.org/t/p/w500/dUMHEymATOGbs2K3E4dmNSVBgFQ.jpg",
-    "release_date": "1998-07-29"
+    "id": 11675,
+    "title": "Halloween H20: 20 Years Later",
+    "poster_url": "https://image.tmdb.org/t/p/w500/lqLXUm3oK59sGJKRH2Zjj2m3iMg.jpg",
+    "release_date": "1998-08-05"
   },
   {
     "id": 36647,
@@ -3110,8 +3104,26 @@ const MOVIES_DATA = [
   {
     "id": 9769,
     "title": "Lolita",
-    "poster_url": "https://image.tmdb.org/t/p/w500/9INcC14WZjCMKGE360VXmklCLdZ.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8ThaGfEW2tJleBYRUXQ6UUOl00d.jpg",
     "release_date": "1998-09-25"
+  },
+  {
+    "id": 8195,
+    "title": "Ronin",
+    "poster_url": "https://image.tmdb.org/t/p/w500/AirrhRJjHwytOV0pdLu7YZ4DEyr.jpg",
+    "release_date": "1998-09-25"
+  },
+  {
+    "id": 9877,
+    "title": "Urban Legend",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dUvZDNU9G0njhM628NA5phASntq.jpg",
+    "release_date": "1998-09-25"
+  },
+  {
+    "id": 8916,
+    "title": "Antz",
+    "poster_url": "https://image.tmdb.org/t/p/w500/lWPjxbUMpAHFkJpZHHNWhQaRsax.jpg",
+    "release_date": "1998-10-02"
   },
   {
     "id": 6435,
@@ -3138,22 +3150,10 @@ const MOVIES_DATA = [
     "release_date": "1998-11-20"
   },
   {
-    "id": 9798,
-    "title": "Enemy of the State",
-    "poster_url": "https://image.tmdb.org/t/p/w500/x9pXrMKLsBGGOFyyZ0Gwt9YpVub.jpg",
-    "release_date": "1998-11-20"
-  },
-  {
     "id": 9487,
     "title": "A Bug's Life",
     "poster_url": "https://image.tmdb.org/t/p/w500/Ah3J9OJVc2CNCuH2zMydXy9fmIC.jpg",
     "release_date": "1998-11-25"
-  },
-  {
-    "id": 9489,
-    "title": "You've Got Mail",
-    "poster_url": "https://image.tmdb.org/t/p/w500/rJLUSpmdxSMqqEsyzeCni3vy1ca.jpg",
-    "release_date": "1998-12-18"
   },
   {
     "id": 9837,
@@ -3162,10 +3162,16 @@ const MOVIES_DATA = [
     "release_date": "1998-12-18"
   },
   {
-    "id": 8741,
-    "title": "The Thin Red Line",
-    "poster_url": "https://image.tmdb.org/t/p/w500/seMydAaoxQP6F0xbE1jOcTmn5Jr.jpg",
-    "release_date": "1999-01-15"
+    "id": 9489,
+    "title": "You've Got Mail",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rJLUSpmdxSMqqEsyzeCni3vy1ca.jpg",
+    "release_date": "1998-12-18"
+  },
+  {
+    "id": 11622,
+    "title": "Blast from the Past",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qVN4bbVX2tzaNbAdEJT5eOPq26c.jpg",
+    "release_date": "1999-02-12"
   },
   {
     "id": 796,
@@ -3186,6 +3192,12 @@ const MOVIES_DATA = [
     "release_date": "1999-03-31"
   },
   {
+    "id": 1844,
+    "title": "Entrapment",
+    "poster_url": "https://image.tmdb.org/t/p/w500/psrm7DToacaxQvgViBAcrYiLKzH.jpg",
+    "release_date": "1999-04-30"
+  },
+  {
     "id": 564,
     "title": "The Mummy",
     "poster_url": "https://image.tmdb.org/t/p/w500/yhIsVvcUm7QxzLfT6HW2wLf5ajY.jpg",
@@ -3204,16 +3216,16 @@ const MOVIES_DATA = [
     "release_date": "1999-05-28"
   },
   {
-    "id": 817,
-    "title": "Austin Powers: The Spy Who Shagged Me",
-    "poster_url": "https://image.tmdb.org/t/p/w500/jiF7UShERJFn5RtgfBK2lIJrOTc.jpg",
-    "release_date": "1999-06-08"
-  },
-  {
     "id": 37135,
     "title": "Tarzan",
     "poster_url": "https://image.tmdb.org/t/p/w500/bTvHlcqiOjGa3lFtbrTLTM3zasY.jpg",
     "release_date": "1999-06-18"
+  },
+  {
+    "id": 9473,
+    "title": "South Park: Bigger, Longer & Uncut",
+    "poster_url": "https://image.tmdb.org/t/p/w500/tS0PedvA2mFO9VCHYwQpaU1K36U.jpg",
+    "release_date": "1999-06-30"
   },
   {
     "id": 2105,
@@ -3228,10 +3240,10 @@ const MOVIES_DATA = [
     "release_date": "1999-07-16"
   },
   {
-    "id": 8914,
-    "title": "Deep Blue Sea",
-    "poster_url": "https://image.tmdb.org/t/p/w500/fyn0zyCI4kIlbDoHH0Hzv09hDC5.jpg",
-    "release_date": "1999-07-28"
+    "id": 2667,
+    "title": "The Blair Witch Project",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9050VGrYjYrEjpOvDZVAngLbg1f.jpg",
+    "release_date": "1999-07-30"
   },
   {
     "id": 745,
@@ -3246,22 +3258,10 @@ const MOVIES_DATA = [
     "release_date": "1999-08-06"
   },
   {
-    "id": 1911,
-    "title": "The 13th Warrior",
-    "poster_url": "https://image.tmdb.org/t/p/w500/pj1IQQ7ajwaOrjjTCxyM1L4mSnX.jpg",
-    "release_date": "1999-08-27"
-  },
-  {
-    "id": 11001,
-    "title": "Blue Streak",
-    "poster_url": "https://image.tmdb.org/t/p/w500/jek2osBtFhzU6Hjj7yp1egOtbqO.jpg",
-    "release_date": "1999-09-17"
-  },
-  {
-    "id": 10398,
-    "title": "Double Jeopardy",
-    "poster_url": "https://image.tmdb.org/t/p/w500/dPd9QvEeMQpgHO6iLB1LqALTZl.jpg",
-    "release_date": "1999-09-24"
+    "id": 913,
+    "title": "The Thomas Crown Affair",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5yqs1MVlqdIg1DY5adC5jFx3d7j.jpg",
+    "release_date": "1999-08-06"
   },
   {
     "id": 14,
@@ -3294,10 +3294,10 @@ const MOVIES_DATA = [
     "release_date": "1999-11-24"
   },
   {
-    "id": 9946,
-    "title": "End of Days",
-    "poster_url": "https://image.tmdb.org/t/p/w500/pY8FbKKl3VD0jRI1iDFrwN6alLa.jpg",
-    "release_date": "1999-11-24"
+    "id": 492,
+    "title": "Being John Malkovich",
+    "poster_url": "https://image.tmdb.org/t/p/w500/31FGQu3OnwdmS4COquENe0vMZc0.jpg",
+    "release_date": "1999-12-03"
   },
   {
     "id": 497,
@@ -3312,15 +3312,33 @@ const MOVIES_DATA = [
     "release_date": "1999-12-25"
   },
   {
-    "id": 622,
-    "title": "The Ninth Gate",
-    "poster_url": "https://image.tmdb.org/t/p/w500/rxw9l9YNL14ODdmAavUwHLBjiDo.jpg",
-    "release_date": "2000-03-10"
+    "id": 334,
+    "title": "Magnolia",
+    "poster_url": "https://image.tmdb.org/t/p/w500/tpfC325Jk6S38VTe5dDWjWtoyxr.jpg",
+    "release_date": "2000-01-07"
+  },
+  {
+    "id": 4234,
+    "title": "Scream 3",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iFrDIex06Jpgs3dTI8vXlVB1jd.jpg",
+    "release_date": "2000-02-04"
+  },
+  {
+    "id": 1907,
+    "title": "The Beach",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4y7LxD8TSi6AtsM2xSYqUm1gu7u.jpg",
+    "release_date": "2000-02-11"
   },
   {
     "id": 9532,
     "title": "Final Destination",
     "poster_url": "https://image.tmdb.org/t/p/w500/1mXhlQMnlfvJ2frxTjZSQNnA9Vp.jpg",
+    "release_date": "2000-03-17"
+  },
+  {
+    "id": 462,
+    "title": "Erin Brockovich",
+    "poster_url": "https://image.tmdb.org/t/p/w500/eMs20iUQyZVs05Ck7Q0LNnRsstr.jpg",
     "release_date": "2000-03-17"
   },
   {
@@ -3338,8 +3356,14 @@ const MOVIES_DATA = [
   {
     "id": 98,
     "title": "Gladiator",
-    "poster_url": "https://image.tmdb.org/t/p/w500/wN2xWp1eIwCKOD0BHTcErTBv1Uq.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
     "release_date": "2000-05-05"
+  },
+  {
+    "id": 10567,
+    "title": "Dinosaur",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rSje3FS7ycJSglowlngjsvDt7vO.jpg",
+    "release_date": "2000-05-19"
   },
   {
     "id": 955,
@@ -3350,19 +3374,13 @@ const MOVIES_DATA = [
   {
     "id": 9679,
     "title": "Gone in Sixty Seconds",
-    "poster_url": "https://image.tmdb.org/t/p/w500/fToQDmkBtiXYGh9xfgAh3gpo6GZ.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/igB7rmmnMYepq6dycwjEHJzCy6h.jpg",
     "release_date": "2000-06-09"
   },
   {
     "id": 7443,
     "title": "Chicken Run",
     "poster_url": "https://image.tmdb.org/t/p/w500/8XgmIsbpVamdhwcNVsYzohFZTtT.jpg",
-    "release_date": "2000-06-23"
-  },
-  {
-    "id": 2123,
-    "title": "Me, Myself & Irene",
-    "poster_url": "https://image.tmdb.org/t/p/w500/rvRrcbLbpn7UJGRH1JupgHOeJFq.jpg",
     "release_date": "2000-06-23"
   },
   {
@@ -3384,28 +3402,22 @@ const MOVIES_DATA = [
     "release_date": "2000-07-07"
   },
   {
-    "id": 2655,
-    "title": "What Lies Beneath",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2L3Cn0CizbSy2E9KJt1SiOSyb6p.jpg",
-    "release_date": "2000-07-21"
-  },
-  {
-    "id": 9383,
-    "title": "Hollow Man",
-    "poster_url": "https://image.tmdb.org/t/p/w500/sd3qUIv5uoP2oTbqv66CzXSPjKG.jpg",
-    "release_date": "2000-08-04"
-  },
-  {
-    "id": 786,
-    "title": "Almost Famous",
-    "poster_url": "https://image.tmdb.org/t/p/w500/3rrkyLYbgLj84AYvjhdcJot4JPx.jpg",
-    "release_date": "2000-09-22"
+    "id": 10637,
+    "title": "Remember the Titans",
+    "poster_url": "https://image.tmdb.org/t/p/w500/825ohvC4wZ3gCuncCaqkWeQnK8h.jpg",
+    "release_date": "2000-09-29"
   },
   {
     "id": 4327,
     "title": "Charlie's Angels",
     "poster_url": "https://image.tmdb.org/t/p/w500/paDTaHGLxhacythNZCT86VPanm6.jpg",
     "release_date": "2000-11-02"
+  },
+  {
+    "id": 71,
+    "title": "Billy Elliot",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mYtqgWCJiXpDeZwjVcC3OQGD8IR.jpg",
+    "release_date": "2000-11-10"
   },
   {
     "id": 8871,
@@ -3420,21 +3432,15 @@ const MOVIES_DATA = [
     "release_date": "2000-11-22"
   },
   {
-    "id": 11678,
-    "title": "Vertical Limit",
-    "poster_url": "https://image.tmdb.org/t/p/w500/kpqQUEi8eAyYHMDFACf6YlnPIu7.jpg",
-    "release_date": "2000-12-08"
+    "id": 5994,
+    "title": "The Family Man",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9wToOVsKuf0XeKhlauzCa3D8Gui.jpg",
+    "release_date": "2000-12-12"
   },
   {
     "id": 11688,
     "title": "The Emperor's New Groove",
     "poster_url": "https://image.tmdb.org/t/p/w500/wwbgkXQBEKtnyIJapk6gUgWkVw8.jpg",
-    "release_date": "2000-12-15"
-  },
-  {
-    "id": 3981,
-    "title": "What Women Want",
-    "poster_url": "https://image.tmdb.org/t/p/w500/eqkBEMDk1316Yx5wVoabWY07JAi.jpg",
     "release_date": "2000-12-15"
   },
   {
@@ -3444,15 +3450,9 @@ const MOVIES_DATA = [
     "release_date": "2000-12-22"
   },
   {
-    "id": 1493,
-    "title": "Miss Congeniality",
-    "poster_url": "https://image.tmdb.org/t/p/w500/pat3vKaRlB70he4ghwTMydR4TvP.jpg",
-    "release_date": "2000-12-22"
-  },
-  {
     "id": 107,
     "title": "Snatch",
-    "poster_url": "https://image.tmdb.org/t/p/w500/kJZoAHq1SLDdWjeNGtlHAnGpmFV.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kIBMvdZ3qLUycHLbT6IFs7UtaCq.jpg",
     "release_date": "2001-01-19"
   },
   {
@@ -3462,10 +3462,10 @@ const MOVIES_DATA = [
     "release_date": "2001-02-02"
   },
   {
-    "id": 853,
-    "title": "Enemy at the Gates",
-    "poster_url": "https://image.tmdb.org/t/p/w500/cHRAbVdsCWFaQrswRsBP7Bn255W.jpg",
-    "release_date": "2001-03-16"
+    "id": 634,
+    "title": "Bridget Jones's Diary",
+    "poster_url": "https://image.tmdb.org/t/p/w500/olMTi7uCaec9Yr3Ar07D2SIja1G.jpg",
+    "release_date": "2001-04-13"
   },
   {
     "id": 1734,
@@ -3498,9 +3498,9 @@ const MOVIES_DATA = [
     "release_date": "2001-05-25"
   },
   {
-    "id": 10865,
-    "title": "Atlantis: The Lost Empire",
-    "poster_url": "https://image.tmdb.org/t/p/w500/oK8yR6xSQreWf1ouP1VpXKwoop5.jpg",
+    "id": 1995,
+    "title": "Lara Croft: Tomb Raider",
+    "poster_url": "https://image.tmdb.org/t/p/w500/sJpl1EfHGZhbKtZ3fWTlwrpM1tH.jpg",
     "release_date": "2001-06-15"
   },
   {
@@ -3519,6 +3519,12 @@ const MOVIES_DATA = [
     "id": 8835,
     "title": "Legally Blonde",
     "poster_url": "https://image.tmdb.org/t/p/w500/9ohlMrJHQqKhfUKh7Zr3JQqHNLZ.jpg",
+    "release_date": "2001-07-13"
+  },
+  {
+    "id": 11371,
+    "title": "The Score",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fsb4m9XW59mei8GKznvI3lLzcfp.jpg",
     "release_date": "2001-07-13"
   },
   {
@@ -3543,12 +3549,6 @@ const MOVIES_DATA = [
     "id": 1933,
     "title": "The Others",
     "poster_url": "https://image.tmdb.org/t/p/w500/p8g1vlTvpM6nr2hMMiZ1fUlKF0D.jpg",
-    "release_date": "2001-08-10"
-  },
-  {
-    "id": 2770,
-    "title": "American Pie 2",
-    "poster_url": "https://image.tmdb.org/t/p/w500/854ZZxXdeabAs90mrV72NqShJqR.jpg",
     "release_date": "2001-08-10"
   },
   {
@@ -3630,18 +3630,6 @@ const MOVIES_DATA = [
     "release_date": "2002-03-15"
   },
   {
-    "id": 36586,
-    "title": "Blade II",
-    "poster_url": "https://image.tmdb.org/t/p/w500/wAn6VYamKbnOtfyTZ6arVtkMzDv.jpg",
-    "release_date": "2002-03-22"
-  },
-  {
-    "id": 9334,
-    "title": "The Scorpion King",
-    "poster_url": "https://image.tmdb.org/t/p/w500/aITIsX20tACn6jgtyDcCYpRT216.jpg",
-    "release_date": "2002-04-19"
-  },
-  {
     "id": 557,
     "title": "Spider-Man",
     "poster_url": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
@@ -3650,8 +3638,14 @@ const MOVIES_DATA = [
   {
     "id": 2251,
     "title": "Unfaithful",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bjiHEhuiwhIygzjczbTPAA07cGc.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/j3xkIHvceNKl6Y3odzWD1pwML0d.jpg",
     "release_date": "2002-05-10"
+  },
+  {
+    "id": 1894,
+    "title": "Star Wars: Episode II - Attack of the Clones",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oZNPzxqM2s5DyVWab09NTQScDQt.jpg",
+    "release_date": "2002-05-16"
   },
   {
     "id": 9023,
@@ -3660,10 +3654,10 @@ const MOVIES_DATA = [
     "release_date": "2002-05-24"
   },
   {
-    "id": 4614,
-    "title": "The Sum of All Fears",
-    "poster_url": "https://image.tmdb.org/t/p/w500/3E4LW4bjRhEMDeeXeIsmkJ94v8K.jpg",
-    "release_date": "2002-05-31"
+    "id": 9637,
+    "title": "Scooby-Doo",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mTAiBJGg8mqEfnYHHbi37ZoRSZm.jpg",
+    "release_date": "2002-06-14"
   },
   {
     "id": 2501,
@@ -3696,28 +3690,28 @@ const MOVIES_DATA = [
     "release_date": "2002-08-09"
   },
   {
-    "id": 10771,
-    "title": "The Tuxedo",
-    "poster_url": "https://image.tmdb.org/t/p/w500/lTMnOx7E2zEzIGY0og1KkfgYMhY.jpg",
-    "release_date": "2002-09-27"
-  },
-  {
     "id": 4108,
     "title": "The Transporter",
     "poster_url": "https://image.tmdb.org/t/p/w500/dncJ81z1BahrT3ogLvlxOUC5n4u.jpg",
     "release_date": "2002-10-02"
   },
   {
-    "id": 11013,
-    "title": "Secretary",
-    "poster_url": "https://image.tmdb.org/t/p/w500/8mHdYNKCmvjB1r87waCtEi9nvTt.jpg",
-    "release_date": "2002-10-11"
-  },
-  {
     "id": 565,
     "title": "The Ring",
     "poster_url": "https://image.tmdb.org/t/p/w500/AeRpUynJKDpJveklBJipOYrVxCS.jpg",
     "release_date": "2002-10-18"
+  },
+  {
+    "id": 9280,
+    "title": "Femme Fatale",
+    "poster_url": "https://image.tmdb.org/t/p/w500/i2OgxmZVbIsJxaLiYMjCSewsLty.jpg",
+    "release_date": "2002-11-06"
+  },
+  {
+    "id": 65,
+    "title": "8 Mile",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7BmQj8qE1FLuLTf7Xjf9sdIHzoa.jpg",
+    "release_date": "2002-11-08"
   },
   {
     "id": 672,
@@ -3738,10 +3732,10 @@ const MOVIES_DATA = [
     "release_date": "2002-11-27"
   },
   {
-    "id": 11852,
-    "title": "The Hot Chick",
-    "poster_url": "https://image.tmdb.org/t/p/w500/lnnGE4TKa05t20SZ2batuAhXCp4.jpg",
-    "release_date": "2002-12-13"
+    "id": 7299,
+    "title": "Equilibrium",
+    "poster_url": "https://image.tmdb.org/t/p/w500/yQuovle5Ov6q69XSdTNdH52eANc.jpg",
+    "release_date": "2002-12-06"
   },
   {
     "id": 121,
@@ -3750,22 +3744,28 @@ const MOVIES_DATA = [
     "release_date": "2002-12-18"
   },
   {
+    "id": 3131,
+    "title": "Gangs of New York",
+    "poster_url": "https://image.tmdb.org/t/p/w500/lemqKtcCuAano5aqrzxYiKC8kkn.jpg",
+    "release_date": "2002-12-19"
+  },
+  {
     "id": 640,
     "title": "Catch Me If You Can",
     "poster_url": "https://image.tmdb.org/t/p/w500/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg",
     "release_date": "2002-12-25"
   },
   {
-    "id": 9358,
-    "title": "Final Destination 2",
-    "poster_url": "https://image.tmdb.org/t/p/w500/vnFgxRlLTA9fDNcGXLiHmgwmIEo.jpg",
-    "release_date": "2003-01-31"
-  },
-  {
     "id": 9919,
     "title": "How to Lose a Guy in 10 Days",
     "poster_url": "https://image.tmdb.org/t/p/w500/2dlftyPz7mTYbrsPvTogyFmYd7d.jpg",
     "release_date": "2003-02-07"
+  },
+  {
+    "id": 11635,
+    "title": "Old School",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nYtuwNHpEoIbTgS3aFPSEwZNN6l.jpg",
+    "release_date": "2003-02-21"
   },
   {
     "id": 9567,
@@ -3778,6 +3778,12 @@ const MOVIES_DATA = [
     "title": "The Pianist",
     "poster_url": "https://image.tmdb.org/t/p/w500/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg",
     "release_date": "2003-03-28"
+  },
+  {
+    "id": 9506,
+    "title": "Anger Management",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8wX3S5HjL3bgb2yi4CfR2qIqbdH.jpg",
+    "release_date": "2003-04-11"
   },
   {
     "id": 2832,
@@ -3810,12 +3816,6 @@ const MOVIES_DATA = [
     "release_date": "2003-05-30"
   },
   {
-    "id": 1927,
-    "title": "Hulk",
-    "poster_url": "https://image.tmdb.org/t/p/w500/UllIft2jLSBaay3zQyMV4GNdfy.jpg",
-    "release_date": "2003-06-20"
-  },
-  {
     "id": 170,
     "title": "28 Days Later",
     "poster_url": "https://image.tmdb.org/t/p/w500/sQckQRt17VaWbo39GIu0TMOiszq.jpg",
@@ -3840,16 +3840,22 @@ const MOVIES_DATA = [
     "release_date": "2003-07-18"
   },
   {
-    "id": 10330,
-    "title": "Freaky Friday",
-    "poster_url": "https://image.tmdb.org/t/p/w500/y6kn3tUb4qrNZvV4TDIIjskZ9eV.jpg",
-    "release_date": "2003-08-06"
+    "id": 6466,
+    "title": "Freddy vs. Jason",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ffoBCQ7y63Tvo48HsJqr1XOiqiV.jpg",
+    "release_date": "2003-08-13"
   },
   {
     "id": 153,
     "title": "Lost in Translation",
     "poster_url": "https://image.tmdb.org/t/p/w500/3jCLmYDIIiSMPujbwygNpqdpM8N.jpg",
     "release_date": "2003-09-18"
+  },
+  {
+    "id": 7288,
+    "title": "Duplex",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mCQ4oO9djqcthBRD3ftTnR8qSP7.jpg",
+    "release_date": "2003-09-26"
   },
   {
     "id": 1584,
@@ -3870,10 +3876,10 @@ const MOVIES_DATA = [
     "release_date": "2003-10-15"
   },
   {
-    "id": 4256,
-    "title": "Scary Movie 3",
-    "poster_url": "https://image.tmdb.org/t/p/w500/8dLsax5KSwlCY5uWXETKjud5k6U.jpg",
-    "release_date": "2003-10-24"
+    "id": 9373,
+    "title": "The Texas Chainsaw Massacre",
+    "poster_url": "https://image.tmdb.org/t/p/w500/781px1eOtfVt1RdIsL4Dt1s3x7R.jpg",
+    "release_date": "2003-10-17"
   },
   {
     "id": 10009,
@@ -3886,12 +3892,6 @@ const MOVIES_DATA = [
     "title": "The Matrix Revolutions",
     "poster_url": "https://image.tmdb.org/t/p/w500/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
     "release_date": "2003-11-05"
-  },
-  {
-    "id": 508,
-    "title": "Love Actually",
-    "poster_url": "https://image.tmdb.org/t/p/w500/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
-    "release_date": "2003-11-07"
   },
   {
     "id": 10588,
@@ -3910,12 +3910,6 @@ const MOVIES_DATA = [
     "title": "The Lord of the Rings: The Return of the King",
     "poster_url": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
     "release_date": "2003-12-17"
-  },
-  {
-    "id": 11430,
-    "title": "The Lion King 1½",
-    "poster_url": "https://image.tmdb.org/t/p/w500/u2hN0WT7Dz46HfhQbr6uzSYfVW4.jpg",
-    "release_date": "2004-02-10"
   },
   {
     "id": 1824,
@@ -3942,10 +3936,10 @@ const MOVIES_DATA = [
     "release_date": "2004-03-19"
   },
   {
-    "id": 924,
-    "title": "Dawn of the Dead",
-    "poster_url": "https://image.tmdb.org/t/p/w500/ttquyxStEEctzghtA2f4PUGprDr.jpg",
-    "release_date": "2004-03-19"
+    "id": 13700,
+    "title": "Home on the Range",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cgKnkbO3fNWwKc9qLyLYdeZQ9Vj.jpg",
+    "release_date": "2004-04-02"
   },
   {
     "id": 10591,
@@ -3984,16 +3978,16 @@ const MOVIES_DATA = [
     "release_date": "2004-05-19"
   },
   {
+    "id": 435,
+    "title": "The Day After Tomorrow",
+    "poster_url": "https://image.tmdb.org/t/p/w500/Wr4HeYQRvwVCxzOV5TmGE7UkXq.jpg",
+    "release_date": "2004-05-28"
+  },
+  {
     "id": 673,
     "title": "Harry Potter and the Prisoner of Azkaban",
     "poster_url": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
     "release_date": "2004-06-04"
-  },
-  {
-    "id": 594,
-    "title": "The Terminal",
-    "poster_url": "https://image.tmdb.org/t/p/w500/cPB3ZMM4UdsSAhNdS4c7ps5nypY.jpg",
-    "release_date": "2004-06-17"
   },
   {
     "id": 12153,
@@ -4050,16 +4044,22 @@ const MOVIES_DATA = [
     "release_date": "2004-11-10"
   },
   {
+    "id": 2059,
+    "title": "National Treasure",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jKbZBMRFpF2EfFuvrsDZ2uQYsEQ.jpg",
+    "release_date": "2004-11-19"
+  },
+  {
     "id": 11836,
     "title": "The SpongeBob SquarePants Movie",
     "poster_url": "https://image.tmdb.org/t/p/w500/1rvzKV1d18EbDVaEd4VDzK3cgnY.jpg",
     "release_date": "2004-11-19"
   },
   {
-    "id": 163,
-    "title": "Ocean's Twelve",
-    "poster_url": "https://image.tmdb.org/t/p/w500/pE5anFf7nf6ah7V3VRezQ1KSovi.jpg",
-    "release_date": "2004-12-10"
+    "id": 2539,
+    "title": "Spanglish",
+    "poster_url": "https://image.tmdb.org/t/p/w500/x3OTaBvjqzhRL53Q39fOoIYqxyO.jpg",
+    "release_date": "2004-12-17"
   },
   {
     "id": 561,
@@ -4068,27 +4068,27 @@ const MOVIES_DATA = [
     "release_date": "2005-02-18"
   },
   {
-    "id": 10022,
-    "title": "The Pacifier",
-    "poster_url": "https://image.tmdb.org/t/p/w500/ayVLPibrtazh7U5FliWRLDMmG3d.jpg",
-    "release_date": "2005-03-04"
+    "id": 9928,
+    "title": "Robots",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fnKCh67l2DDG9NxxIlk9IpsXQ99.jpg",
+    "release_date": "2005-03-11"
   },
   {
-    "id": 13374,
-    "title": "Ice Princess",
-    "poster_url": "https://image.tmdb.org/t/p/w500/ptOO4Or8KyB4k3BRyyUvAPJCfYe.jpg",
-    "release_date": "2005-03-17"
-  },
-  {
-    "id": 187,
-    "title": "Sin City",
-    "poster_url": "https://image.tmdb.org/t/p/w500/i66G50wATMmPrvpP95f0XP6ZdVS.jpg",
-    "release_date": "2005-04-01"
+    "id": 7453,
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4fOFbNMjq708CQ7ou71by6rI6wZ.jpg",
+    "release_date": "2005-04-29"
   },
   {
     "id": 1495,
     "title": "Kingdom of Heaven",
-    "poster_url": "https://image.tmdb.org/t/p/w500/rNaBe4TwbMef71sgscqabpGKsxh.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/2NaFdWy9hkM35vZB1hkqsnTcms8.jpg",
+    "release_date": "2005-05-06"
+  },
+  {
+    "id": 10066,
+    "title": "House of Wax",
+    "poster_url": "https://image.tmdb.org/t/p/w500/aCLSgw1DaqkRvosYc3YUttBTtpT.jpg",
     "release_date": "2005-05-06"
   },
   {
@@ -4134,22 +4134,10 @@ const MOVIES_DATA = [
     "release_date": "2005-07-15"
   },
   {
-    "id": 9522,
-    "title": "Wedding Crashers",
-    "poster_url": "https://image.tmdb.org/t/p/w500/lFM3lk2zVzC1YFnKm0r6LbFPyRu.jpg",
-    "release_date": "2005-07-15"
-  },
-  {
     "id": 1635,
     "title": "The Island",
     "poster_url": "https://image.tmdb.org/t/p/w500/9MaZYEyFmQwNeDTxZGQEN8E0e4p.jpg",
     "release_date": "2005-07-22"
-  },
-  {
-    "id": 6957,
-    "title": "The 40 Year-Old Virgin",
-    "poster_url": "https://image.tmdb.org/t/p/w500/mVeoqL37gzhMXQVpONi9DGOQ3tZ.jpg",
-    "release_date": "2005-08-11"
   },
   {
     "id": 4442,
@@ -4158,10 +4146,10 @@ const MOVIES_DATA = [
     "release_date": "2005-08-26"
   },
   {
-    "id": 9335,
-    "title": "Transporter 2",
-    "poster_url": "https://image.tmdb.org/t/p/w500/cdm17vK8PxHfTi7ayZf6WKbOgUO.jpg",
-    "release_date": "2005-09-02"
+    "id": 8643,
+    "title": "The Exorcism of Emily Rose",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qMN0HIP34f736kkQcfvTfmL9TP3.jpg",
+    "release_date": "2005-09-09"
   },
   {
     "id": 3933,
@@ -4170,10 +4158,28 @@ const MOVIES_DATA = [
     "release_date": "2005-09-23"
   },
   {
+    "id": 533,
+    "title": "Wallace & Gromit: The Curse of the Were-Rabbit",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cMQ2lNd7sBe6PCf6zF5QxrKzbRG.jpg",
+    "release_date": "2005-10-07"
+  },
+  {
     "id": 9982,
     "title": "Chicken Little",
     "poster_url": "https://image.tmdb.org/t/p/w500/87FpA4b90eTaw3U6zmCNikoPLir.jpg",
     "release_date": "2005-11-04"
+  },
+  {
+    "id": 5236,
+    "title": "Kiss Kiss Bang Bang",
+    "poster_url": "https://image.tmdb.org/t/p/w500/aWfjIkpENFX6Uw82pET7EQ6jnrd.jpg",
+    "release_date": "2005-11-11"
+  },
+  {
+    "id": 6795,
+    "title": "Zathura: A Space Adventure",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gDb5BW2NLqZ9cvg9nyzkZVvmgze.jpg",
+    "release_date": "2005-11-11"
   },
   {
     "id": 674,
@@ -4200,6 +4206,12 @@ const MOVIES_DATA = [
     "release_date": "2005-12-14"
   },
   {
+    "id": 1690,
+    "title": "Hostel",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dDrtuWUKhgUGp12kgUWuP0NpTdF.jpg",
+    "release_date": "2006-01-06"
+  },
+  {
     "id": 142,
     "title": "Brokeback Mountain",
     "poster_url": "https://image.tmdb.org/t/p/w500/aByfQOQBNa4CMFwIgq3QrqY2ZHh.jpg",
@@ -4212,22 +4224,16 @@ const MOVIES_DATA = [
     "release_date": "2006-02-10"
   },
   {
-    "id": 9792,
-    "title": "The Hills Have Eyes",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2eJL1Ccr1FN3dm9OSDwyd8uaX1b.jpg",
-    "release_date": "2006-03-10"
-  },
-  {
     "id": 752,
     "title": "V for Vendetta",
     "poster_url": "https://image.tmdb.org/t/p/w500/1avD1JeaRiJX5M4ahPdZPypGoGN.jpg",
     "release_date": "2006-03-17"
   },
   {
-    "id": 9655,
-    "title": "She's the Man",
-    "poster_url": "https://image.tmdb.org/t/p/w500/8exPgs8jLGh26BGSrAyHa9MeFyO.jpg",
-    "release_date": "2006-03-17"
+    "id": 388,
+    "title": "Inside Man",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ffMUgkDZICNiyaws1Jkv8qG8uFW.jpg",
+    "release_date": "2006-03-24"
   },
   {
     "id": 950,
@@ -4248,6 +4254,12 @@ const MOVIES_DATA = [
     "release_date": "2006-05-05"
   },
   {
+    "id": 503,
+    "title": "Poseidon",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fDPdjGc8SUEDWfTwMaZlCE6NSi3.jpg",
+    "release_date": "2006-05-12"
+  },
+  {
     "id": 7518,
     "title": "Over the Hedge",
     "poster_url": "https://image.tmdb.org/t/p/w500/jtZnymorbnHY7mOiBXR14ZDJseM.jpg",
@@ -4264,12 +4276,6 @@ const MOVIES_DATA = [
     "title": "Cars",
     "poster_url": "https://image.tmdb.org/t/p/w500/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg",
     "release_date": "2006-06-09"
-  },
-  {
-    "id": 9339,
-    "title": "Click",
-    "poster_url": "https://image.tmdb.org/t/p/w500/oL0k5JA53PyoHSZqKb3cNkhwBCE.jpg",
-    "release_date": "2006-06-23"
   },
   {
     "id": 350,
@@ -4296,18 +4302,6 @@ const MOVIES_DATA = [
     "release_date": "2006-07-25"
   },
   {
-    "id": 9392,
-    "title": "The Descent",
-    "poster_url": "https://image.tmdb.org/t/p/w500/mxFPI4KYBk5ri9cPteIS8jiDFgj.jpg",
-    "release_date": "2006-08-04"
-  },
-  {
-    "id": 7512,
-    "title": "Idiocracy",
-    "poster_url": "https://image.tmdb.org/t/p/w500/6cTHBq49ApwsJaRr3ojlY1cmiXk.jpg",
-    "release_date": "2006-09-01"
-  },
-  {
     "id": 1422,
     "title": "The Departed",
     "poster_url": "https://image.tmdb.org/t/p/w500/nT97ifVT2J1yMQmeq20Qblg61T.jpg",
@@ -4332,10 +4326,10 @@ const MOVIES_DATA = [
     "release_date": "2006-11-17"
   },
   {
-    "id": 1579,
-    "title": "Apocalypto",
-    "poster_url": "https://image.tmdb.org/t/p/w500/cRY25Q32kDNPFDkFkxAs6bgCq3L.jpg",
-    "release_date": "2006-12-08"
+    "id": 7551,
+    "title": "Déjà Vu",
+    "poster_url": "https://image.tmdb.org/t/p/w500/eTX6hklzFOiEVqVukNCEedZKhix.jpg",
+    "release_date": "2006-11-22"
   },
   {
     "id": 1372,
@@ -4344,9 +4338,9 @@ const MOVIES_DATA = [
     "release_date": "2006-12-08"
   },
   {
-    "id": 1581,
-    "title": "The Holiday",
-    "poster_url": "https://image.tmdb.org/t/p/w500/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg",
+    "id": 1579,
+    "title": "Apocalypto",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cRY25Q32kDNPFDkFkxAs6bgCq3L.jpg",
     "release_date": "2006-12-08"
   },
   {
@@ -4368,6 +4362,12 @@ const MOVIES_DATA = [
     "release_date": "2007-01-05"
   },
   {
+    "id": 1427,
+    "title": "Perfume: The Story of a Murderer",
+    "poster_url": "https://image.tmdb.org/t/p/w500/2wrFrUej8ri5EpjgIkjKTAnr686.jpg",
+    "release_date": "2007-01-05"
+  },
+  {
     "id": 1265,
     "title": "Bridge to Terabithia",
     "poster_url": "https://image.tmdb.org/t/p/w500/ieIoNyJvtwQ6joyG6npTKxnCtGH.jpg",
@@ -4384,6 +4384,18 @@ const MOVIES_DATA = [
     "title": "Zodiac",
     "poster_url": "https://image.tmdb.org/t/p/w500/6YmeO4pB7XTh8P8F960O1uA14JO.jpg",
     "release_date": "2007-03-02"
+  },
+  {
+    "id": 1271,
+    "title": "300",
+    "poster_url": "https://image.tmdb.org/t/p/w500/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg",
+    "release_date": "2007-03-09"
+  },
+  {
+    "id": 14001,
+    "title": "Dead Silence",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rvcUVdATIHKZt7BSSttUkKbeBXN.jpg",
+    "release_date": "2007-03-16"
   },
   {
     "id": 7485,
@@ -4404,12 +4416,6 @@ const MOVIES_DATA = [
     "release_date": "2007-05-03"
   },
   {
-    "id": 1562,
-    "title": "28 Weeks Later",
-    "poster_url": "https://image.tmdb.org/t/p/w500/oix0aNv1lvW3nUGspUyvSIBlpbs.jpg",
-    "release_date": "2007-05-11"
-  },
-  {
     "id": 810,
     "title": "Shrek the Third",
     "poster_url": "https://image.tmdb.org/t/p/w500/n4SexGGQzI26E269tfpa80MZaGV.jpg",
@@ -4420,18 +4426,6 @@ const MOVIES_DATA = [
     "title": "Pirates of the Caribbean: At World's End",
     "poster_url": "https://image.tmdb.org/t/p/w500/jGWpG4YhpQwVmjyHEGkxEkeRf0S.jpg",
     "release_date": "2007-05-25"
-  },
-  {
-    "id": 298,
-    "title": "Ocean's Thirteen",
-    "poster_url": "https://image.tmdb.org/t/p/w500/pBsZs4zYUiUTemqbikTZ76iQRaU.jpg",
-    "release_date": "2007-06-07"
-  },
-  {
-    "id": 2698,
-    "title": "Evan Almighty",
-    "poster_url": "https://image.tmdb.org/t/p/w500/blI1ioXbgJWOJ3PbcBuSV65Ebwu.jpg",
-    "release_date": "2007-06-09"
   },
   {
     "id": 1571,
@@ -4470,15 +4464,27 @@ const MOVIES_DATA = [
     "release_date": "2007-08-17"
   },
   {
-    "id": 5559,
-    "title": "Bee Movie",
-    "poster_url": "https://image.tmdb.org/t/p/w500/tX2mgKFUkzFMZingSVD4vioZNz2.jpg",
-    "release_date": "2007-11-02"
+    "id": 2082,
+    "title": "Halloween",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cD8JrfSEI4j7WVnKM1GdiYzMoUh.jpg",
+    "release_date": "2007-08-31"
+  },
+  {
+    "id": 5915,
+    "title": "Into the Wild",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jnLnLYP5pGDfri04gxtAqAvkHMw.jpg",
+    "release_date": "2007-10-19"
   },
   {
     "id": 4982,
     "title": "American Gangster",
     "poster_url": "https://image.tmdb.org/t/p/w500/sX9idXDqRUxE5ffww3n3RV5gL55.jpg",
+    "release_date": "2007-11-02"
+  },
+  {
+    "id": 5559,
+    "title": "Bee Movie",
+    "poster_url": "https://image.tmdb.org/t/p/w500/tX2mgKFUkzFMZingSVD4vioZNz2.jpg",
     "release_date": "2007-11-02"
   },
   {
@@ -4488,15 +4494,15 @@ const MOVIES_DATA = [
     "release_date": "2007-11-21"
   },
   {
-    "id": 4523,
-    "title": "Enchanted",
-    "poster_url": "https://image.tmdb.org/t/p/w500/8KCNzCArLlvLdQoHx6npua2VSVc.jpg",
-    "release_date": "2007-11-21"
+    "id": 23202,
+    "title": "Trick 'r Treat",
+    "poster_url": "https://image.tmdb.org/t/p/w500/w0nmol4g7n6MFfhfphV7GzHHYjB.jpg",
+    "release_date": "2007-12-09"
   },
   {
     "id": 6479,
     "title": "I Am Legend",
-    "poster_url": "https://image.tmdb.org/t/p/w500/iPDkaSdKk2jRLTM65UOEoKtsIZ8.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fhbiz5BsGUVEZmzPP72SoPlbMz0.jpg",
     "release_date": "2007-12-14"
   },
   {
@@ -4506,16 +4512,22 @@ const MOVIES_DATA = [
     "release_date": "2007-12-14"
   },
   {
-    "id": 6637,
-    "title": "National Treasure: Book of Secrets",
-    "poster_url": "https://image.tmdb.org/t/p/w500/xxoIBbvmTj1ZttzV439jAvoovTw.jpg",
-    "release_date": "2007-12-21"
-  },
-  {
     "id": 7345,
     "title": "There Will Be Blood",
     "poster_url": "https://image.tmdb.org/t/p/w500/fa0RDkAlCec0STeMNAhPaF89q6U.jpg",
     "release_date": "2008-01-25"
+  },
+  {
+    "id": 9030,
+    "title": "The Eye",
+    "poster_url": "https://image.tmdb.org/t/p/w500/eW39LaILpKGLthbnC4KgUJErslK.jpg",
+    "release_date": "2008-02-01"
+  },
+  {
+    "id": 8321,
+    "title": "In Bruges",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vz3Vd6nfq9YZrVvyYx5RHFaYKV3.jpg",
+    "release_date": "2008-02-29"
   },
   {
     "id": 12222,
@@ -4524,10 +4536,10 @@ const MOVIES_DATA = [
     "release_date": "2008-03-03"
   },
   {
-    "id": 8848,
-    "title": "The Bank Job",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bfXjFTytfFTdo9WeO7lYqzkHG7g.jpg",
-    "release_date": "2008-03-07"
+    "id": 9870,
+    "title": "Forgetting Sarah Marshall",
+    "poster_url": "https://image.tmdb.org/t/p/w500/d4elOzyhNWVlxpG7BwigrumkFTe.jpg",
+    "release_date": "2008-04-17"
   },
   {
     "id": 1726,
@@ -4548,12 +4560,6 @@ const MOVIES_DATA = [
     "release_date": "2008-05-22"
   },
   {
-    "id": 4564,
-    "title": "Sex and the City",
-    "poster_url": "https://image.tmdb.org/t/p/w500/AhNfnsGW95RKHQNLdgFH48UN0Zy.jpg",
-    "release_date": "2008-05-30"
-  },
-  {
     "id": 9502,
     "title": "Kung Fu Panda",
     "poster_url": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
@@ -4564,12 +4570,6 @@ const MOVIES_DATA = [
     "title": "The Incredible Hulk",
     "poster_url": "https://image.tmdb.org/t/p/w500/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
     "release_date": "2008-06-12"
-  },
-  {
-    "id": 11665,
-    "title": "Get Smart",
-    "poster_url": "https://image.tmdb.org/t/p/w500/sZUjbtUS8qxXp4mj90evnqPJqX7.jpg",
-    "release_date": "2008-06-20"
   },
   {
     "id": 8909,
@@ -4584,15 +4584,15 @@ const MOVIES_DATA = [
     "release_date": "2008-06-27"
   },
   {
+    "id": 88751,
+    "title": "Journey to the Center of the Earth",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kL55wY0s2H9JdwfjoWIp9plvYnl.jpg",
+    "release_date": "2008-07-11"
+  },
+  {
     "id": 155,
     "title": "The Dark Knight",
     "poster_url": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
-    "release_date": "2008-07-18"
-  },
-  {
-    "id": 11631,
-    "title": "Mamma Mia!",
-    "poster_url": "https://image.tmdb.org/t/p/w500/xYLiCWmAMHJubx5jNZ7HuXKjAbV.jpg",
     "release_date": "2008-07-18"
   },
   {
@@ -4614,6 +4614,12 @@ const MOVIES_DATA = [
     "release_date": "2008-08-22"
   },
   {
+    "id": 13027,
+    "title": "Eagle Eye",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9KCOv0hL37IN3tWG3j86eZg3xDH.jpg",
+    "release_date": "2008-09-25"
+  },
+  {
     "id": 10527,
     "title": "Madagascar: Escape 2 Africa",
     "poster_url": "https://image.tmdb.org/t/p/w500/agRbLOHgN46TQO4YdKR462iR7To.jpg",
@@ -4632,22 +4638,16 @@ const MOVIES_DATA = [
     "release_date": "2008-11-21"
   },
   {
+    "id": 13053,
+    "title": "Bolt",
+    "poster_url": "https://image.tmdb.org/t/p/w500/v5aC4nrzXFGJDWY4JO1eengXzqk.jpg",
+    "release_date": "2008-11-21"
+  },
+  {
     "id": 14574,
     "title": "The Boy in the Striped Pyjamas",
     "poster_url": "https://image.tmdb.org/t/p/w500/2C8QCXdMlojTxZjfBlINr4FWcb6.jpg",
     "release_date": "2008-11-26"
-  },
-  {
-    "id": 13387,
-    "title": "Transporter 3",
-    "poster_url": "https://image.tmdb.org/t/p/w500/o4w9VF3GRZuXe9NHHvZ07pJespl.jpg",
-    "release_date": "2008-12-05"
-  },
-  {
-    "id": 10200,
-    "title": "The Day the Earth Stood Still",
-    "poster_url": "https://image.tmdb.org/t/p/w500/vBgFSYmG5tb7GsZ3tHR0WNaWaxA.jpg",
-    "release_date": "2008-12-12"
   },
   {
     "id": 4922,
@@ -4656,10 +4656,10 @@ const MOVIES_DATA = [
     "release_date": "2008-12-25"
   },
   {
-    "id": 13690,
-    "title": "Open Season 2",
-    "poster_url": "https://image.tmdb.org/t/p/w500/lM4bahouPblYcfngZtnNSkaWxCU.jpg",
-    "release_date": "2009-01-27"
+    "id": 14560,
+    "title": "Paul Blart: Mall Cop",
+    "poster_url": "https://image.tmdb.org/t/p/w500/A4zZv0Q1VKURFZFEl2vwjaE2q0g.jpg",
+    "release_date": "2009-01-15"
   },
   {
     "id": 8681,
@@ -4678,6 +4678,12 @@ const MOVIES_DATA = [
     "title": "Friday the 13th",
     "poster_url": "https://image.tmdb.org/t/p/w500/88wlJ4teYlck4hJ2bnlxBrAVh0m.jpg",
     "release_date": "2009-02-13"
+  },
+  {
+    "id": 13811,
+    "title": "Knowing",
+    "poster_url": "https://image.tmdb.org/t/p/w500/OG0mxQt4YaNIWiz8EKJSHe9lPh.jpg",
+    "release_date": "2009-03-20"
   },
   {
     "id": 15512,
@@ -4740,16 +4746,16 @@ const MOVIES_DATA = [
     "release_date": "2009-07-15"
   },
   {
-    "id": 19913,
-    "title": "(500) Days of Summer",
-    "poster_url": "https://image.tmdb.org/t/p/w500/qXAuQ9hF30sQRsXf40OfRVl0MJZ.jpg",
-    "release_date": "2009-08-07"
+    "id": 12162,
+    "title": "The Hurt Locker",
+    "poster_url": "https://image.tmdb.org/t/p/w500/io2dfBJhasvGbgkCX9cCGVOiA99.jpg",
+    "release_date": "2009-07-31"
   },
   {
-    "id": 17654,
-    "title": "District 9",
-    "poster_url": "https://image.tmdb.org/t/p/w500/tuGlQkqLxnodDSk6mp5c2wvxUEd.jpg",
-    "release_date": "2009-08-14"
+    "id": 14869,
+    "title": "G.I. Joe: The Rise of Cobra",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mc9b25IAprHfsaOz0wTshOwGHcY.jpg",
+    "release_date": "2009-08-07"
   },
   {
     "id": 16869,
@@ -4758,16 +4764,28 @@ const MOVIES_DATA = [
     "release_date": "2009-08-21"
   },
   {
+    "id": 19994,
+    "title": "Jennifer's Body",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wrkjsGcFJxcQqR56kJUYAEKKg2T.jpg",
+    "release_date": "2009-09-18"
+  },
+  {
     "id": 22794,
     "title": "Cloudy with a Chance of Meatballs",
     "poster_url": "https://image.tmdb.org/t/p/w500/qhOhIKf7QEyQ5dMrRUqs5eTX1Oq.jpg",
     "release_date": "2009-09-18"
   },
   {
-    "id": 19994,
-    "title": "Jennifer's Body",
-    "poster_url": "https://image.tmdb.org/t/p/w500/wrkjsGcFJxcQqR56kJUYAEKKg2T.jpg",
-    "release_date": "2009-09-18"
+    "id": 19908,
+    "title": "Zombieland",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dUkAmAyPVqubSBNRjRqCgHggZcK.jpg",
+    "release_date": "2009-10-08"
+  },
+  {
+    "id": 22803,
+    "title": "Law Abiding Citizen",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fcEXcip7v0O1ndV4VUdFqJSqbOg.jpg",
+    "release_date": "2009-10-15"
   },
   {
     "id": 14161,
@@ -4779,12 +4797,6 @@ const MOVIES_DATA = [
     "id": 18239,
     "title": "The Twilight Saga: New Moon",
     "poster_url": "https://image.tmdb.org/t/p/w500/k2qTooPlHffgNABNWxeJdGMglPK.jpg",
-    "release_date": "2009-11-20"
-  },
-  {
-    "id": 22881,
-    "title": "The Blind Side",
-    "poster_url": "https://image.tmdb.org/t/p/w500/PhpAdRopu0sOWf0BY7vVtxrRD3.jpg",
     "release_date": "2009-11-20"
   },
   {
@@ -4806,16 +4818,10 @@ const MOVIES_DATA = [
     "release_date": "2009-12-18"
   },
   {
-    "id": 10528,
-    "title": "Sherlock Holmes",
-    "poster_url": "https://image.tmdb.org/t/p/w500/momkKuWburNTqKBF6ez7rvhYVhE.jpg",
-    "release_date": "2009-12-25"
-  },
-  {
-    "id": 20504,
-    "title": "The Book of Eli",
-    "poster_url": "https://image.tmdb.org/t/p/w500/1H1y9ZiqNFaLgQiRDDZLA55PviW.jpg",
-    "release_date": "2010-01-15"
+    "id": 26389,
+    "title": "From Paris with Love",
+    "poster_url": "https://image.tmdb.org/t/p/w500/poVoLKLxUqsTLSntA40Po2F78dZ.jpg",
+    "release_date": "2010-02-05"
   },
   {
     "id": 32657,
@@ -4842,16 +4848,10 @@ const MOVIES_DATA = [
     "release_date": "2010-03-26"
   },
   {
-    "id": 18823,
-    "title": "Clash of the Titans",
-    "poster_url": "https://image.tmdb.org/t/p/w500/6iHYLipwEyZUPNO8MM3l1yHDaFE.jpg",
-    "release_date": "2010-04-02"
-  },
-  {
-    "id": 37169,
-    "title": "The Human Centipede (First Sequence)",
-    "poster_url": "https://image.tmdb.org/t/p/w500/gMtjxIkEi0hnTV5lPHbgeZ4ZpUZ.jpg",
-    "release_date": "2010-04-26"
+    "id": 23483,
+    "title": "Kick-Ass",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iHMbrTHJwocsNvo5murCBw0CwTo.jpg",
+    "release_date": "2010-04-16"
   },
   {
     "id": 10138,
@@ -4869,12 +4869,6 @@ const MOVIES_DATA = [
     "id": 38575,
     "title": "The Karate Kid",
     "poster_url": "https://image.tmdb.org/t/p/w500/b1RBy3l297N0c7PHjlz35cClWju.jpg",
-    "release_date": "2010-06-11"
-  },
-  {
-    "id": 34544,
-    "title": "The A-Team",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bkAWEx5g5tvRPjtDQyvIZ7LRxQm.jpg",
     "release_date": "2010-06-11"
   },
   {
@@ -4920,16 +4914,22 @@ const MOVIES_DATA = [
     "release_date": "2010-08-13"
   },
   {
+    "id": 22538,
+    "title": "Scott Pilgrim vs. the World",
+    "poster_url": "https://image.tmdb.org/t/p/w500/g5IoYeudx9XBEfwNL0fHvSckLBz.jpg",
+    "release_date": "2010-08-13"
+  },
+  {
+    "id": 23168,
+    "title": "The Town",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3NIzyXkfylsjflRKSz8Fts3lXzm.jpg",
+    "release_date": "2010-09-17"
+  },
+  {
     "id": 37799,
     "title": "The Social Network",
     "poster_url": "https://image.tmdb.org/t/p/w500/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
     "release_date": "2010-10-01"
-  },
-  {
-    "id": 43947,
-    "title": "I Spit on Your Grave",
-    "poster_url": "https://image.tmdb.org/t/p/w500/sD5mBllYcBR5sQTyR2VGYhpHf6B.jpg",
-    "release_date": "2010-10-08"
   },
   {
     "id": 38055,
@@ -4950,6 +4950,12 @@ const MOVIES_DATA = [
     "release_date": "2010-11-24"
   },
   {
+    "id": 43347,
+    "title": "Love & Other Drugs",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wZLM2uKJRYNchLmiCIjosX0rXy8.jpg",
+    "release_date": "2010-11-24"
+  },
+  {
     "id": 44214,
     "title": "Black Swan",
     "poster_url": "https://image.tmdb.org/t/p/w500/viWheBd44bouiLCHgNMvahLThqx.jpg",
@@ -4962,28 +4968,10 @@ const MOVIES_DATA = [
     "release_date": "2010-12-17"
   },
   {
-    "id": 45269,
-    "title": "The King's Speech",
-    "poster_url": "https://image.tmdb.org/t/p/w500/pVNKXVQFukBaCz6ML7GH3kiPlQP.jpg",
-    "release_date": "2010-12-25"
-  },
-  {
-    "id": 41630,
-    "title": "No Strings Attached",
-    "poster_url": "https://image.tmdb.org/t/p/w500/9C09L1U9S13J4Ut029Qhu0oLcTQ.jpg",
-    "release_date": "2011-01-21"
-  },
-  {
-    "id": 27582,
-    "title": "The Mechanic",
-    "poster_url": "https://image.tmdb.org/t/p/w500/k37axEHszFP9WOVvbozxF0r7X7g.jpg",
-    "release_date": "2011-01-28"
-  },
-  {
-    "id": 50546,
-    "title": "Just Go with It",
-    "poster_url": "https://image.tmdb.org/t/p/w500/5nr4n667HD80Wr7dYmqhIYi6CHN.jpg",
-    "release_date": "2011-02-11"
+    "id": 48138,
+    "title": "Unknown",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zCuenUdbo0GQzqtj64a2Y8gcbiK.jpg",
+    "release_date": "2011-02-18"
   },
   {
     "id": 44896,
@@ -4998,10 +4986,16 @@ const MOVIES_DATA = [
     "release_date": "2011-04-01"
   },
   {
-    "id": 45612,
-    "title": "Source Code",
-    "poster_url": "https://image.tmdb.org/t/p/w500/nTr0lvAzeQmUjgSgDEHTJpnrxTz.jpg",
-    "release_date": "2011-04-01"
+    "id": 41446,
+    "title": "Scream 4",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3cf8p2qw9qnsaaFWc64AG6U05eT.jpg",
+    "release_date": "2011-04-15"
+  },
+  {
+    "id": 46195,
+    "title": "Rio",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4nJxhUknKV8Gqdhov8pU1YWDYfb.jpg",
+    "release_date": "2011-04-15"
   },
   {
     "id": 10195,
@@ -5016,15 +5010,15 @@ const MOVIES_DATA = [
     "release_date": "2011-05-20"
   },
   {
-    "id": 49444,
-    "title": "Kung Fu Panda 2",
-    "poster_url": "https://image.tmdb.org/t/p/w500/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
-    "release_date": "2011-05-26"
-  },
-  {
     "id": 45243,
     "title": "The Hangover Part II",
     "poster_url": "https://image.tmdb.org/t/p/w500/cKZu0Fdkj7dmwbfMpgDqVVCkLJQ.jpg",
+    "release_date": "2011-05-26"
+  },
+  {
+    "id": 49444,
+    "title": "Kung Fu Panda 2",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
     "release_date": "2011-05-26"
   },
   {
@@ -5055,12 +5049,6 @@ const MOVIES_DATA = [
     "id": 50646,
     "title": "Crazy, Stupid, Love.",
     "poster_url": "https://image.tmdb.org/t/p/w500/p4RafgAPk558muOjnBMHhMArjS2.jpg",
-    "release_date": "2011-07-29"
-  },
-  {
-    "id": 41513,
-    "title": "The Smurfs",
-    "poster_url": "https://image.tmdb.org/t/p/w500/vRhnslP2gW0QDym7BsMeSuioUfK.jpg",
     "release_date": "2011-07-29"
   },
   {
@@ -5106,9 +5094,27 @@ const MOVIES_DATA = [
     "release_date": "2011-11-17"
   },
   {
+    "id": 64328,
+    "title": "The Muppets",
+    "poster_url": "https://image.tmdb.org/t/p/w500/h5N6x5gS45wAALt5fsWVn0oCYQR.jpg",
+    "release_date": "2011-11-23"
+  },
+  {
     "id": 56292,
     "title": "Mission: Impossible - Ghost Protocol",
     "poster_url": "https://image.tmdb.org/t/p/w500/eRZTGx7GsiKqPch96k27LK005ZL.jpg",
+    "release_date": "2011-12-21"
+  },
+  {
+    "id": 17578,
+    "title": "The Adventures of Tintin",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fQZ3sLR1Fi63NMsNRbjm9q5qODJ.jpg",
+    "release_date": "2011-12-21"
+  },
+  {
+    "id": 65754,
+    "title": "The Girl with the Dragon Tattoo",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8bokS83zGdhaXgN9tjidUKmAftW.jpg",
     "release_date": "2011-12-21"
   },
   {
@@ -5136,22 +5142,16 @@ const MOVIES_DATA = [
     "release_date": "2012-03-23"
   },
   {
-    "id": 22970,
-    "title": "The Cabin in the Woods",
-    "poster_url": "https://image.tmdb.org/t/p/w500/zZZe5wn0udlhMtdlDjN4NB72R6e.jpg",
-    "release_date": "2012-04-13"
-  },
-  {
     "id": 24428,
     "title": "The Avengers",
     "poster_url": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
     "release_date": "2012-05-04"
   },
   {
-    "id": 76493,
-    "title": "The Dictator",
-    "poster_url": "https://image.tmdb.org/t/p/w500/n0W7kajF4GFMRk2c0wWwMQqTaDM.jpg",
-    "release_date": "2012-05-16"
+    "id": 44833,
+    "title": "Battleship",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9b0Im7SfedHiajTwzSL9zGyBI7M.jpg",
+    "release_date": "2012-05-18"
   },
   {
     "id": 41154,
@@ -5202,16 +5202,10 @@ const MOVIES_DATA = [
     "release_date": "2012-07-20"
   },
   {
-    "id": 64635,
-    "title": "Total Recall",
-    "poster_url": "https://image.tmdb.org/t/p/w500/hVUxVVzZ0WvvPIpKwsMPMDOQyqi.jpg",
-    "release_date": "2012-08-03"
-  },
-  {
-    "id": 76163,
-    "title": "The Expendables 2",
-    "poster_url": "https://image.tmdb.org/t/p/w500/74rTIGyGoIu5KSxDVMdr8H3MtMo.jpg",
-    "release_date": "2012-08-17"
+    "id": 75258,
+    "title": "Secret of the Wings",
+    "poster_url": "https://image.tmdb.org/t/p/w500/aPudKEzwwmwc5lS8sdxvG3WX86t.jpg",
+    "release_date": "2012-08-31"
   },
   {
     "id": 76492,
@@ -5220,9 +5214,21 @@ const MOVIES_DATA = [
     "release_date": "2012-09-28"
   },
   {
+    "id": 82675,
+    "title": "Taken 2",
+    "poster_url": "https://image.tmdb.org/t/p/w500/yzAlcuJhpnxRPjaj7AHBRbNPQCJ.jpg",
+    "release_date": "2012-10-04"
+  },
+  {
+    "id": 82507,
+    "title": "Sinister",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nzx10sca3arCeYBAomHan4Q6wa1.jpg",
+    "release_date": "2012-10-12"
+  },
+  {
     "id": 82690,
     "title": "Wreck-It Ralph",
-    "poster_url": "https://image.tmdb.org/t/p/w500/nrEupcBwf4O1zihCM34NoXusZDq.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zWoIgZ7mgmPkaZjG0102BSKFIqQ.jpg",
     "release_date": "2012-11-02"
   },
   {
@@ -5238,15 +5244,15 @@ const MOVIES_DATA = [
     "release_date": "2012-11-16"
   },
   {
-    "id": 87827,
-    "title": "Life of Pi",
-    "poster_url": "https://image.tmdb.org/t/p/w500/iLgRu4hhSr6V1uManX6ukDriiSc.jpg",
-    "release_date": "2012-11-21"
-  },
-  {
     "id": 81188,
     "title": "Rise of the Guardians",
     "poster_url": "https://image.tmdb.org/t/p/w500/yfzmfWGjcmyugH6FZ13WcsUGiNj.jpg",
+    "release_date": "2012-11-21"
+  },
+  {
+    "id": 87827,
+    "title": "Life of Pi",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iLgRu4hhSr6V1uManX6ukDriiSc.jpg",
     "release_date": "2012-11-21"
   },
   {
@@ -5268,22 +5274,10 @@ const MOVIES_DATA = [
     "release_date": "2012-12-25"
   },
   {
-    "id": 49519,
-    "title": "The Croods",
-    "poster_url": "https://image.tmdb.org/t/p/w500/27zvjVOtOi5ped1HSlJKNsKXkFH.jpg",
-    "release_date": "2013-03-22"
-  },
-  {
-    "id": 117263,
-    "title": "Olympus Has Fallen",
-    "poster_url": "https://image.tmdb.org/t/p/w500/u3GTFGwesNBNd0t1hiLaEk1iqZU.jpg",
-    "release_date": "2013-03-22"
-  },
-  {
-    "id": 109428,
-    "title": "Evil Dead",
-    "poster_url": "https://image.tmdb.org/t/p/w500/1gDV0Lm9y8ufIKzyf0h0GBgb9Zj.jpg",
-    "release_date": "2013-04-05"
+    "id": 75612,
+    "title": "Oblivion",
+    "poster_url": "https://image.tmdb.org/t/p/w500/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+    "release_date": "2013-04-19"
   },
   {
     "id": 68721,
@@ -5292,16 +5286,22 @@ const MOVIES_DATA = [
     "release_date": "2013-05-03"
   },
   {
+    "id": 109439,
+    "title": "The Hangover Part III",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vtxuPWkdllLNLVyGjKYa267ntuH.jpg",
+    "release_date": "2013-05-23"
+  },
+  {
     "id": 75656,
     "title": "Now You See Me",
     "poster_url": "https://image.tmdb.org/t/p/w500/tWsNYbrqy1p1w6K9zRk0mSchztT.jpg",
     "release_date": "2013-05-31"
   },
   {
-    "id": 109414,
-    "title": "This Is the End",
-    "poster_url": "https://image.tmdb.org/t/p/w500/tNIW0NhX1hKvUsy6PQ80DOKUhkD.jpg",
-    "release_date": "2013-06-12"
+    "id": 158015,
+    "title": "The Purge",
+    "poster_url": "https://image.tmdb.org/t/p/w500/x6hwbnR2nGacSzljqYaXY25w1Me.jpg",
+    "release_date": "2013-06-07"
   },
   {
     "id": 49521,
@@ -5330,13 +5330,7 @@ const MOVIES_DATA = [
   {
     "id": 68726,
     "title": "Pacific Rim",
-    "poster_url": "https://image.tmdb.org/t/p/w500/8wo4eN8dWKaKlxhSvBz19uvj8gA.jpg",
-    "release_date": "2013-07-12"
-  },
-  {
-    "id": 109418,
-    "title": "Grown Ups 2",
-    "poster_url": "https://image.tmdb.org/t/p/w500/hT6ijOtjtYrnyDhN7VA2QWyGFAm.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mmznhaQDwlHWpUwKuNxtQiubbmM.jpg",
     "release_date": "2013-07-12"
   },
   {
@@ -5346,10 +5340,10 @@ const MOVIES_DATA = [
     "release_date": "2013-07-19"
   },
   {
-    "id": 138832,
-    "title": "We're the Millers",
-    "poster_url": "https://image.tmdb.org/t/p/w500/qF2LJ0jwWrtXSuT4AFD5OS2IqaT.jpg",
-    "release_date": "2013-08-07"
+    "id": 68724,
+    "title": "Elysium",
+    "poster_url": "https://image.tmdb.org/t/p/w500/aRjuJuPXHtVs6YegfeeQWXGRs1E.jpg",
+    "release_date": "2013-08-09"
   },
   {
     "id": 91586,
@@ -5364,10 +5358,22 @@ const MOVIES_DATA = [
     "release_date": "2013-09-20"
   },
   {
-    "id": 107846,
-    "title": "Escape Plan",
-    "poster_url": "https://image.tmdb.org/t/p/w500/qOZPLflxDqKogu9v9hYw3lolxGs.jpg",
+    "id": 49047,
+    "title": "Gravity",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kZ2nZw8D681aphje8NJi8EfbL1U.jpg",
+    "release_date": "2013-10-04"
+  },
+  {
+    "id": 133805,
+    "title": "Carrie",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kloXz9qwO23z9Kbt3z3MgnjF4xO.jpg",
     "release_date": "2013-10-18"
+  },
+  {
+    "id": 109091,
+    "title": "The Counselor",
+    "poster_url": "https://image.tmdb.org/t/p/w500/aNiLkGnzVb5CorZHKk16w9S4COt.jpg",
+    "release_date": "2013-10-25"
   },
   {
     "id": 76338,
@@ -5406,21 +5412,15 @@ const MOVIES_DATA = [
     "release_date": "2013-12-25"
   },
   {
-    "id": 116745,
-    "title": "The Secret Life of Walter Mitty",
-    "poster_url": "https://image.tmdb.org/t/p/w500/iAo1hlzsPV9XpYcLQp6Ud065tGO.jpg",
-    "release_date": "2013-12-25"
-  },
-  {
     "id": 152601,
     "title": "Her",
     "poster_url": "https://image.tmdb.org/t/p/w500/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg",
     "release_date": "2014-01-10"
   },
   {
-    "id": 137106,
-    "title": "The Lego Movie",
-    "poster_url": "https://image.tmdb.org/t/p/w500/lbctonEnewCYZ4FYoTZhs8cidAl.jpg",
+    "id": 198287,
+    "title": "After the Dark",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mTSBjTriWuvYp27dsTWF9hs25HB.jpg",
     "release_date": "2014-02-07"
   },
   {
@@ -5440,6 +5440,12 @@ const MOVIES_DATA = [
     "title": "The Amazing Spider-Man 2",
     "poster_url": "https://image.tmdb.org/t/p/w500/bU7nTmvmy0h3VUP01v1T2imgH6N.jpg",
     "release_date": "2014-05-02"
+  },
+  {
+    "id": 124905,
+    "title": "Godzilla",
+    "poster_url": "https://image.tmdb.org/t/p/w500/tphkjmQq8WebuVwNXelmjLUXuPJ.jpg",
+    "release_date": "2014-05-16"
   },
   {
     "id": 127585,
@@ -5466,16 +5472,22 @@ const MOVIES_DATA = [
     "release_date": "2014-06-27"
   },
   {
-    "id": 119450,
-    "title": "Dawn of the Planet of the Apes",
-    "poster_url": "https://image.tmdb.org/t/p/w500/mSmAc9G25fhOHH45SLEeagR0qi7.jpg",
-    "release_date": "2014-07-11"
+    "id": 184315,
+    "title": "Hercules",
+    "poster_url": "https://image.tmdb.org/t/p/w500/sKNIwY6UENCJ36FvYvnBW3Vdzt7.jpg",
+    "release_date": "2014-07-25"
   },
   {
-    "id": 225886,
-    "title": "Sex Tape",
-    "poster_url": "https://image.tmdb.org/t/p/w500/u2h7UnSHrbAA5WBoKhdH1rlDZfz.jpg",
-    "release_date": "2014-07-18"
+    "id": 118340,
+    "title": "Guardians of the Galaxy",
+    "poster_url": "https://image.tmdb.org/t/p/w500/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+    "release_date": "2014-08-01"
+  },
+  {
+    "id": 98566,
+    "title": "Teenage Mutant Ninja Turtles",
+    "poster_url": "https://image.tmdb.org/t/p/w500/azL2ThbJMIkts3ZMt3j1YgBUeDB.jpg",
+    "release_date": "2014-08-08"
   },
   {
     "id": 198663,
@@ -5508,15 +5520,15 @@ const MOVIES_DATA = [
     "release_date": "2014-10-17"
   },
   {
-    "id": 245891,
-    "title": "John Wick",
-    "poster_url": "https://image.tmdb.org/t/p/w500/wXqWR7dHncNRbxoEGybEy7QTe9h.jpg",
-    "release_date": "2014-10-24"
-  },
-  {
     "id": 242582,
     "title": "Nightcrawler",
     "poster_url": "https://image.tmdb.org/t/p/w500/j9HrX8f7GbZQm1BrBiR40uFQZSb.jpg",
+    "release_date": "2014-10-31"
+  },
+  {
+    "id": 204922,
+    "title": "Before I Go to Sleep",
+    "poster_url": "https://image.tmdb.org/t/p/w500/1sSWpTupVixOanIpZdLGzsKvcZS.jpg",
     "release_date": "2014-10-31"
   },
   {
@@ -5534,19 +5546,13 @@ const MOVIES_DATA = [
   {
     "id": 131631,
     "title": "The Hunger Games: Mockingjay - Part 1",
-    "poster_url": "https://image.tmdb.org/t/p/w500/4FAA18ZIja70d1Tu5hr5cj2q1sB.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/meSGXQ8MXqiC8bXxkKu7lPqnu0L.jpg",
     "release_date": "2014-11-21"
   },
   {
     "id": 270946,
     "title": "Penguins of Madagascar",
     "poster_url": "https://image.tmdb.org/t/p/w500/dXbpNrPDZDMEbujFoOxmMNQVMHa.jpg",
-    "release_date": "2014-11-26"
-  },
-  {
-    "id": 227159,
-    "title": "Horrible Bosses 2",
-    "poster_url": "https://image.tmdb.org/t/p/w500/boBOkwIqgrs8noxBUSDkkicKa4K.jpg",
     "release_date": "2014-11-26"
   },
   {
@@ -5562,10 +5568,10 @@ const MOVIES_DATA = [
     "release_date": "2014-12-19"
   },
   {
-    "id": 260346,
-    "title": "Taken 3",
-    "poster_url": "https://image.tmdb.org/t/p/w500/vzvMXMypMq7ieDofKThsxjHj9hn.jpg",
-    "release_date": "2015-01-09"
+    "id": 246741,
+    "title": "What We Do in the Shadows",
+    "poster_url": "https://image.tmdb.org/t/p/w500/a2rD3i3DBMeYbA34rBv6z3B9S3a.jpg",
+    "release_date": "2015-02-13"
   },
   {
     "id": 216015,
@@ -5586,6 +5592,18 @@ const MOVIES_DATA = [
     "release_date": "2015-03-06"
   },
   {
+    "id": 150689,
+    "title": "Cinderella",
+    "poster_url": "https://image.tmdb.org/t/p/w500/j91LJmcWo16CArFOoapsz84bwxb.jpg",
+    "release_date": "2015-03-13"
+  },
+  {
+    "id": 262500,
+    "title": "Insurgent",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
+    "release_date": "2015-03-20"
+  },
+  {
     "id": 270303,
     "title": "It Follows",
     "poster_url": "https://image.tmdb.org/t/p/w500/iwnQ1JH1wdWrGYkgWySptJ5284A.jpg",
@@ -5594,14 +5612,8 @@ const MOVIES_DATA = [
   {
     "id": 168259,
     "title": "Furious 7",
-    "poster_url": "https://image.tmdb.org/t/p/w500/ktofZ9Htrjiy0P6LEowsDaxd3Ri.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wurKlC3VKUgcfsn0K51MJYEleS2.jpg",
     "release_date": "2015-04-03"
-  },
-  {
-    "id": 293863,
-    "title": "The Age of Adaline",
-    "poster_url": "https://image.tmdb.org/t/p/w500/3XFuCS6wBfpSnUQboLd1JtkJqe0.jpg",
-    "release_date": "2015-04-24"
   },
   {
     "id": 99861,
@@ -5614,12 +5626,6 @@ const MOVIES_DATA = [
     "title": "Mad Max: Fury Road",
     "poster_url": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
     "release_date": "2015-05-15"
-  },
-  {
-    "id": 254128,
-    "title": "San Andreas",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2Gfjn962aaFSD6eST6QU3oLDZTo.jpg",
-    "release_date": "2015-05-29"
   },
   {
     "id": 135397,
@@ -5642,7 +5648,7 @@ const MOVIES_DATA = [
   {
     "id": 87101,
     "title": "Terminator Genisys",
-    "poster_url": "https://image.tmdb.org/t/p/w500/vvlNR34aejOLZkz7fXkkbKyBj5p.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oZRVDpNtmHk8M1VYy1aeOWUXgbC.jpg",
     "release_date": "2015-07-01"
   },
   {
@@ -5664,9 +5670,9 @@ const MOVIES_DATA = [
     "release_date": "2015-07-31"
   },
   {
-    "id": 257211,
-    "title": "The Intern",
-    "poster_url": "https://image.tmdb.org/t/p/w500/u7o3TwUgukRzTIyPwdMVdqmMRMD.jpg",
+    "id": 159824,
+    "title": "Hotel Transylvania 2",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3nFnrivNgipSKZ8LZJJbRSlAcTR.jpg",
     "release_date": "2015-09-25"
   },
   {
@@ -5680,6 +5686,12 @@ const MOVIES_DATA = [
     "title": "Sicario",
     "poster_url": "https://image.tmdb.org/t/p/w500/lz8vNyXeidqqOdJW9ZjnDAMb5Vr.jpg",
     "release_date": "2015-10-02"
+  },
+  {
+    "id": 257445,
+    "title": "Goosebumps",
+    "poster_url": "https://image.tmdb.org/t/p/w500/aeZT9pqEgrmXOGdESFkAuVjX6kw.jpg",
+    "release_date": "2015-10-16"
   },
   {
     "id": 131634,
@@ -5706,22 +5718,10 @@ const MOVIES_DATA = [
     "release_date": "2015-12-23"
   },
   {
-    "id": 273248,
-    "title": "The Hateful Eight",
-    "poster_url": "https://image.tmdb.org/t/p/w500/jIywvdPjia2t3eKYbjVTcwBQlG8.jpg",
-    "release_date": "2015-12-30"
-  },
-  {
     "id": 281957,
     "title": "The Revenant",
     "poster_url": "https://image.tmdb.org/t/p/w500/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
     "release_date": "2016-01-08"
-  },
-  {
-    "id": 300671,
-    "title": "13 Hours: The Secret Soldiers of Benghazi",
-    "poster_url": "https://image.tmdb.org/t/p/w500/fZlAxZMo6BId1SiqyjLmkd7oUB7.jpg",
-    "release_date": "2016-01-15"
   },
   {
     "id": 140300,
@@ -5754,12 +5754,6 @@ const MOVIES_DATA = [
     "release_date": "2016-03-25"
   },
   {
-    "id": 278927,
-    "title": "The Jungle Book",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2Epx7F9X7DrFptn4seqn4mzBVks.jpg",
-    "release_date": "2016-04-15"
-  },
-  {
     "id": 271110,
     "title": "Captain America: Civil War",
     "poster_url": "https://image.tmdb.org/t/p/w500/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
@@ -5778,9 +5772,15 @@ const MOVIES_DATA = [
     "release_date": "2016-05-27"
   },
   {
+    "id": 241259,
+    "title": "Alice Through the Looking Glass",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kbGamUkYfgKIYIrU8kW5oc0NatZ.jpg",
+    "release_date": "2016-05-27"
+  },
+  {
     "id": 296096,
     "title": "Me Before You",
-    "poster_url": "https://image.tmdb.org/t/p/w500/Ia3dzj5LnCj1ZBdlVeJrbKJQxG.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oo2Q3T8juOYFh2G1YJ3oSMAfUyq.jpg",
     "release_date": "2016-06-03"
   },
   {
@@ -5790,15 +5790,9 @@ const MOVIES_DATA = [
     "release_date": "2016-06-10"
   },
   {
-    "id": 291805,
-    "title": "Now You See Me 2",
-    "poster_url": "https://image.tmdb.org/t/p/w500/A81kDB6a1K86YLlcOtZB27jriJh.jpg",
-    "release_date": "2016-06-10"
-  },
-  {
-    "id": 258489,
-    "title": "The Legend of Tarzan",
-    "poster_url": "https://image.tmdb.org/t/p/w500/eJrfz178xBGlxjDGxnBXTzWWa4w.jpg",
+    "id": 316727,
+    "title": "The Purge: Election Year",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gg7tlp45xqGWMra0sqQVPvybje2.jpg",
     "release_date": "2016-07-01"
   },
   {
@@ -5824,6 +5818,12 @@ const MOVIES_DATA = [
     "title": "The Accountant",
     "poster_url": "https://image.tmdb.org/t/p/w500/fceheXB5fC4WrLVuWJ6OZv9FXYr.jpg",
     "release_date": "2016-10-14"
+  },
+  {
+    "id": 343611,
+    "title": "Jack Reacher: Never Go Back",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cOg3UT2NYWHZxp41vpxAnVCOC4M.jpg",
+    "release_date": "2016-10-21"
   },
   {
     "id": 324786,
@@ -5856,21 +5856,33 @@ const MOVIES_DATA = [
     "release_date": "2016-12-16"
   },
   {
+    "id": 330459,
+    "title": "Rogue One: A Star Wars Story",
+    "poster_url": "https://image.tmdb.org/t/p/w500/i0yw1mFbB7sNGHCs7EXZPzFkdA1.jpg",
+    "release_date": "2016-12-16"
+  },
+  {
     "id": 335797,
     "title": "Sing",
     "poster_url": "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
     "release_date": "2016-12-21"
   },
   {
-    "id": 381284,
-    "title": "Hidden Figures",
-    "poster_url": "https://image.tmdb.org/t/p/w500/9lfz2W2uGjyow3am00rsPJ8iOyq.jpg",
-    "release_date": "2016-12-25"
+    "id": 274870,
+    "title": "Passengers",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jK9S6HANSf2no64v1x1HxfcpmcA.jpg",
+    "release_date": "2016-12-21"
   },
   {
     "id": 47971,
     "title": "xXx: Return of Xander Cage",
     "poster_url": "https://image.tmdb.org/t/p/w500/hba8zREJpP1AYhaXgb2oJLQeO0K.jpg",
+    "release_date": "2017-01-20"
+  },
+  {
+    "id": 381288,
+    "title": "Split",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ow2BSQGKJtZpH2zZY1rmX8eXKAi.jpg",
     "release_date": "2017-01-20"
   },
   {
@@ -5890,6 +5902,12 @@ const MOVIES_DATA = [
     "title": "Logan",
     "poster_url": "https://image.tmdb.org/t/p/w500/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
     "release_date": "2017-03-03"
+  },
+  {
+    "id": 293167,
+    "title": "Kong: Skull Island",
+    "poster_url": "https://image.tmdb.org/t/p/w500/r2517Vz9EhDhj88qwbDVj8DCRZN.jpg",
+    "release_date": "2017-03-10"
   },
   {
     "id": 321612,
@@ -5916,18 +5934,6 @@ const MOVIES_DATA = [
     "release_date": "2017-05-26"
   },
   {
-    "id": 297762,
-    "title": "Wonder Woman",
-    "poster_url": "https://image.tmdb.org/t/p/w500/v4ncgZjG2Zu8ZW5al1vIZTsSjqX.jpg",
-    "release_date": "2017-06-02"
-  },
-  {
-    "id": 282035,
-    "title": "The Mummy",
-    "poster_url": "https://image.tmdb.org/t/p/w500/zxkY8byBnCsXodEYpK8tmwEGXBI.jpg",
-    "release_date": "2017-06-09"
-  },
-  {
     "id": 260514,
     "title": "Cars 3",
     "poster_url": "https://image.tmdb.org/t/p/w500/zg5RDxvIIAKsucjuU2EZJIHEIvz.jpg",
@@ -5940,22 +5946,34 @@ const MOVIES_DATA = [
     "release_date": "2017-06-28"
   },
   {
-    "id": 324852,
-    "title": "Despicable Me 3",
-    "poster_url": "https://image.tmdb.org/t/p/w500/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
-    "release_date": "2017-06-30"
-  },
-  {
     "id": 315635,
     "title": "Spider-Man: Homecoming",
     "poster_url": "https://image.tmdb.org/t/p/w500/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
     "release_date": "2017-07-07"
   },
   {
-    "id": 395834,
-    "title": "Wind River",
-    "poster_url": "https://image.tmdb.org/t/p/w500/pySivdR845Hom4u4T2WNkJxe6Ad.jpg",
-    "release_date": "2017-08-04"
+    "id": 281338,
+    "title": "War for the Planet of the Apes",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3vYhLLxrTtZLysXtIWktmd57Snv.jpg",
+    "release_date": "2017-07-14"
+  },
+  {
+    "id": 339964,
+    "title": "Valerian and the City of a Thousand Planets",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vlc95gl3PtrjxSEuM8RhTtSm2xU.jpg",
+    "release_date": "2017-07-21"
+  },
+  {
+    "id": 374720,
+    "title": "Dunkirk",
+    "poster_url": "https://image.tmdb.org/t/p/w500/b4Oe15CGLL61Ped0RAS9JpqdmCt.jpg",
+    "release_date": "2017-07-21"
+  },
+  {
+    "id": 390043,
+    "title": "The Hitman's Bodyguard",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5CGjlz2vyBhW5xHW4eNOZIdgzYq.jpg",
+    "release_date": "2017-08-18"
   },
   {
     "id": 346364,
@@ -5964,22 +5982,10 @@ const MOVIES_DATA = [
     "release_date": "2017-09-08"
   },
   {
-    "id": 343668,
-    "title": "Kingsman: The Golden Circle",
-    "poster_url": "https://image.tmdb.org/t/p/w500/34xBL6BXNYFqtHO9zhcgoakS4aP.jpg",
-    "release_date": "2017-09-22"
-  },
-  {
     "id": 335984,
     "title": "Blade Runner 2049",
     "poster_url": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
     "release_date": "2017-10-06"
-  },
-  {
-    "id": 390062,
-    "title": "Jungle",
-    "poster_url": "https://image.tmdb.org/t/p/w500/tDgxknTVwrScxpCYyGUjXSn5NRk.jpg",
-    "release_date": "2017-10-14"
   },
   {
     "id": 284053,
@@ -6006,22 +6012,28 @@ const MOVIES_DATA = [
     "release_date": "2017-12-15"
   },
   {
-    "id": 316029,
-    "title": "The Greatest Showman",
-    "poster_url": "https://image.tmdb.org/t/p/w500/b9CeobiihCx1uG1tpw8hXmpi7nm.jpg",
+    "id": 353486,
+    "title": "Jumanji: Welcome to the Jungle",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pSgXKPU5h6U89ipF7HBYajvYt7j.jpg",
     "release_date": "2017-12-20"
-  },
-  {
-    "id": 406563,
-    "title": "Insidious: The Last Key",
-    "poster_url": "https://image.tmdb.org/t/p/w500/6c9ti2JcR3dHyR3qFXoZqVMx0SH.jpg",
-    "release_date": "2018-01-05"
   },
   {
     "id": 398818,
     "title": "Call Me by Your Name",
     "poster_url": "https://image.tmdb.org/t/p/w500/gXiE0WveDnT0n5J4sW9TMxXF4oT.jpg",
     "release_date": "2018-01-19"
+  },
+  {
+    "id": 420634,
+    "title": "Terrifier",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fjXqhGmaeQpB73WerhrYU6HlyV5.jpg",
+    "release_date": "2018-01-25"
+  },
+  {
+    "id": 336843,
+    "title": "Maze Runner: The Death Cure",
+    "poster_url": "https://image.tmdb.org/t/p/w500/s8K0US4tUEoOrQ1LDh0eppuwGDx.jpg",
+    "release_date": "2018-01-26"
   },
   {
     "id": 337167,
@@ -6036,12 +6048,6 @@ const MOVIES_DATA = [
     "release_date": "2018-02-16"
   },
   {
-    "id": 338970,
-    "title": "Tomb Raider",
-    "poster_url": "https://image.tmdb.org/t/p/w500/s4Qn5LF6OwK4rIifmthIDtbqDSs.jpg",
-    "release_date": "2018-03-16"
-  },
-  {
     "id": 333339,
     "title": "Ready Player One",
     "poster_url": "https://image.tmdb.org/t/p/w500/pU1ULUq8D3iRxl1fdX2lZIzdHuI.jpg",
@@ -6054,9 +6060,9 @@ const MOVIES_DATA = [
     "release_date": "2018-04-06"
   },
   {
-    "id": 399174,
-    "title": "Isle of Dogs",
-    "poster_url": "https://image.tmdb.org/t/p/w500/4C7ZHv5LUPq7XzxC3nq8mBr77sP.jpg",
+    "id": 427641,
+    "title": "Rampage",
+    "poster_url": "https://image.tmdb.org/t/p/w500/MGADip4thVSErP34FAAfzFBTZ5.jpg",
     "release_date": "2018-04-13"
   },
   {
@@ -6074,14 +6080,8 @@ const MOVIES_DATA = [
   {
     "id": 383498,
     "title": "Deadpool 2",
-    "poster_url": "https://image.tmdb.org/t/p/w500/to0spRl1CMDvyUbOnbb4fTk3VAd.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gyfPKfFYcVW54MoqhYlwwDDIfJR.jpg",
     "release_date": "2018-05-18"
-  },
-  {
-    "id": 402900,
-    "title": "Ocean's Eight",
-    "poster_url": "https://image.tmdb.org/t/p/w500/MvYpKlpFukTivnlBhizGbkAe3v.jpg",
-    "release_date": "2018-06-08"
   },
   {
     "id": 493922,
@@ -6108,6 +6108,12 @@ const MOVIES_DATA = [
     "release_date": "2018-07-06"
   },
   {
+    "id": 400155,
+    "title": "Hotel Transylvania 3: Summer Vacation",
+    "poster_url": "https://image.tmdb.org/t/p/w500/lzE5BwGQea1nek7TPXUuC5AZ6rq.jpg",
+    "release_date": "2018-07-13"
+  },
+  {
     "id": 345887,
     "title": "The Equalizer 2",
     "poster_url": "https://image.tmdb.org/t/p/w500/cQvc9N6JiMVKqol3wcYrGshsIdZ.jpg",
@@ -6118,6 +6124,12 @@ const MOVIES_DATA = [
     "title": "Mission: Impossible - Fallout",
     "poster_url": "https://image.tmdb.org/t/p/w500/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
     "release_date": "2018-07-27"
+  },
+  {
+    "id": 454992,
+    "title": "The Spy Who Dumped Me",
+    "poster_url": "https://image.tmdb.org/t/p/w500/szEKivKPOdRyogROoQIldwbMl.jpg",
+    "release_date": "2018-08-03"
   },
   {
     "id": 345940,
@@ -6132,22 +6144,22 @@ const MOVIES_DATA = [
     "release_date": "2018-09-07"
   },
   {
-    "id": 332562,
-    "title": "A Star Is Born",
-    "poster_url": "https://image.tmdb.org/t/p/w500/wrFpXMNBRj2PBiN4Z5kix51XaIZ.jpg",
-    "release_date": "2018-10-05"
-  },
-  {
     "id": 335983,
     "title": "Venom",
     "poster_url": "https://image.tmdb.org/t/p/w500/2uNW4WbgBXL25BAbXGLnLqX71Sw.jpg",
     "release_date": "2018-10-05"
   },
   {
-    "id": 424694,
-    "title": "Bohemian Rhapsody",
-    "poster_url": "https://image.tmdb.org/t/p/w500/lHu1wtNaczFPGFDTrjCSzeLPTKN.jpg",
-    "release_date": "2018-11-02"
+    "id": 424139,
+    "title": "Halloween",
+    "poster_url": "https://image.tmdb.org/t/p/w500/f7JAX5EGk4GgsEnus6OxyzwpFp7.jpg",
+    "release_date": "2018-10-19"
+  },
+  {
+    "id": 399402,
+    "title": "Hunter Killer",
+    "poster_url": "https://image.tmdb.org/t/p/w500/a0j18XNVhP4RcW3wXwsqT0kVoQm.jpg",
+    "release_date": "2018-10-26"
   },
   {
     "id": 360920,
@@ -6168,10 +6180,10 @@ const MOVIES_DATA = [
     "release_date": "2018-12-14"
   },
   {
-    "id": 428078,
-    "title": "Mortal Engines",
-    "poster_url": "https://image.tmdb.org/t/p/w500/gLhYg9NIvIPKVRTtvzCWnp1qJWG.jpg",
-    "release_date": "2018-12-14"
+    "id": 399579,
+    "title": "Alita: Battle Angel",
+    "poster_url": "https://image.tmdb.org/t/p/w500/xRWht48C2V8XNfzvPehyClOvDni.jpg",
+    "release_date": "2019-02-14"
   },
   {
     "id": 166428,
@@ -6188,7 +6200,7 @@ const MOVIES_DATA = [
   {
     "id": 299534,
     "title": "Avengers: Endgame",
-    "poster_url": "https://image.tmdb.org/t/p/w500/ulzhLuWrPK07P1YkdWQLZnQh1JL.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bR8ISy1O9XQxqiy0fQFw2BX72RQ.jpg",
     "release_date": "2019-04-26"
   },
   {
@@ -6207,12 +6219,6 @@ const MOVIES_DATA = [
     "id": 412117,
     "title": "The Secret Life of Pets 2",
     "poster_url": "https://image.tmdb.org/t/p/w500/s9xg4V5EDKiphgIksVJ9gewBM11.jpg",
-    "release_date": "2019-06-07"
-  },
-  {
-    "id": 320288,
-    "title": "Dark Phoenix",
-    "poster_url": "https://image.tmdb.org/t/p/w500/cCTJPelKGLhALq3r51A9uMonxKj.jpg",
     "release_date": "2019-06-07"
   },
   {
@@ -6258,10 +6264,10 @@ const MOVIES_DATA = [
     "release_date": "2019-08-15"
   },
   {
-    "id": 567609,
-    "title": "Ready or Not",
-    "poster_url": "https://image.tmdb.org/t/p/w500/oJD9KQFoObZmxAS1je56SIFVNJt.jpg",
-    "release_date": "2019-08-21"
+    "id": 423204,
+    "title": "Angel Has Fallen",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fapXd3v9qTcNBTm39ZC4KUVQDNf.jpg",
+    "release_date": "2019-08-23"
   },
   {
     "id": 474350,
@@ -6276,16 +6282,16 @@ const MOVIES_DATA = [
     "release_date": "2019-10-04"
   },
   {
+    "id": 481084,
+    "title": "The Addams Family",
+    "poster_url": "https://image.tmdb.org/t/p/w500/q1epO0eO8DWu8Vo8tPfvVlzW48T.jpg",
+    "release_date": "2019-10-11"
+  },
+  {
     "id": 290859,
     "title": "Terminator: Dark Fate",
     "poster_url": "https://image.tmdb.org/t/p/w500/vqzNJRH4YyquRiWxCCOH0aXggHI.jpg",
     "release_date": "2019-11-01"
-  },
-  {
-    "id": 515001,
-    "title": "Jojo Rabbit",
-    "poster_url": "https://image.tmdb.org/t/p/w500/1mqL7VG4Ix8wmxwypmCA1HTHBky.jpg",
-    "release_date": "2019-11-08"
   },
   {
     "id": 359724,
@@ -6308,7 +6314,7 @@ const MOVIES_DATA = [
   {
     "id": 512200,
     "title": "Jumanji: The Next Level",
-    "poster_url": "https://image.tmdb.org/t/p/w500/jyw8VKYEiM1UDzPB7NsisUgBeJ8.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/2RyMYPKmlUcT4BkVmPIOUV4X2iC.jpg",
     "release_date": "2019-12-13"
   },
   {
@@ -6327,6 +6333,12 @@ const MOVIES_DATA = [
     "id": 530915,
     "title": "1917",
     "poster_url": "https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
+    "release_date": "2020-01-10"
+  },
+  {
+    "id": 443791,
+    "title": "Underwater",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gzlbb3yeVISpQ3REd3Ga1scWGTU.jpg",
     "release_date": "2020-01-10"
   },
   {
@@ -6360,18 +6372,6 @@ const MOVIES_DATA = [
     "release_date": "2020-02-14"
   },
   {
-    "id": 481848,
-    "title": "The Call of the Wild",
-    "poster_url": "https://image.tmdb.org/t/p/w500/33VdppGbeNxICrFUtW2WpGHvfYc.jpg",
-    "release_date": "2020-02-21"
-  },
-  {
-    "id": 539537,
-    "title": "Fantasy Island",
-    "poster_url": "https://image.tmdb.org/t/p/w500/8ZMrZGGW65ePWIgRn1260nA1uUm.jpg",
-    "release_date": "2020-02-27"
-  },
-  {
     "id": 570670,
     "title": "The Invisible Man",
     "poster_url": "https://image.tmdb.org/t/p/w500/5EufsDwXdY2CVttYOk2WtYhgKpa.jpg",
@@ -6381,12 +6381,6 @@ const MOVIES_DATA = [
     "id": 508439,
     "title": "Onward",
     "poster_url": "https://image.tmdb.org/t/p/w500/f4aul3FyD3jv3v4bul1IrkWZvzq.jpg",
-    "release_date": "2020-03-06"
-  },
-  {
-    "id": 627725,
-    "title": "The Banker",
-    "poster_url": "https://image.tmdb.org/t/p/w500/biXzsw22U6vSd0XktmZwAOc4uik.jpg",
     "release_date": "2020-03-06"
   },
   {
@@ -6408,22 +6402,28 @@ const MOVIES_DATA = [
     "release_date": "2020-04-10"
   },
   {
+    "id": 545609,
+    "title": "Extraction",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nygOUcBKPHFTbxsYRFZVePqgPK6.jpg",
+    "release_date": "2020-04-24"
+  },
+  {
     "id": 516486,
     "title": "Greyhound",
     "poster_url": "https://image.tmdb.org/t/p/w500/kjMbDciooTbJPofVXgAoFjfX8Of.jpg",
     "release_date": "2020-07-09"
   },
   {
-    "id": 547016,
-    "title": "The Old Guard",
-    "poster_url": "https://image.tmdb.org/t/p/w500/cjr4NWURcVN3gW5FlHeabgBHLrY.jpg",
-    "release_date": "2020-07-10"
-  },
-  {
     "id": 587792,
     "title": "Palm Springs",
     "poster_url": "https://image.tmdb.org/t/p/w500/gnAfqiV7yO3Jq9IntTmwkcaICqc.jpg",
     "release_date": "2020-07-10"
+  },
+  {
+    "id": 550231,
+    "title": "The Secret: Dare to Dream",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5mCqEeBA0MW7H6akFrFQXJu68rU.jpg",
+    "release_date": "2020-07-31"
   },
   {
     "id": 340102,
@@ -6434,14 +6434,26 @@ const MOVIES_DATA = [
   {
     "id": 577922,
     "title": "Tenet",
-    "poster_url": "https://image.tmdb.org/t/p/w500/aCIFMriQh8rvhxpN1IWGgvH0Tlg.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rrKH3VhHssGTCfPuaEQkxvEoElv.jpg",
     "release_date": "2020-09-03"
   },
   {
-    "id": 497582,
-    "title": "Enola Holmes",
-    "poster_url": "https://image.tmdb.org/t/p/w500/riYInlsq2kf1AWoGm80JQW5dLKp.jpg",
-    "release_date": "2020-09-23"
+    "id": 425001,
+    "title": "The War with Grandpa",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ltyARDw2EFXZ2H2ERnlEctXPioP.jpg",
+    "release_date": "2020-10-09"
+  },
+  {
+    "id": 531219,
+    "title": "Roald Dahl's The Witches",
+    "poster_url": "https://image.tmdb.org/t/p/w500/betExZlgK0l7CZ9CsCBVcwO1OjL.jpg",
+    "release_date": "2020-10-22"
+  },
+  {
+    "id": 441130,
+    "title": "Wolfwalkers",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vqGiNbdc2sDwsnivMMYzwAoSSu6.jpg",
+    "release_date": "2020-11-13"
   },
   {
     "id": 529203,
@@ -6462,16 +6474,16 @@ const MOVIES_DATA = [
     "release_date": "2020-12-25"
   },
   {
-    "id": 600354,
-    "title": "The Father",
-    "poster_url": "https://image.tmdb.org/t/p/w500/pr3bEQ517uMb5loLvjFQi8uLAsp.jpg",
-    "release_date": "2021-02-26"
-  },
-  {
     "id": 400160,
     "title": "The SpongeBob Movie: Sponge on the Run",
     "poster_url": "https://image.tmdb.org/t/p/w500/jlJ8nDhMhCYJuzOw3f52CP1W8MW.jpg",
     "release_date": "2021-02-27"
+  },
+  {
+    "id": 527774,
+    "title": "Raya and the Last Dragon",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5nVhgCzxKbK47OLIKxCR1syulOn.jpg",
+    "release_date": "2021-03-05"
   },
   {
     "id": 791373,
@@ -6498,6 +6510,12 @@ const MOVIES_DATA = [
     "release_date": "2021-04-22"
   },
   {
+    "id": 460465,
+    "title": "Mortal Kombat",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nkayOAUBUu4mMvyNf9iHSUiPjF1.jpg",
+    "release_date": "2021-04-23"
+  },
+  {
     "id": 637649,
     "title": "Wrath of Man",
     "poster_url": "https://image.tmdb.org/t/p/w500/M7SUK85sKjaStg4TKhlAVyGlz3.jpg",
@@ -6510,22 +6528,10 @@ const MOVIES_DATA = [
     "release_date": "2021-05-28"
   },
   {
-    "id": 337404,
-    "title": "Cruella",
-    "poster_url": "https://image.tmdb.org/t/p/w500/hjS9mH8KvRiGHgjk6VUZH7OT0Ng.jpg",
-    "release_date": "2021-05-28"
-  },
-  {
     "id": 423108,
     "title": "The Conjuring: The Devil Made Me Do It",
     "poster_url": "https://image.tmdb.org/t/p/w500/xbSuFiJbbBWCkyCCKIMfuDCA4yV.jpg",
     "release_date": "2021-06-04"
-  },
-  {
-    "id": 588228,
-    "title": "The Tomorrow War",
-    "poster_url": "https://image.tmdb.org/t/p/w500/34nDCQZwaEvsy4CFO5hkGRFDCVU.jpg",
-    "release_date": "2021-06-30"
   },
   {
     "id": 497698,
@@ -6534,28 +6540,34 @@ const MOVIES_DATA = [
     "release_date": "2021-07-09"
   },
   {
+    "id": 379686,
+    "title": "Space Jam: A New Legacy",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5bFK5d3mVTAvBCXi5NPWH0tYjKl.jpg",
+    "release_date": "2021-07-16"
+  },
+  {
     "id": 436969,
     "title": "The Suicide Squad",
     "poster_url": "https://image.tmdb.org/t/p/w500/q61qEyssk2ku3okWICKArlAdhBn.jpg",
     "release_date": "2021-08-06"
   },
   {
-    "id": 550988,
-    "title": "Free Guy",
-    "poster_url": "https://image.tmdb.org/t/p/w500/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
-    "release_date": "2021-08-13"
-  },
-  {
-    "id": 645710,
-    "title": "The Voyeurs",
-    "poster_url": "https://image.tmdb.org/t/p/w500/8Y4XOIWhpOvSOEn8XrxbkH9yAXO.jpg",
-    "release_date": "2021-08-25"
+    "id": 675445,
+    "title": "PAW Patrol: The Movie",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jXavWyam2VPR6bOhLwwuP3K2Hw4.jpg",
+    "release_date": "2021-08-20"
   },
   {
     "id": 566525,
     "title": "Shang-Chi and the Legend of the Ten Rings",
     "poster_url": "https://image.tmdb.org/t/p/w500/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
     "release_date": "2021-09-03"
+  },
+  {
+    "id": 744275,
+    "title": "After We Fell",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dU4HfnTEJDf9KvxGS9hgO7BVeju.jpg",
+    "release_date": "2021-09-30"
   },
   {
     "id": 580489,
@@ -6582,6 +6594,12 @@ const MOVIES_DATA = [
     "release_date": "2021-10-22"
   },
   {
+    "id": 542178,
+    "title": "The French Dispatch of the Liberty, Kansas Evening Sun",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6JXR3KJH5roiBCjWFt09xfgxHZc.jpg",
+    "release_date": "2021-10-29"
+  },
+  {
     "id": 524434,
     "title": "Eternals",
     "poster_url": "https://image.tmdb.org/t/p/w500/lFByFSLV5WDJEv3KabbdAF959F2.jpg",
@@ -6596,7 +6614,7 @@ const MOVIES_DATA = [
   {
     "id": 460458,
     "title": "Resident Evil: Welcome to Raccoon City",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bArhvjRHl535XMaSh9VjInF2mSZ.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7uRbWOXxpWDMtnsd2PF3clu65jc.jpg",
     "release_date": "2021-11-24"
   },
   {
@@ -6606,34 +6624,22 @@ const MOVIES_DATA = [
     "release_date": "2021-11-24"
   },
   {
-    "id": 646380,
-    "title": "Don't Look Up",
-    "poster_url": "https://image.tmdb.org/t/p/w500/th4E1yqsE8DGpAseLiUrI60Hf8V.jpg",
-    "release_date": "2021-12-10"
-  },
-  {
     "id": 634649,
     "title": "Spider-Man: No Way Home",
     "poster_url": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
     "release_date": "2021-12-17"
   },
   {
-    "id": 438695,
-    "title": "Sing 2",
-    "poster_url": "https://image.tmdb.org/t/p/w500/aWeKITRFbbwY8txG5uCj4rMCfSP.jpg",
+    "id": 624860,
+    "title": "The Matrix Resurrections",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
     "release_date": "2021-12-22"
   },
   {
-    "id": 476669,
-    "title": "The King's Man",
-    "poster_url": "https://image.tmdb.org/t/p/w500/iMjSfMUuCkCE7z5fzGtjeDusPD3.jpg",
-    "release_date": "2021-12-22"
-  },
-  {
-    "id": 505026,
-    "title": "Death on the Nile",
-    "poster_url": "https://image.tmdb.org/t/p/w500/kVr5zIAFSPRQ57Y1zE7KzmhzdMQ.jpg",
-    "release_date": "2022-02-11"
+    "id": 646385,
+    "title": "Scream",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nD4M4Bx457ryLuKYpxFwQ2IBJ5w.jpg",
+    "release_date": "2022-01-14"
   },
   {
     "id": 335787,
@@ -6645,6 +6651,12 @@ const MOVIES_DATA = [
     "id": 238,
     "title": "The Godfather",
     "poster_url": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+    "release_date": "2022-02-25"
+  },
+  {
+    "id": 585083,
+    "title": "Hotel Transylvania: Transformania",
+    "poster_url": "https://image.tmdb.org/t/p/w500/teCy1egGQa0y8ULJvlrDHQKnxBL.jpg",
     "release_date": "2022-02-25"
   },
   {
@@ -6666,21 +6678,9 @@ const MOVIES_DATA = [
     "release_date": "2022-04-08"
   },
   {
-    "id": 338953,
-    "title": "Fantastic Beasts: The Secrets of Dumbledore",
-    "poster_url": "https://image.tmdb.org/t/p/w500/3c5GNLB4yRSLBby0trHoA1DSQxQ.jpg",
-    "release_date": "2022-04-15"
-  },
-  {
     "id": 629542,
     "title": "The Bad Guys",
     "poster_url": "https://image.tmdb.org/t/p/w500/7qop80YfuO0BwJa1uXk1DXUUEwv.jpg",
-    "release_date": "2022-04-22"
-  },
-  {
-    "id": 639933,
-    "title": "The Northman",
-    "poster_url": "https://image.tmdb.org/t/p/w500/aSSJMnHknzKjlZ6zybwD7eyJ4Po.jpg",
     "release_date": "2022-04-22"
   },
   {
@@ -6704,7 +6704,7 @@ const MOVIES_DATA = [
   {
     "id": 438148,
     "title": "Minions: The Rise of Gru",
-    "poster_url": "https://image.tmdb.org/t/p/w500/wKiOkZTN9lUUUNZLmtnwubZYONg.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
     "release_date": "2022-07-01"
   },
   {
@@ -6730,6 +6730,30 @@ const MOVIES_DATA = [
     "title": "Barbarian",
     "poster_url": "https://image.tmdb.org/t/p/w500/idT5mnqPcJgSkvpDX7pJffBzdVH.jpg",
     "release_date": "2022-09-09"
+  },
+  {
+    "id": 949423,
+    "title": "Pearl",
+    "poster_url": "https://image.tmdb.org/t/p/w500/z5uIG81pXyHKg7cUFIu84Wjn4NS.jpg",
+    "release_date": "2022-09-16"
+  },
+  {
+    "id": 663712,
+    "title": "Terrifier 2",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qEAlwXbYk6IHA4ztoS2XFFaa7Xo.jpg",
+    "release_date": "2022-10-06"
+  },
+  {
+    "id": 830784,
+    "title": "Lyle, Lyle, Crocodile",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dN6XnCEP3AO7N4XFOFyZ8V8kZF5.jpg",
+    "release_date": "2022-10-07"
+  },
+  {
+    "id": 616820,
+    "title": "Halloween Ends",
+    "poster_url": "https://image.tmdb.org/t/p/w500/q06saepaXeBdkMibuN4R2fXmgIw.jpg",
+    "release_date": "2022-10-14"
   },
   {
     "id": 436270,
@@ -6762,24 +6786,6 @@ const MOVIES_DATA = [
     "release_date": "2022-12-21"
   },
   {
-    "id": 785084,
-    "title": "The Whale",
-    "poster_url": "https://image.tmdb.org/t/p/w500/jQ0gylJMxWSL490sy0RrPj1Lj7e.jpg",
-    "release_date": "2022-12-21"
-  },
-  {
-    "id": 615777,
-    "title": "Babylon",
-    "poster_url": "https://image.tmdb.org/t/p/w500/wjOHjWCUE0YzDiEzKv8AfqHj3ir.jpg",
-    "release_date": "2022-12-23"
-  },
-  {
-    "id": 937278,
-    "title": "A Man Called Otto",
-    "poster_url": "https://image.tmdb.org/t/p/w500/130H1gap9lFfiTF9iDrqNIkFvC9.jpg",
-    "release_date": "2023-01-13"
-  },
-  {
     "id": 597,
     "title": "Titanic",
     "poster_url": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
@@ -6792,16 +6798,16 @@ const MOVIES_DATA = [
     "release_date": "2023-02-17"
   },
   {
-    "id": 934433,
-    "title": "Scream VI",
-    "poster_url": "https://image.tmdb.org/t/p/w500/wDWwtvkRRlgTiUr6TyLSMX8FCuZ.jpg",
-    "release_date": "2023-03-10"
-  },
-  {
     "id": 603692,
     "title": "John Wick: Chapter 4",
     "poster_url": "https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg",
     "release_date": "2023-03-24"
+  },
+  {
+    "id": 493529,
+    "title": "Dungeons & Dragons: Honor Among Thieves",
+    "poster_url": "https://image.tmdb.org/t/p/w500/v7UF7ypAqjsFZFdjksjQ7IUpXdn.jpg",
+    "release_date": "2023-03-31"
   },
   {
     "id": 502356,
@@ -6840,10 +6846,16 @@ const MOVIES_DATA = [
     "release_date": "2023-06-09"
   },
   {
-    "id": 298618,
-    "title": "The Flash",
-    "poster_url": "https://image.tmdb.org/t/p/w500/rktDFPbfHfUbArZ6OOOKsXcv0Bm.jpg",
+    "id": 976573,
+    "title": "Elemental",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4Y1WNkd88JXmGfhtWR7dmDAo1T2.jpg",
     "release_date": "2023-06-16"
+  },
+  {
+    "id": 335977,
+    "title": "Indiana Jones and the Dial of Destiny",
+    "poster_url": "https://image.tmdb.org/t/p/w500/Af4bXE63pVsb2FtbW8uYIyPBadD.jpg",
+    "release_date": "2023-06-30"
   },
   {
     "id": 575264,
@@ -6864,16 +6876,10 @@ const MOVIES_DATA = [
     "release_date": "2023-07-21"
   },
   {
-    "id": 1008042,
-    "title": "Talk to Me",
-    "poster_url": "https://image.tmdb.org/t/p/w500/kdPMUMJzyYAc4roD52qavX0nLIC.jpg",
-    "release_date": "2023-07-28"
-  },
-  {
-    "id": 615656,
-    "title": "Meg 2: The Trench",
-    "poster_url": "https://image.tmdb.org/t/p/w500/4m1Au3YkjqsxF8iwQy0fPYSxE0h.jpg",
-    "release_date": "2023-08-04"
+    "id": 930094,
+    "title": "Red, White & Royal Blue",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dD3vhyDRCCT90hf4rldHU6Wu3Va.jpg",
+    "release_date": "2023-08-10"
   },
   {
     "id": 926393,
@@ -6882,15 +6888,15 @@ const MOVIES_DATA = [
     "release_date": "2023-09-01"
   },
   {
+    "id": 299054,
+    "title": "Expend4bles",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iwsMu0ehRPbtaSxqiaUDQB9qMWT.jpg",
+    "release_date": "2023-09-22"
+  },
+  {
     "id": 893723,
     "title": "PAW Patrol: The Mighty Movie",
     "poster_url": "https://image.tmdb.org/t/p/w500/aTvePCU7exLepwg5hWySjwxojQK.jpg",
-    "release_date": "2023-09-29"
-  },
-  {
-    "id": 670292,
-    "title": "The Creator",
-    "poster_url": "https://image.tmdb.org/t/p/w500/3dSivDtOuyxLDxPH4v2tcNG1fP7.jpg",
     "release_date": "2023-09-29"
   },
   {
@@ -6900,28 +6906,16 @@ const MOVIES_DATA = [
     "release_date": "2023-10-20"
   },
   {
-    "id": 609681,
-    "title": "The Marvels",
-    "poster_url": "https://image.tmdb.org/t/p/w500/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
-    "release_date": "2023-11-10"
-  },
-  {
     "id": 695721,
     "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
     "poster_url": "https://image.tmdb.org/t/p/w500/mBaXZ95R2OxueZhvQbcEWy2DqyO.jpg",
     "release_date": "2023-11-17"
   },
   {
-    "id": 792307,
-    "title": "Poor Things",
-    "poster_url": "https://image.tmdb.org/t/p/w500/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
-    "release_date": "2023-12-22"
-  },
-  {
-    "id": 940551,
-    "title": "Migration",
-    "poster_url": "https://image.tmdb.org/t/p/w500/ldfCF9RhR40mppkzmftxapaHeTo.jpg",
-    "release_date": "2023-12-22"
+    "id": 726209,
+    "title": "Leave the World Behind",
+    "poster_url": "https://image.tmdb.org/t/p/w500/29rhl1xopxA7JlGVVsf1UHfYPvN.jpg",
+    "release_date": "2023-11-22"
   },
   {
     "id": 572802,
@@ -6933,6 +6927,18 @@ const MOVIES_DATA = [
     "id": 1072790,
     "title": "Anyone but You",
     "poster_url": "https://image.tmdb.org/t/p/w500/5qHoazZiaLe7oFBok7XlUhg96f2.jpg",
+    "release_date": "2023-12-22"
+  },
+  {
+    "id": 792307,
+    "title": "Poor Things",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
+    "release_date": "2023-12-22"
+  },
+  {
+    "id": 940551,
+    "title": "Migration",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ldfCF9RhR40mppkzmftxapaHeTo.jpg",
     "release_date": "2023-12-22"
   },
   {
@@ -6960,28 +6966,22 @@ const MOVIES_DATA = [
     "release_date": "2024-03-01"
   },
   {
-    "id": 359410,
-    "title": "Road House",
-    "poster_url": "https://image.tmdb.org/t/p/w500/fDEdtS4P0gJsxHDIt8dG8TR5dx1.jpg",
-    "release_date": "2024-03-08"
-  },
-  {
-    "id": 1011985,
-    "title": "Kung Fu Panda 4",
-    "poster_url": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
-    "release_date": "2024-03-08"
-  },
-  {
     "id": 823464,
     "title": "Godzilla x Kong: The New Empire",
     "poster_url": "https://image.tmdb.org/t/p/w500/z1p34vh7dEOnLDmyCrlUVLuoDzd.jpg",
     "release_date": "2024-03-29"
   },
   {
-    "id": 799583,
-    "title": "The Ministry of Ungentlemanly Warfare",
-    "poster_url": "https://image.tmdb.org/t/p/w500/8aF0iAKH9MJMYAZdi0Slg77RYa2.jpg",
-    "release_date": "2024-04-19"
+    "id": 937287,
+    "title": "Challengers",
+    "poster_url": "https://image.tmdb.org/t/p/w500/H6vke7zGiuLsz4v4RPeReb9rsv.jpg",
+    "release_date": "2024-04-26"
+  },
+  {
+    "id": 843527,
+    "title": "The Idea of You",
+    "poster_url": "https://image.tmdb.org/t/p/w500/Y5P4Q3q8nrruZ9aD3wXeJS2Plg.jpg",
+    "release_date": "2024-05-02"
   },
   {
     "id": 746036,
@@ -6996,6 +6996,12 @@ const MOVIES_DATA = [
     "release_date": "2024-05-10"
   },
   {
+    "id": 786892,
+    "title": "Furiosa: A Mad Max Saga",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
+    "release_date": "2024-05-24"
+  },
+  {
     "id": 1022789,
     "title": "Inside Out 2",
     "poster_url": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
@@ -7006,6 +7012,18 @@ const MOVIES_DATA = [
     "title": "Despicable Me 4",
     "poster_url": "https://image.tmdb.org/t/p/w500/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
     "release_date": "2024-07-03"
+  },
+  {
+    "id": 1226578,
+    "title": "Longlegs",
+    "poster_url": "https://image.tmdb.org/t/p/w500/1EwNyiiNFd863H4e8nWEzutnZD7.jpg",
+    "release_date": "2024-07-12"
+  },
+  {
+    "id": 718821,
+    "title": "Twisters",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pjnD08FlMAIXsfOLKQbvmO0f0MD.jpg",
+    "release_date": "2024-07-19"
   },
   {
     "id": 533535,
@@ -7020,15 +7038,15 @@ const MOVIES_DATA = [
     "release_date": "2024-08-16"
   },
   {
+    "id": 917496,
+    "title": "Beetlejuice Beetlejuice",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kKgQzkUCnQmeTPkyIwHly2t6ZFI.jpg",
+    "release_date": "2024-09-06"
+  },
+  {
     "id": 933260,
     "title": "The Substance",
     "poster_url": "https://image.tmdb.org/t/p/w500/lqoMzCcZYEFK729d6qzt349fB4o.jpg",
-    "release_date": "2024-09-20"
-  },
-  {
-    "id": 698687,
-    "title": "Transformers One",
-    "poster_url": "https://image.tmdb.org/t/p/w500/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
     "release_date": "2024-09-20"
   },
   {
@@ -7038,10 +7056,10 @@ const MOVIES_DATA = [
     "release_date": "2024-09-27"
   },
   {
-    "id": 1100782,
-    "title": "Smile 2",
-    "poster_url": "https://image.tmdb.org/t/p/w500/ht8Uv9QPv9y7K0RvUyJIaXOZTfd.jpg",
-    "release_date": "2024-10-18"
+    "id": 1034541,
+    "title": "Terrifier 3",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ju10W5gl3PPK3b7TjEmVOZap51I.jpg",
+    "release_date": "2024-10-11"
   },
   {
     "id": 912649,
@@ -7050,10 +7068,10 @@ const MOVIES_DATA = [
     "release_date": "2024-10-25"
   },
   {
-    "id": 845781,
-    "title": "Red One",
-    "poster_url": "https://image.tmdb.org/t/p/w500/cdqLnri3NEGcmfnqwk2TSIYtddg.jpg",
-    "release_date": "2024-11-15"
+    "id": 402431,
+    "title": "Wicked",
+    "poster_url": "https://image.tmdb.org/t/p/w500/xDGbZ0JJ3mYaGKy4Nzd9Kph6M9L.jpg",
+    "release_date": "2024-11-22"
   },
   {
     "id": 558449,
@@ -7068,27 +7086,15 @@ const MOVIES_DATA = [
     "release_date": "2024-11-27"
   },
   {
-    "id": 539972,
-    "title": "Kraven the Hunter",
-    "poster_url": "https://image.tmdb.org/t/p/w500/1GvBhRxY6MELDfxFrete6BNhBB5.jpg",
-    "release_date": "2024-12-13"
-  },
-  {
     "id": 939243,
     "title": "Sonic the Hedgehog 3",
     "poster_url": "https://image.tmdb.org/t/p/w500/d8Ryb8AunYAuycVKDp5HpdWPKgC.jpg",
     "release_date": "2024-12-20"
   },
   {
-    "id": 762509,
-    "title": "Mufasa: The Lion King",
-    "poster_url": "https://image.tmdb.org/t/p/w500/jbOSUAWMGzGL1L4EaUF8K6zYFo7.jpg",
-    "release_date": "2024-12-20"
-  },
-  {
     "id": 426063,
     "title": "Nosferatu",
-    "poster_url": "https://image.tmdb.org/t/p/w500/5qGIxdEO841C0tdY8vOdLoRVrr0.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg",
     "release_date": "2024-12-25"
   },
   {
@@ -7110,6 +7116,12 @@ const MOVIES_DATA = [
     "release_date": "2025-02-14"
   },
   {
+    "id": 447273,
+    "title": "Snow White",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oLxWocqheC8XbXbxqJ3x422j9PW.jpg",
+    "release_date": "2025-03-21"
+  },
+  {
     "id": 950387,
     "title": "A Minecraft Movie",
     "poster_url": "https://image.tmdb.org/t/p/w500/yFHHfHcUgGAxziP1C3lLt0q2T4s.jpg",
@@ -7128,10 +7140,10 @@ const MOVIES_DATA = [
     "release_date": "2025-05-02"
   },
   {
-    "id": 575265,
-    "title": "Mission: Impossible - The Final Reckoning",
-    "poster_url": "https://image.tmdb.org/t/p/w500/iKPsC9EFUafRP9SrUznI61getVP.jpg",
-    "release_date": "2025-05-23"
+    "id": 574475,
+    "title": "Final Destination Bloodlines",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6WxhEvFsauuACfv8HyoVX6mZKFj.jpg",
+    "release_date": "2025-05-16"
   },
   {
     "id": 552524,
@@ -7140,16 +7152,10 @@ const MOVIES_DATA = [
     "release_date": "2025-05-23"
   },
   {
-    "id": 1011477,
-    "title": "Karate Kid: Legends",
-    "poster_url": "https://image.tmdb.org/t/p/w500/c90Lt7OQGsOmhv6x4JoFdoHzw5l.jpg",
-    "release_date": "2025-05-30"
-  },
-  {
-    "id": 541671,
-    "title": "Ballerina",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2VUmvqsHb6cEtdfscEA6fqqVzLg.jpg",
-    "release_date": "2025-06-06"
+    "id": 575265,
+    "title": "Mission: Impossible - The Final Reckoning",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iKPsC9EFUafRP9SrUznI61getVP.jpg",
+    "release_date": "2025-05-23"
   },
   {
     "id": 1087192,
@@ -7206,10 +7212,22 @@ const MOVIES_DATA = [
     "release_date": "2025-08-23"
   },
   {
+    "id": 1038392,
+    "title": "The Conjuring: Last Rites",
+    "poster_url": "https://image.tmdb.org/t/p/w500/umvkcIb0XAk486TEmx1V5aVzhbm.jpg",
+    "release_date": "2025-09-05"
+  },
+  {
     "id": 1054867,
     "title": "One Battle After Another",
     "poster_url": "https://image.tmdb.org/t/p/w500/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
     "release_date": "2025-09-26"
+  },
+  {
+    "id": 1062722,
+    "title": "Frankenstein",
+    "poster_url": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
+    "release_date": "2025-10-17"
   },
   {
     "id": 1242898,
@@ -7218,28 +7236,10 @@ const MOVIES_DATA = [
     "release_date": "2025-11-07"
   },
   {
-    "id": 798645,
-    "title": "The Running Man",
-    "poster_url": "https://image.tmdb.org/t/p/w500/dKL78O9zxczVgjtNcQ9UkbYLzqX.jpg",
-    "release_date": "2025-11-14"
-  },
-  {
-    "id": 967941,
-    "title": "Wicked: For Good",
-    "poster_url": "https://image.tmdb.org/t/p/w500/si9tolnefLSUKaqQEGz1bWArOaL.jpg",
-    "release_date": "2025-11-21"
-  },
-  {
     "id": 1084242,
     "title": "Zootopia 2",
     "poster_url": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
     "release_date": "2025-11-26"
-  },
-  {
-    "id": 414419,
-    "title": "Kill Bill: The Whole Bloody Affair",
-    "poster_url": "https://image.tmdb.org/t/p/w500/nSOJfWJCdVFZQwXQA7RXn7FIIiY.jpg",
-    "release_date": "2025-12-05"
   },
   {
     "id": 83533,
@@ -7278,22 +7278,10 @@ const MOVIES_DATA = [
     "release_date": "2026-04-24"
   },
   {
-    "id": 1127384,
-    "title": "Deep Water",
-    "poster_url": "https://image.tmdb.org/t/p/w500/ZWHxL2ETItcZzeVsVfs6gv3SZ7.jpg",
-    "release_date": "2026-05-01"
-  },
-  {
     "id": 1339713,
     "title": "Obsession",
     "poster_url": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
     "release_date": "2026-05-15"
-  },
-  {
-    "id": 1228710,
-    "title": "The Mandalorian and Grogu",
-    "poster_url": "https://image.tmdb.org/t/p/w500/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg",
-    "release_date": "2026-05-22"
   },
   {
     "id": 1083381,
@@ -7305,12 +7293,6 @@ const MOVIES_DATA = [
     "id": 1273221,
     "title": "Scary Movie",
     "poster_url": "https://image.tmdb.org/t/p/w500/znHT8peERZRWG1ME3r0Db0EV8k8.jpg",
-    "release_date": "2026-06-05"
-  },
-  {
-    "id": 454639,
-    "title": "Masters of the Universe",
-    "poster_url": "https://image.tmdb.org/t/p/w500/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg",
     "release_date": "2026-06-05"
   },
   {
@@ -7344,12 +7326,6 @@ const MOVIES_DATA = [
     "release_date": "2026-07-10"
   },
   {
-    "id": 1212763,
-    "title": "Evil Dead Burn",
-    "poster_url": "https://image.tmdb.org/t/p/w500/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
-    "release_date": "2026-07-10"
-  },
-  {
     "id": 1368337,
     "title": "The Odyssey",
     "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
@@ -7370,8 +7346,14 @@ const MOVIES_DATA = [
   {
     "id": 1101383,
     "title": "The End of Oak Street",
-    "poster_url": "https://image.tmdb.org/t/p/w500/fYXqpgPmHMphSF2W30GbTeJVIa5.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
     "release_date": "2026-08-14"
+  },
+  {
+    "id": 1291595,
+    "title": "Insidious: Out of the Further",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg",
+    "release_date": "2026-08-21"
   },
   {
     "id": 1288445,
@@ -7380,27 +7362,45 @@ const MOVIES_DATA = [
     "release_date": "2026-08-21"
   },
   {
+    "id": 1384216,
+    "title": "The Dog Stars",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5O616X9vmRzQdB68PHzBewPittd.jpg",
+    "release_date": "2026-08-28"
+  },
+  {
     "id": 1204680,
     "title": "Coyote vs. Acme",
     "poster_url": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
     "release_date": "2026-08-28"
   },
   {
-    "id": 1386315,
-    "title": "The Runner",
-    "poster_url": "https://image.tmdb.org/t/p/w500/uxCaBoYXsDC4A0SqTm3SISj0OwK.jpg",
+    "id": 1101412,
+    "title": "Fall 2: Deadpoint",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
     "release_date": "2026-09-02"
   },
   {
-    "id": 1137844,
-    "title": "Mayday",
-    "poster_url": "https://image.tmdb.org/t/p/w500/sKIO6oO1GRCVt9Ag2iIBAdCjUj.jpg",
-    "release_date": "2026-09-03"
+    "id": 1377237,
+    "title": "Runner",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
+    "release_date": "2026-09-11"
   },
   {
     "id": 1423191,
     "title": "Resident Evil",
     "poster_url": "https://image.tmdb.org/t/p/w500/i7UyjfPio0VFHB9rBUZSFyhOoM8.jpg",
     "release_date": "2026-09-18"
+  },
+  {
+    "id": 1148365,
+    "title": "Matchbox the Movie",
+    "poster_url": "https://image.tmdb.org/t/p/w500/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+    "release_date": "2026-10-05"
+  },
+  {
+    "id": 1236045,
+    "title": "Animals",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
+    "release_date": "2026-10-09"
   }
 ];
